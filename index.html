@@ -67,7 +67,7 @@ nav a:hover,nav a.on{color:var(--ink);background:var(--bg2)}
 
 <style>
 .hero{padding-top:22px;padding-bottom:10px}
-.mapw{height:clamp(320px,56vw,640px)}
+.mapw{height:clamp(440px,56vw,730px)}
 .hero h1{font-size:clamp(34px,6vw,52px)}
 .lede{max-width:68ch;color:var(--mut);margin:8px 0 18px}
 .mapbig{height:min(62vh,640px)}
@@ -137,6 +137,17 @@ section.band{background:linear-gradient(180deg,#1b1528cc,#14101ccc);border-block
 .orn{display:flex;align-items:center;gap:14px;margin:34px 0 14px;color:var(--gold2);font-size:clamp(22px,3vw,28px)}
 .orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#e3b04b99,transparent)}
 .orn span::before,.orn span::after{content:"\25C6";font-size:.45em;color:var(--acc);vertical-align:middle;margin:0 .6em}
+/* maps: no markers drawn, whole regions are clickable */
+.hs::before{display:none}
+.shade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .15s}
+.shade.on{opacity:1}
+.map.hit{cursor:pointer}.map.hit.drag{cursor:grabbing}
+.labels{position:absolute;inset:0;pointer-events:none}
+.labels a{position:absolute;left:0;top:0;white-space:nowrap;pointer-events:auto;text-decoration:none;color:#170f0a;font:700 12px/1 Alegreya,Georgia,serif;padding:3px 2px;-webkit-user-drag:none;
+ text-shadow:0 0 2px #fff3d6,0 0 2px #fff3d6,0 0 3px #fff3d6,1px 1px 0 #fff3d6,-1px -1px 0 #fff3d6,1px -1px 0 #fff3d6,-1px 1px 0 #fff3d6}
+.labels a:hover,.labels a.on,.labels a:focus-visible{color:#8a1c00;z-index:2}
+.tip{position:absolute;left:0;top:0;pointer-events:none;background:var(--parch);color:#2a1d14;border:2px solid #2a1d14;font:700 14px "Alegreya Sans",sans-serif;padding:3px 9px;opacity:0;white-space:nowrap}
+.tip.on{opacity:1}
 /* parchment page */
 .page{position:relative;background:#f1e2bf;color:#2b1d12;border-radius:6px;padding:clamp(18px,3.5vw,40px);
  background-image:radial-gradient(ellipse at center,transparent 55%,#c9a46a66 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .1 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
@@ -166,6 +177,7 @@ footer{border-top:1px solid #e3b04b44}
 <footer><div class="wrap">World of Terrae — homebrew setting, 5e compatible. Maps and lore by their author. This wiki is generated from <code>data.js</code>.</div></footer>
 
 <script src="data.js"></script>
+<script src="world-map.js"></script>
 <script src="atlas-hyperios.js"></script>
 <script>
 {
@@ -192,19 +204,57 @@ $('#nav').innerHTML = D.continents.map(c => `<a href="#${c.id}" data-id="${c.id}
 
 // ───── map viewer (drag, wheel, pinch, buttons)
 function mapViewer(el, src, spots, opt = {}) {
-  el.innerHTML = `<div class="layer"><img alt="${esc(opt.alt || 'Map')}" src="${src}">${spots.map((s, i) =>
+  el.innerHTML = `<div class="layer"><img alt="${esc(opt.alt || 'Map')}" src="${src}">${opt.mask ? '<canvas class="shade"></canvas>' : ''}${spots.map((s, i) =>
     `<button class="hs${opt.big ? ' big' : ''}${opt.pick ? ' sm t-' + s.t : ''}${s.on ? ' show' : ''}" style="left:${s.x}%;top:${s.y}%" data-go="${s.id || ''}" data-i="${i}" aria-label="${esc(s.n)}"><span>${esc(s.n)}</span></button>`).join('')}</div>
     <div class="ctl"><button data-z="1.4" aria-label="Zoom in">+</button><button data-z="0.7" aria-label="Zoom out">−</button><button data-z="0" aria-label="Reset view">⟲</button></div>
+    ${opt.labels ? `<div class="labels">${opt.labels.map(l => `<a href="#${l.id}" data-r="${l.id}" draggable="false">${esc(l.n)}</a>`).join('')}</div>` : ''}${opt.mask ? '<div class="tip"></div>' : ''}
     ${opt.hint ? `<div class="hint">${opt.hint}</div>` : ''}`;
   const layer = el.querySelector('.layer'), img = el.querySelector('img');
   let k = 1, tx = 0, ty = 0, base = 1, moved = false;
   const pts = new Map(); let last = null;
+  const lbl = [...el.querySelectorAll('.labels a')], ls = (opt.labels || []).map(l => l), tip = el.querySelector('.tip'), shade = el.querySelector('.shade');
+  let mk = null, hot = 0;
+  // Region shapes: each grey value of the mask image is one region
+  if (opt.mask) {
+    const mi = new Image();
+    mi.onload = () => {
+      const cv = document.createElement('canvas'); cv.width = mi.naturalWidth; cv.height = mi.naturalHeight;
+      const cx = cv.getContext('2d', { willReadFrequently: true }); cx.drawImage(mi, 0, 0);
+      const d = cx.getImageData(0, 0, cv.width, cv.height).data, a = new Uint8Array(cv.width * cv.height);
+      for (let i = 0; i < a.length; i++) a[i] = d[i * 4];
+      mk = { w: cv.width, h: cv.height, a }; shade.width = cv.width; shade.height = cv.height;
+      if (opt.mark) paint(MAP.ids.indexOf(opt.mark) + 1);
+    };
+    mi.src = opt.mask;
+  }
+  function paint(v) {
+    if (!mk || v === hot) return; hot = v;
+    lbl.forEach(a => a.classList.toggle('on', v > 0 && a.dataset.r === MAP.ids[v - 1]));
+    if (!v) { shade.classList.remove('on'); return; }
+    const c = shade.getContext('2d'), im = c.createImageData(mk.w, mk.h), o = im.data, { a, w } = mk;
+    for (let i = 0; i < a.length; i++) if (a[i] === v) {
+      const edge = a[i - 1] !== v || a[i + 1] !== v || a[i - w] !== v || a[i + w] !== v, j = i * 4;
+      o[j] = 255; o[j + 1] = 226; o[j + 2] = 150; o[j + 3] = edge ? 255 : 80;
+    }
+    c.putImageData(im, 0, 0); shade.classList.add('on');
+  }
+  // Region under a screen point, with a little tolerance for small islands
+  function at(e, tol) {
+    if (!mk) return 0;
+    const b = el.getBoundingClientRect(), q = (dx, dy) => {
+      const x = Math.floor((e.clientX - b.left + dx - tx) / (img.naturalWidth * k) * mk.w), y = Math.floor((e.clientY - b.top + dy - ty) / (img.naturalHeight * k) * mk.h);
+      return x < 0 || y < 0 || x >= mk.w || y >= mk.h ? 0 : mk.a[y * mk.w + x];
+    };
+    let v = q(0, 0);
+    for (let R = 4; !v && R <= tol; R += 4) for (let i = 0; i < 8 && !v; i++) v = q(R * Math.cos(i * Math.PI / 4), R * Math.sin(i * Math.PI / 4));
+    return v;
+  }
   function fit() {
     const W = el.clientWidth, H = el.clientHeight, iw = img.naturalWidth, ih = img.naturalHeight;
     if (!iw) return;
     layer.style.width = iw + 'px';
     base = opt.cover ? Math.max(W / iw, H / ih) : Math.min(W / iw, H / ih);
-    k = base;
+    k = opt.zoom ? Math.max(base, opt.zoom()) : base;
     if (opt.focus) { tx = W / 2 - opt.focus.x / 100 * iw * k; ty = H / 2 - opt.focus.y / 100 * ih * k; }
     else { tx = (W - iw * k) / 2; ty = (H - ih * k) / 2; }
     clamp(); draw();
@@ -214,7 +264,11 @@ function mapViewer(el, src, spots, opt = {}) {
     tx = w < W ? (W - w) / 2 : Math.min(0, Math.max(W - w, tx));
     ty = h < H ? (H - h) / 2 : Math.min(0, Math.max(H - h, ty));
   }
-  function draw() { layer.style.transform = `translate(${tx}px,${ty}px) scale(${k})`; layer.style.setProperty('--k', 1 / k); }
+  function draw() { layer.style.transform = `translate(${tx}px,${ty}px) scale(${k})`; layer.style.setProperty('--k', 1 / k);
+    if (!lbl.length) return;
+    const fs = Math.min(26, Math.max(el.clientWidth < 700 ? 12 : 11.5, 36 * k));
+    lbl.forEach((a, i) => { a.style.fontSize = fs + 'px'; a.style.transform = `translate(${tx + ls[i].x / 100 * img.naturalWidth * k}px,${ty + ls[i].y / 100 * img.naturalHeight * k}px) translate(-50%,-50%)`; });
+  }
   function zoom(f, cx, cy) {
     const nk = Math.min(base * 6, Math.max(base, k * f));
     tx = cx - (cx - tx) * nk / k; ty = cy - (cy - ty) * nk / k; k = nk; clamp(); draw();
@@ -227,7 +281,15 @@ function mapViewer(el, src, spots, opt = {}) {
     pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = false; last = null; el.classList.add('drag');
   });
   el.addEventListener('pointermove', e => {
-    if (!pts.has(e.pointerId)) return;
+    if (!pts.has(e.pointerId)) {
+      if (mk && e.pointerType === 'mouse') {
+        const a = e.target.closest('.labels a'), v = e.target.closest('.ctl') ? 0 : a ? MAP.ids.indexOf(a.dataset.r) + 1 : at(e, 6);
+        el.classList.toggle('hit', v > 0); paint(v || (opt.mark ? MAP.ids.indexOf(opt.mark) + 1 : 0));
+        const show = v && !lbl.length; tip.classList.toggle('on', !!show);
+        if (show) { const b = el.getBoundingClientRect(); tip.textContent = short(R[MAP.ids[v - 1]].n); tip.style.transform = `translate(${Math.min(e.clientX - b.left + 14, b.width - tip.offsetWidth - 8)}px,${Math.max(4, e.clientY - b.top - 34)}px)`; }
+      }
+      return;
+    }
     const p = pts.get(e.pointerId), dx = e.clientX - p.x, dy = e.clientY - p.y;
     if (Math.abs(dx) + Math.abs(dy) > 4 && !moved) { moved = true; try { el.setPointerCapture(e.pointerId); } catch (_) {} }
     if (pts.size === 1 && moved) { tx += dx; ty += dy; clamp(); draw(); }
@@ -240,23 +302,31 @@ function mapViewer(el, src, spots, opt = {}) {
   });
   const up = e => { pts.delete(e.pointerId); if (pts.size < 2) last = null; if (!pts.size) el.classList.remove('drag'); };
   el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+  el.addEventListener('pointerleave', () => { if (!mk) return; tip.classList.remove('on'); paint(opt.mark ? MAP.ids.indexOf(opt.mark) + 1 : 0); });
+  el.addEventListener('focusin', e => { const a = e.target.closest('.labels a'); if (a && a.matches(':focus-visible')) paint(MAP.ids.indexOf(a.dataset.r) + 1); });
   el.addEventListener('click', e => {
+    if (moved && e.target.closest('.labels a')) { e.preventDefault(); return; }
     const z = e.target.closest('[data-z]');
     if (z) { const f = +z.dataset.z; if (!f) fit(); else zoom(f, el.clientWidth / 2, el.clientHeight / 2); return; }
+    if (mk && !moved && !e.target.closest('.labels a')) { const v = at(e, 14); if (v) { paint(v); location.hash = MAP.ids[v - 1]; } return; }
     const h = e.target.closest('[data-go]');
     if (h && !moved) { if (opt.pick) { el.querySelectorAll('.hs').forEach(b => b.classList.toggle('sel', b === h)); opt.pick(+h.dataset.i); } else location.hash = h.dataset.go; }
   });
   return { destroy: () => ro.disconnect() };
 }
 
+const MAP = window.TERRAE_MAP;
 let viewers = [];
 function mount(el, ...a) { viewers.push(mapViewer(el, ...a)); }
+
+// Shorter names where the full one would not fit on the map
+const MAPNAME = { crownlands: 'Crownlands', kalopo: 'Kalopo', selayu: 'Selayu', moana: 'Moana', maguyut: 'Maguyut', howlingsteppes: 'Howling Steppes' };
 
 // ───── views
 function world() {
   app.innerHTML = `<div class="wrap hero">
     <h1>The World of Terrae</h1>
-    <p class="lede">A homebrew world of five continents, rival empires, sleeping dragons and restless dead. Drag and zoom the map, then pick a continent to explore its nations.</p>
+    <p class="lede">A homebrew world of five continents, rival empires, sleeping dragons and restless dead. Tap any region on the map to open its page.</p>
     <div class="map mapw" id="m"></div>
     <div class="grid">${D.continents.map(c => `<a class="card" href="#${c.id}"><h3>${c.n}</h3><p>${esc(c.s)}</p><small>${D.regions.filter(r => r.c === c.id).length} regions · ${c.realms.length} realms</small></a>`).join('')}</div>
   </div>
@@ -264,7 +334,10 @@ function world() {
     <div><h2>The Great Tapestry</h2><p class="lede">Beyond Terrae lie the Faerie and Shadow Planes, the Elemental Belt, the Astral Sea and the Outer Planes where gods hold court and souls find their rest.</p><a class="btn" href="#planes">Explore the planes</a></div>
     <div><h2>The books</h2><p class="lede">Player Handbook, Book of Monsters, NPCs & Magic Items and the Atlases of Terrae.</p><a class="btn" href="https://itch.io" rel="noopener">Find them on itch.io</a><p class="sans" style="color:var(--mut);font-size:13px">Placeholder link: replace it with your itch.io page.</p></div>
   </div></section>`;
-  mount($('#m'), 'maps/world.jpg', D.continents.map(c => ({ id: c.id, n: c.n, x: c.x, y: c.y, on: true })), { big: true, cover: true, alt: 'World map of Terrae', hint: 'Drag · pinch or scroll to zoom · tap a continent' });
+  const small = innerWidth < 760;
+  mount($('#m'), 'maps/world-regions.webp', [], { cover: true, mask: 'maps/ids-world.png', alt: 'World map of Terrae with its ' + D.regions.length + ' regions',
+    labels: D.regions.map(r => ({ id: r.id, n: MAPNAME[r.id] || short(r.n), x: MAP.labels[r.id][0], y: MAP.labels[r.id][1] })),
+    zoom: small ? () => .33 : null, focus: small ? { x: 38.5, y: 29 } : null, hint: 'Drag · pinch or scroll to zoom · tap a region' });
 }
 
 function continent(c) {
@@ -276,7 +349,7 @@ function continent(c) {
     <div class="two"><div class="map mapbig" id="m"></div>
     <div>${c.realms.map(rl => `<div class="realm"><h2>${esc(rl)}</h2>${rs.filter(r => r.realm === rl).map(r => `<a href="#${r.id}"><span>${esc(short(r.n))}${(D.regionMaps || {})[r.id] ? ' <small style="color:var(--acc)">· map</small>' : ''}</span><small>${esc(r.cap.replace(/ \(.*/, ''))}</small></a>`).join('')}</div>`).join('')}</div></div>
   </div>`;
-  mount($('#m'), c.map, rs.map(r => ({ id: r.id, n: r.n, x: r.x, y: r.y })), { alt: 'Map of ' + c.n, hint: 'Tap a region to open its page' });
+  mount($('#m'), c.map, [], { mask: `maps/ids-${c.id}.png`, alt: 'Map of ' + c.n, hint: 'Tap a region to open its page' });
 }
 
 function region(r) {
@@ -314,7 +387,7 @@ function region(r) {
       <div class="chips">${rm.pts.map((p, i) => `<button data-p="${i}">${esc(p[0])}</button>`).join('')}</div>` : ''}
     </article></div>`;
   document.querySelectorAll('.toc button').forEach(b => b.onclick = () => document.getElementById(b.dataset.s).scrollIntoView({ behavior: 'smooth', block: 'start' }));
-  mount($('#m'), c.map, [{ id: c.id, n: short(r.n), x: r.x, y: r.y, on: true }], { cover: true, focus: { x: r.x, y: r.y }, alt: 'Location of ' + r.n });
+  mount($('#m'), c.map, [], { mask: `maps/ids-${c.id}.png`, mark: r.id, cover: true, focus: { x: r.x, y: r.y }, alt: 'Location of ' + r.n });
   if (rm) {
     const T = { capital: 'Capital', town: 'Settlement', fort: 'Keep or fort', temple: 'Temple', ruin: 'Ruin or wonder', nature: 'Land', water: 'Water' };
     const show = i => {
