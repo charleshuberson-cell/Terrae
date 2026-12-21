@@ -7,3 +7,10 @@ Interactive atlas and wiki of the homebrew 5e world of Terrae.
 - `maps/` — world, continent and regional maps
 
 Published with GitHub Pages.
+
+## History and French version
+- `history.js`: the five ages and their events, in English and French.
+- `fr-data.js`: French texts for `data.js`, in the same order as the English lists.
+- `fr-atlas-hyperios.js`: French text of `atlas-hyperios.js`.
+- Anything missing in French on region pages falls back to English. When a place is added or moved in `data.js` or `atlas-hyperios.js`, make the same change in the French file.
+- Direct links: `/?lang=fr` or `/?lang=en`.

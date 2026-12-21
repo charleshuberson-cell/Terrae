@@ -41,6 +41,7 @@ nav a:hover,nav a.on{color:var(--ink);background:var(--bg2)}
   <a class="logo" href="#world">Terrae</a>
   <nav id="nav"></nav>
   <div class="search"><input id="q" type="search" placeholder="Search the wiki…" aria-label="Search the wiki" autocomplete="off"><div id="res"></div></div>
+  <div class="lang" role="group" aria-label="Language / Langue"><button data-l="fr" lang="fr" title="Français">FR</button><button data-l="en" lang="en" title="English">EN</button></div>
 </div></header>
 
 <style>
@@ -148,6 +149,28 @@ section.band{background:linear-gradient(180deg,#1b1528cc,#14101ccc);border-block
 .labels a:hover,.labels a.on,.labels a:focus-visible{color:#8a1c00;z-index:2}
 .tip{position:absolute;left:0;top:0;pointer-events:none;background:var(--parch);color:#2a1d14;border:2px solid #2a1d14;font:700 14px "Alegreya Sans",sans-serif;padding:3px 9px;opacity:0;white-space:nowrap}
 .tip.on{opacity:1}
+.lang{display:flex;border:1px solid #e3b04b66;border-radius:22px;overflow:hidden;flex:none}
+.lang button{border:0;background:none;color:var(--mut);font:600 14px "Cinzel",serif;min-width:44px;height:42px;padding:0 8px;cursor:pointer}
+.lang button[aria-pressed=true]{background:linear-gradient(180deg,var(--gold2),var(--acc));color:#1d1424}
+@media(max-width:760px){header .search{flex:1 1 120px}header .wrap{gap:10px}.logo{font-size:23px}}
+/* history */
+.ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:18px 0 30px;counter-reset:a}
+.ages .card h3{font-size:19px}
+.ages .card em{display:block;font:700 30px "Cinzel Decorative",serif;color:var(--acc);margin-bottom:6px}
+.ages .card p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.agenav{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 20px}
+.agenav a{border:1px solid #e3b04b55;background:#e3b04b12;color:var(--gold2);border-radius:18px;padding:8px 13px;font:600 13px "Cinzel",serif;letter-spacing:.04em;text-decoration:none}
+.agenav a.on{background:linear-gradient(180deg,var(--gold2),var(--acc));color:#1d1424}
+.tl{list-style:none;margin:0;padding:0 0 0 26px;position:relative;max-width:900px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:0;width:2px;background:linear-gradient(180deg,var(--acc),#e3b04b22)}
+.tl li{position:relative;margin:0 0 14px;padding:14px 18px;background:linear-gradient(180deg,#2a2040,#1d1630);border:1px solid #e3b04b33;border-radius:10px;scroll-margin-top:84px}
+.tl li::before{content:"";position:absolute;left:-25px;top:20px;width:12px;height:12px;background:#14101c;border:2px solid var(--acc);transform:rotate(45deg)}
+.tl time{display:block;font:700 14px "Alegreya Sans",sans-serif;color:var(--acc);letter-spacing:.03em}
+.tl h3{font-size:18px;color:var(--gold2);margin:2px 0 6px}
+.tl p{margin:0;font-size:16.5px}
+.tl a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}
+.tl li.hit{border-color:var(--acc);box-shadow:0 0 0 3px #e3b04b44}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 0 10px}
 /* parchment page */
 .page{position:relative;background:#f1e2bf;color:#2b1d12;border-radius:6px;padding:clamp(18px,3.5vw,40px);
  background-image:radial-gradient(ellipse at center,transparent 55%,#c9a46a66 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .1 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
@@ -174,23 +197,58 @@ footer{border-top:1px solid #e3b04b44}
 .btn{background:linear-gradient(180deg,var(--gold2),var(--acc));color:#1d1424;font-family:"Cinzel",serif}
 </style>
 
-<footer><div class="wrap">World of Terrae — homebrew setting, 5e compatible. Maps and lore by their author. This wiki is generated from <code>data.js</code>.</div></footer>
+<footer><div class="wrap" id="foot">World of Terrae — homebrew setting, 5e compatible. Maps and lore by their author. This wiki is generated from <code>data.js</code>.</div></footer>
 
 <script src="data.js"></script>
+<script src="fr-data.js"></script>
+<script src="history.js"></script>
 <script src="world-map.js"></script>
 <script src="atlas-hyperios.js"></script>
+<script src="fr-atlas-hyperios.js"></script>
 <script>
 {
-const D = window.TERRAE, $ = s => document.querySelector(s), app = $('#app');
+const EN = window.TERRAE, FR = window.TERRAE_FR, HIST = window.TERRAE_HISTORY, $ = s => document.querySelector(s), app = $('#app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const C = Object.fromEntries(D.continents.map(c => [c.id, c]));
-const R = Object.fromEntries(D.regions.map(r => [r.id, r]));
+
+// ───── language: ?lang=fr|en, then the visitor's last choice, then the browser language
+let LANG = new URLSearchParams(location.search).get('lang');
+if (LANG !== 'fr' && LANG !== 'en') { try { LANG = localStorage.getItem('terrae-lang'); } catch (_) {} }
+if (LANG !== 'fr' && LANG !== 'en') LANG = /^fr/i.test(navigator.language || '') ? 'fr' : 'en';
+const tr = (en, fr) => LANG === 'fr' ? fr : en;
+const swap = (text, dict) => text.replace(new RegExp(Object.keys(dict).sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g'), m => dict[m]);
+const num = v => v.replace(/(\d),(\d{3})/g, '$1\u202f$2').replace(/(\d)%/g, '$1\u00a0%');
+let D, C, R, ATLAS;
+
+// French version of the data; anything not translated falls back to English
+function localize() {
+  D = EN; ATLAS = window.TERRAE_ATLAS || {};
+  if (LANG === 'fr') {
+    const rl = n => FR.realms[n] || n;
+    D = { ...EN,
+      continents: EN.continents.map(c => ({ ...c, s: FR.c[c.id] || c.s, realms: c.realms.map(rl) })),
+      regions: EN.regions.map(r => { const f = FR.r[r.id] || {}; return { ...r, ...f, realm: rl(r.realm), s: f.s || r.s, p: r.p.map(([n, d], i) => [n, f.p ? f.p[i] : d]) }; }),
+      planes: EN.planes.map((p, i) => ({ n: FR.planes[i][0], s: FR.planes[i][1], g: FR.groups[p.g] || p.g })),
+      regionMaps: Object.fromEntries(Object.entries(EN.regionMaps).map(([k, m]) => [k, { ...m, pts: m.pts.map((p, i) => [p[0], p[1], p[2], p[3], FR.maps[k][i]]) }])) };
+    ATLAS = Object.fromEntries(Object.entries(ATLAS).map(([id, a]) => {
+      const f = (window.TERRAE_ATLAS_FR || {})[id]; if (!f) return [id, a];
+      let i = 0, j = 0; const v = FR.vals[id];
+      return [id, {
+        stats: a.stats.map(([k, x]) => [k, k === 'Allegiances' ? v[0] : k === 'Ruler' ? v[1] : num(/^Capital/.test(k) && v[2] ? v[2] : swap(x, k === 'Races' ? FR.races : FR.words))]),
+        sections: a.sections.map(([h, ps]) => [h, ps.map(() => f.p[i++])]),
+        features: a.features.map(([g, subs]) => [g, subs.map(([sh, items]) => [sh, items.map(([n]) => [n, f.f[j++]])])]) }];
+    }));
+  }
+  C = Object.fromEntries(D.continents.map(c => [c.id, c]));
+  R = Object.fromEntries(D.regions.map(r => [r.id, r]));
+}
+const head = h => tr(h, FR.heads[h] || h);
 
 // Names that become wiki links inside text: full names + short names ("Gault", "Khalor"…)
 const short = n => n.replace(/^(Duchy|Kingdom|Tetrarchy|Province|Colony|County|Wilds|Free Towns|Dwarven Holds|Orc Hordes|Frozen Realm|Tribes|Jungles|Mountains|Tundra|Canyons|Blightlands|Forest|City-State|Archipelago|Free City|Emirates|Isle|Frozen Wastes|Crownlands) of (the )?/, '').replace(/^The /, '');
 const links = [];
-D.regions.forEach(r => { links.push([r.n, r.id]); const s = short(r.n); if (s !== r.n) links.push([s, r.id]); });
-D.continents.forEach(c => links.push([c.n, c.id]));
+EN.regions.forEach(r => { links.push([r.n, r.id]); const s = short(r.n); if (s !== r.n) links.push([s, r.id]); });
+EN.continents.forEach(c => links.push([c.n, c.id]));
+Object.entries(FR.r).forEach(([id, f]) => { if (/^[A-Z]/.test(f.n)) links.push([f.n, id]); });
 links.sort((a, b) => b[0].length - a[0].length);
 const rx = new RegExp('\\b(' + links.map(l => l[0].replace(/[.*+?^${}()|[\]\\']/g, '\\$&')).join('|') + ')\\b', 'g');
 const L = Object.fromEntries(links);
@@ -199,14 +257,32 @@ function linkify(text, self) {
   return esc(text).replace(rx, m => { const id = L[m]; if (!id || id === self || seen.has(id)) return m; seen.add(id); return `<a href="#${id}">${m}</a>`; });
 }
 
-// ───── nav
-$('#nav').innerHTML = D.continents.map(c => `<a href="#${c.id}" data-id="${c.id}">${c.n}</a>`).join('') + `<a href="#planes" data-id="planes">Planes</a>`;
+// Short name of a region, as printed on the maps
+const ENR = Object.fromEntries(EN.regions.map(r => [r.id, r]));
+const sn = r => LANG === 'fr' ? MAPNAME[r.id] || short(ENR[r.id].n) : short(r.n);
+
+// ───── nav, footer, language buttons
+function chrome() {
+  document.documentElement.lang = LANG;
+  $('#nav').innerHTML = `<a href="#history" data-id="history">${tr('History', 'Histoire')}</a>` + D.continents.map(c => `<a href="#${c.id}" data-id="${c.id}">${c.n}</a>`).join('') + `<a href="#planes" data-id="planes">${tr('Planes', 'Plans')}</a>`;
+  $('#q').placeholder = tr('Search the wiki…', 'Rechercher dans le wiki…'); $('#q').setAttribute('aria-label', tr('Search the wiki', 'Rechercher dans le wiki'));
+  $('#foot').textContent = tr('World of Terrae — homebrew setting, 5e compatible. Maps and lore by their author.', 'World of Terrae — univers homebrew, compatible 5e. Cartes et lore par leur auteur.');
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === LANG));
+}
+document.querySelector('.lang').addEventListener('click', e => {
+  const b = e.target.closest('[data-l]'); if (!b || b.dataset.l === LANG) return;
+  LANG = b.dataset.l; try { localStorage.setItem('terrae-lang', LANG); } catch (_) {}
+  if (new URLSearchParams(location.search).has('lang')) history.replaceState(null, '', location.pathname + location.hash);
+  const y = scrollY / Math.max(1, document.documentElement.scrollHeight);
+  $('#q').value = ''; localize(); chrome(); index(); route();
+  scrollTo(0, y * document.documentElement.scrollHeight);
+});
 
 // ───── map viewer (drag, wheel, pinch, buttons)
 function mapViewer(el, src, spots, opt = {}) {
   el.innerHTML = `<div class="layer"><img alt="${esc(opt.alt || 'Map')}" src="${src}">${opt.mask ? '<canvas class="shade"></canvas>' : ''}${spots.map((s, i) =>
     `<button class="hs${opt.big ? ' big' : ''}${opt.pick ? ' sm t-' + s.t : ''}${s.on ? ' show' : ''}" style="left:${s.x}%;top:${s.y}%" data-go="${s.id || ''}" data-i="${i}" aria-label="${esc(s.n)}"><span>${esc(s.n)}</span></button>`).join('')}</div>
-    <div class="ctl"><button data-z="1.4" aria-label="Zoom in">+</button><button data-z="0.7" aria-label="Zoom out">−</button><button data-z="0" aria-label="Reset view">⟲</button></div>
+    <div class="ctl"><button data-z="1.4" aria-label="${tr('Zoom in', 'Zoomer')}">+</button><button data-z="0.7" aria-label="${tr('Zoom out', 'Dézoomer')}">−</button><button data-z="0" aria-label="${tr('Reset view', 'Vue initiale')}">⟲</button></div>
     ${opt.labels ? `<div class="labels">${opt.labels.map(l => `<a href="#${l.id}" data-r="${l.id}" draggable="false">${esc(l.n)}</a>`).join('')}</div>` : ''}${opt.mask ? '<div class="tip"></div>' : ''}
     ${opt.hint ? `<div class="hint">${opt.hint}</div>` : ''}`;
   const layer = el.querySelector('.layer'), img = el.querySelector('img');
@@ -286,7 +362,7 @@ function mapViewer(el, src, spots, opt = {}) {
         const a = e.target.closest('.labels a'), v = e.target.closest('.ctl') ? 0 : a ? MAP.ids.indexOf(a.dataset.r) + 1 : at(e, 6);
         el.classList.toggle('hit', v > 0); paint(v || (opt.mark ? MAP.ids.indexOf(opt.mark) + 1 : 0));
         const show = v && !lbl.length; tip.classList.toggle('on', !!show);
-        if (show) { const b = el.getBoundingClientRect(); tip.textContent = short(R[MAP.ids[v - 1]].n); tip.style.transform = `translate(${Math.min(e.clientX - b.left + 14, b.width - tip.offsetWidth - 8)}px,${Math.max(4, e.clientY - b.top - 34)}px)`; }
+        if (show) { const b = el.getBoundingClientRect(); tip.textContent = sn(R[MAP.ids[v - 1]]); tip.style.transform = `translate(${Math.min(e.clientX - b.left + 14, b.width - tip.offsetWidth - 8)}px,${Math.max(4, e.clientY - b.top - 34)}px)`; }
       }
       return;
     }
@@ -325,19 +401,20 @@ const MAPNAME = { crownlands: 'Crownlands', kalopo: 'Kalopo', selayu: 'Selayu', 
 // ───── views
 function world() {
   app.innerHTML = `<div class="wrap hero">
-    <h1>The World of Terrae</h1>
-    <p class="lede">A homebrew world of five continents, rival empires, sleeping dragons and restless dead. Tap any region on the map to open its page.</p>
+    <h1>${tr('The World of Terrae', 'Le monde de Terrae')}</h1>
+    <p class="lede">${tr('A homebrew world of five continents, rival empires, sleeping dragons and restless dead. Tap any region on the map to open its page.', 'Un monde homebrew de cinq continents, d\'empires rivaux, de dragons endormis et de morts sans repos. Touchez une région de la carte pour ouvrir sa page.')}</p>
     <div class="map mapw" id="m"></div>
-    <div class="grid">${D.continents.map(c => `<a class="card" href="#${c.id}"><h3>${c.n}</h3><p>${esc(c.s)}</p><small>${D.regions.filter(r => r.c === c.id).length} regions · ${c.realms.length} realms</small></a>`).join('')}</div>
+    <div class="grid">${D.continents.map(c => `<a class="card" href="#${c.id}"><h3>${c.n}</h3><p>${esc(c.s)}</p><small>${D.regions.filter(r => r.c === c.id).length} ${tr('regions', 'régions')} · ${c.realms.length} ${tr('realms', 'royaumes')}</small></a>`).join('')}</div>
   </div>
-  <section class="band"><div class="wrap two">
-    <div><h2>The Great Tapestry</h2><p class="lede">Beyond Terrae lie the Faerie and Shadow Planes, the Elemental Belt, the Astral Sea and the Outer Planes where gods hold court and souls find their rest.</p><a class="btn" href="#planes">Explore the planes</a></div>
-    <div><h2>The books</h2><p class="lede">Player Handbook, Book of Monsters, NPCs & Magic Items and the Atlases of Terrae.</p><a class="btn" href="https://itch.io" rel="noopener">Find them on itch.io</a><p class="sans" style="color:var(--mut);font-size:13px">Placeholder link: replace it with your itch.io page.</p></div>
+  <section class="band"><div class="wrap grid" style="gap:28px;margin-block:0">
+    <div><h2>${tr('The Chronicle', 'La Chronique')}</h2><p class="lede">${tr('From the birth of Terrae to the Age of Men: five ages, their wars, their gods, their dragons and the fall of empires.', 'De la naissance de Terrae à l\'Âge des Hommes : cinq âges, leurs guerres, leurs dieux, leurs dragons et la chute des empires.')}</p><a class="btn" href="#history">${tr('Read the history', 'Lire l\'histoire')}</a></div>
+    <div><h2>${tr('The Great Tapestry', 'La Grande Tapisserie')}</h2><p class="lede">${tr('Beyond Terrae lie the Faerie and Shadow Planes, the Elemental Belt, the Astral Sea and the Outer Planes where gods hold court and souls find their rest.', 'Au-delà de Terrae s\'étendent les Plans Féerique et de l\'Ombre, la Ceinture Élémentaire, la Mer Astrale et les Plans Extérieurs, où les dieux tiennent leur cour et où les âmes trouvent le repos.')}</p><a class="btn" href="#planes">${tr('Explore the planes', 'Explorer les plans')}</a></div>
+    <div><h2>${tr('The books', 'Les livres')}</h2><p class="lede">Player Handbook, Book of Monsters, NPCs & Magic Items ${tr('and the Atlases of Terrae.', 'et les Atlas de Terrae.')}</p><a class="btn" href="https://itch.io" rel="noopener">${tr('Find them on itch.io', 'Les trouver sur itch.io')}</a><p class="sans" style="color:var(--mut);font-size:13px">${tr('Placeholder link: replace it with your itch.io page.', 'Lien provisoire, à remplacer par la page itch.io.')}</p></div>
   </div></section>`;
   const small = innerWidth < 760;
-  mount($('#m'), 'maps/world-regions.webp', [], { cover: true, mask: 'maps/ids-world.png', alt: 'World map of Terrae with its ' + D.regions.length + ' regions',
-    labels: D.regions.map(r => ({ id: r.id, n: MAPNAME[r.id] || short(r.n), x: MAP.labels[r.id][0], y: MAP.labels[r.id][1] })),
-    zoom: small ? () => .33 : null, focus: small ? { x: 38.5, y: 29 } : null, hint: 'Drag · pinch or scroll to zoom · tap a region' });
+  mount($('#m'), 'maps/world-regions.webp', [], { cover: true, mask: 'maps/ids-world.png', alt: tr('World map of Terrae with its ', 'Carte du monde de Terrae et ses ') + D.regions.length + tr(' regions', ' régions'),
+    labels: D.regions.map(r => ({ id: r.id, n: MAPNAME[r.id] || short(ENR[r.id].n), x: MAP.labels[r.id][0], y: MAP.labels[r.id][1] })),
+    zoom: small ? () => .33 : null, focus: small ? { x: 38.5, y: 29 } : null, hint: tr('Drag · pinch or scroll to zoom · tap a region', 'Glisser · pincer pour zoomer · toucher une région') });
 }
 
 function continent(c) {
@@ -347,96 +424,127 @@ function continent(c) {
     <h1 style="font-size:clamp(34px,6vw,52px)">${c.n}</h1>
     <p class="lede">${linkify(c.s, c.id)}</p>
     <div class="two"><div class="map mapbig" id="m"></div>
-    <div>${c.realms.map(rl => `<div class="realm"><h2>${esc(rl)}</h2>${rs.filter(r => r.realm === rl).map(r => `<a href="#${r.id}"><span>${esc(short(r.n))}${(D.regionMaps || {})[r.id] ? ' <small style="color:var(--acc)">· map</small>' : ''}</span><small>${esc(r.cap.replace(/ \(.*/, ''))}</small></a>`).join('')}</div>`).join('')}</div></div>
+    <div>${c.realms.map(rl => `<div class="realm"><h2>${esc(rl)}</h2>${rs.filter(r => r.realm === rl).map(r => `<a href="#${r.id}"><span>${esc(sn(r))}${(D.regionMaps || {})[r.id] ? ' <small style="color:var(--acc)">· ' + tr('map', 'carte') + '</small>' : ''}</span><small>${esc(r.cap.replace(/ \(.*/, ''))}</small></a>`).join('')}</div>`).join('')}</div></div>
   </div>`;
-  mount($('#m'), c.map, [], { mask: `maps/ids-${c.id}.png`, alt: 'Map of ' + c.n, hint: 'Tap a region to open its page' });
+  mount($('#m'), c.map, [], { mask: `maps/ids-${c.id}.png`, alt: tr('Map of ', 'Carte : ') + c.n, hint: tr('Tap a region to open its page', 'Touchez une région pour ouvrir sa page') });
 }
 
 function region(r) {
   const c = C[r.c], kin = D.regions.filter(x => x.realm === r.realm && x.id !== r.id), rm = (D.regionMaps || {})[r.id];
-  const A = (window.TERRAE_ATLAS || {})[r.id];
+  const A = ATLAS[r.id];
   const LONG = /Settlements|Races|Alignments|Religions|Languages/;
-  const stats = A ? A.stats.map(([k, v]) => LONG.test(k) ? `<dt class="long">${esc(k)}</dt><dd class="long">${linkify(v, r.id)}</dd>` : `<dt>${esc(k)}</dt><dd>${linkify(v, r.id)}</dd>`).join('')
-    : `<dt>Allegiance</dt><dd>${esc(r.al)}</dd><dt>Ruler</dt><dd>${esc(r.rul)}</dd><dt>Capital</dt><dd>${esc(r.cap)}</dd>`;
+  const stats = A ? A.stats.map(([k, v]) => LONG.test(k) ? `<dt class="long">${esc(tr(k, FR.stats[k] || k))}</dt><dd class="long">${linkify(v, r.id)}</dd>` : `<dt>${esc(tr(k, FR.stats[k] || k))}</dt><dd>${linkify(v, r.id)}</dd>`).join('')
+    : `<dt>${tr('Allegiance', 'Allégeance')}</dt><dd>${esc(r.al)}</dd><dt>${tr('Ruler', 'Souverain')}</dt><dd>${esc(r.rul)}</dd><dt>${tr('Capital', 'Capitale')}</dt><dd>${esc(r.cap)}</dd>`;
   const sid = t => 's-' + t.toLowerCase().replace(/[^a-z]+/g, '-');
   let body, toc = [];
   if (A) {
-    body = A.sections.map(([h, ps], i) => { toc.push([sid(h), h.replace(/ and .*/, '')]); return `<h2 id="${sid(h)}">${esc(h)}</h2>${ps.map((p, j) => `<p${i === 0 && j === 0 ? ' class="drop"' : ''}>${linkify(p, r.id)}</p>`).join('')}`; }).join('');
+    body = A.sections.map(([h, ps], i) => { toc.push([sid(h), head(h).replace(/ (and|et) .*/, '')]); return `<h2 id="${sid(h)}">${esc(head(h))}</h2>${ps.map((p, j) => `<p${i === 0 && j === 0 ? ' class="drop"' : ''}>${linkify(p, r.id)}</p>`).join('')}`; }).join('');
     if (A.features.length) {
-      toc.push(['s-features', 'Places']);
-      body += `<h2 id="s-features">Geographical Features</h2>` + A.features.map(([g, subs]) => subs.map(([sh, items]) => `<h3>${esc(g === 'Landmarks' ? sh : sh)}</h3><ul class="feat">${items.map(([n, d]) => `<li><b>${esc(n)}</b>${linkify(d, r.id)}</li>`).join('')}</ul>`).join('')).join('');
+      toc.push(['s-features', tr('Places', 'Lieux')]);
+      body += `<h2 id="s-features">${tr('Geographical Features', 'Lieux et géographie')}</h2>` + A.features.map(([g, subs]) => subs.map(([sh, items]) => `<h3>${esc(head(sh))}</h3><ul class="feat">${items.map(([n, d]) => `<li><b>${esc(n)}</b>${linkify(d, r.id)}</li>`).join('')}</ul>`).join('')).join('');
     }
   } else {
     body = r.s.split('\n\n').map((p, j) => `<p${j === 0 ? ' class="drop"' : ''}>${linkify(p, r.id)}</p>`).join('') +
-      `<h2>Notable places</h2><ul class="feat">${r.p.map(([n, s]) => `<li><b>${esc(n)}</b>${linkify(s, r.id)}</li>`).join('')}</ul>`;
+      `<h2>${tr('Notable places', 'Lieux notables')}</h2><ul class="feat">${r.p.map(([n, s]) => `<li><b>${esc(n)}</b>${linkify(s, r.id)}</li>`).join('')}</ul>`;
   }
-  if (rm) toc.push(['s-map', 'Regional map']);
+  if (rm) toc.push(['s-map', tr('Regional map', 'Carte régionale')]);
   app.innerHTML = `<div class="wrap"><article>
     <div class="crumb"><a href="#world">Terrae</a> › <a href="#${c.id}">${c.n}</a> › ${esc(r.realm)}</div>
     <h1>${esc(r.n)}</h1>
     ${toc.length > 1 ? `<div class="toc">${toc.map(([id, t]) => `<button data-s="${id}">${esc(t)}</button>`).join('')}</div>` : ''}
     <div class="two">
       <div class="page">${body}</div>
-      <aside><div class="info"><h3>${esc(short(r.n))}</h3><dl>${stats}
+      <aside><div class="info"><h3>${esc(sn(r))}</h3><dl>${stats}
         <dt>Continent</dt><dd><a href="#${c.id}">${c.n}</a></dd></dl></div>
         <div class="map mini" id="m"></div>
-        ${kin.length ? `<h2 style="font-size:18px;margin:18px 0 8px;color:var(--gold2)">Also in ${esc(r.realm)}</h2><p class="sans" style="margin:0">${kin.map(k => `<a href="#${k.id}" style="color:var(--acc)">${esc(short(k.n))}</a>`).join(' · ')}</p>` : ''}
+        ${kin.length ? `<h2 style="font-size:18px;margin:18px 0 8px;color:var(--gold2)">${tr('Also in', 'Aussi :')} ${esc(r.realm)}</h2><p class="sans" style="margin:0">${kin.map(k => `<a href="#${k.id}" style="color:var(--acc)">${esc(sn(k))}</a>`).join(' · ')}</p>` : ''}
       </aside>
     </div>
-    ${rm ? `<h2 class="orn" id="s-map"><span>Regional map</span></h2><p class="sans" style="color:var(--mut);font-size:14px;margin:4px 0 10px">Tap a place on the map or in the list.</p><div class="map rmap" id="rm"></div><div class="pick" id="pk"><h3>${esc(short(r.n))}</h3><p>${rm.pts.length} places on this map. Choose one to read about it.</p></div>
+    ${rm ? `<h2 class="orn" id="s-map"><span>${tr('Regional map', 'Carte régionale')}</span></h2><p class="sans" style="color:var(--mut);font-size:14px;margin:4px 0 10px">${tr('Tap a place on the map or in the list.', 'Touchez un lieu sur la carte ou dans la liste.')}</p><div class="map rmap" id="rm"></div><div class="pick" id="pk"><h3>${esc(sn(r))}</h3><p>${rm.pts.length} ${tr('places on this map. Choose one to read about it.', 'lieux sur cette carte. Choisissez-en un pour en savoir plus.')}</p></div>
       <div class="chips">${rm.pts.map((p, i) => `<button data-p="${i}">${esc(p[0])}</button>`).join('')}</div>` : ''}
     </article></div>`;
   document.querySelectorAll('.toc button').forEach(b => b.onclick = () => document.getElementById(b.dataset.s).scrollIntoView({ behavior: 'smooth', block: 'start' }));
-  mount($('#m'), c.map, [], { mask: `maps/ids-${c.id}.png`, mark: r.id, cover: true, focus: { x: r.x, y: r.y }, alt: 'Location of ' + r.n });
+  mount($('#m'), c.map, [], { mask: `maps/ids-${c.id}.png`, mark: r.id, cover: true, focus: { x: r.x, y: r.y }, alt: tr('Location of ', 'Situation : ') + r.n });
   if (rm) {
-    const T = { capital: 'Capital', town: 'Settlement', fort: 'Keep or fort', temple: 'Temple', ruin: 'Ruin or wonder', nature: 'Land', water: 'Water' };
+    const T = LANG === 'fr' ? { capital: 'Capitale', town: 'Localité', fort: 'Donjon ou fort', temple: 'Temple', ruin: 'Ruine ou merveille', nature: 'Terre', water: 'Eaux' } : { capital: 'Capital', town: 'Settlement', fort: 'Keep or fort', temple: 'Temple', ruin: 'Ruin or wonder', nature: 'Land', water: 'Water' };
     const show = i => {
       const [n, t, , , d] = rm.pts[i];
       $('#pk').innerHTML = `<small>${T[t] || t}</small><h3>${esc(n)}</h3><p>${linkify(d, r.id)}</p>`;
       document.querySelectorAll('.chips button').forEach(b => b.classList.toggle('on', +b.dataset.p === i));
       document.querySelectorAll('#rm .hs').forEach(b => b.classList.toggle('sel', +b.dataset.i === i));
     };
-    mount($('#rm'), rm.map, rm.pts.map(([n, t, x, y]) => ({ n, t, x, y })), { pick: show, cover: true, focus: { x: rm.pts.reduce((a, p) => a + p[2], 0) / rm.pts.length, y: rm.pts.reduce((a, p) => a + p[3], 0) / rm.pts.length }, alt: 'Map of ' + r.n, hint: 'Drag · zoom · tap a place' });
+    mount($('#rm'), rm.map, rm.pts.map(([n, t, x, y]) => ({ n, t, x, y })), { pick: show, cover: true, focus: { x: rm.pts.reduce((a, p) => a + p[2], 0) / rm.pts.length, y: rm.pts.reduce((a, p) => a + p[3], 0) / rm.pts.length }, alt: tr('Map of ', 'Carte : ') + r.n, hint: tr('Drag · zoom · tap a place', 'Glisser · zoomer · toucher un lieu') });
     document.querySelector('.chips').addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (b) show(+b.dataset.p); });
   }
 }
 
 function planes() {
   const g = [...new Set(D.planes.map(p => p.g))];
-  app.innerHTML = `<div class="wrap planes"><div class="crumb"><a href="#world">Terrae</a> › The Great Tapestry</div>
-    <h1 style="font-size:clamp(34px,6vw,52px)">The Great Tapestry</h1>
-    <p class="lede">At the heart lie the Mortal Planes, bridged by the mists of the Ethereal Plane. The four Inner Planes circle them like a ring of stars; beyond the Astral Sea, the immovable Outer Planes anchor the cosmic order.</p>
+  app.innerHTML = `<div class="wrap planes"><div class="crumb"><a href="#world">Terrae</a> › ${tr('The Great Tapestry', 'La Grande Tapisserie')}</div>
+    <h1 style="font-size:clamp(34px,6vw,52px)">${tr('The Great Tapestry', 'La Grande Tapisserie')}</h1>
+    <p class="lede">${tr('At the heart lie the Mortal Planes, bridged by the mists of the Ethereal Plane. The four Inner Planes circle them like a ring of stars; beyond the Astral Sea, the immovable Outer Planes anchor the cosmic order.', 'Au cœur se trouvent les Plans mortels, reliés par les brumes du Plan Éthéré. Les quatre Plans intérieurs les entourent comme un anneau d\'étoiles ; au-delà de la Mer Astrale, les immuables Plans extérieurs ancrent l\'ordre cosmique.')}</p>
     ${g.map(n => `<h2>${n}</h2><div class="grid">${D.planes.filter(p => p.g === n).map(p => `<div class="card"><h3 style="font-size:19px">${esc(p.n)}</h3><p>${linkify(p.s)}</p></div>`).join('')}</div>`).join('')}</div>`;
+}
+
+// ───── history: overview, then one page per age
+const ROMAN = ['I', 'II', 'III', 'IV', 'V'], ageName = a => a[LANG][0].split(/ ?: /)[1].replace(/^l/, 'L'), ageRank = a => a[LANG][0].split(/ ?: /)[0];
+const LEN = [['over 40,000 years', 'plus de 40\u202f000 ans'], ['about 6,000 years', 'environ 6\u202f000 ans'], ['nearly 1,000 years', 'près de 1\u202f000 ans'], ['nearly 800 years', 'près de 800 ans'], ['to the present day', 'jusqu\'à nos jours']];
+function chronicle() {
+  app.innerHTML = `<div class="wrap"><div class="crumb"><a href="#world">Terrae</a> › ${tr('History', 'Histoire')}</div>
+    <h1 style="font-size:clamp(34px,6vw,52px)">${tr('The Chronicle of Terrae', 'La Chronique de Terrae')}</h1>
+    <p class="lede">${tr('The history of the Material Plane in five ages and', 'L\'histoire du Plan Matériel en cinq âges et')} ${HIST.ages.reduce((n, a) => n + a.ev.length, 0)} ${tr('events. Years are counted from the start of each age.', 'événements. Les années se comptent depuis le début de chaque âge.')}</p>
+    <div class="ages">${HIST.ages.map((a, i) => `<a class="card" href="#age-${i + 1}"><em>${ROMAN[i]}</em><h3>${esc(ageName(a))}</h3><p>${esc(a[LANG][1][0])}</p><small>${tr(...LEN[i])} · ${a.ev.length} ${tr('events', 'événements')}</small></a>`).join('')}</div>
+    <div class="page" style="max-width:900px;margin-inline:auto"><h2>${esc(HIST.birth[LANG][0])}</h2>${HIST.birth[LANG][1].map((p, j) => `<p${j || p.length < 120 ? '' : ' class="drop"'}>${linkify(p)}</p>`).join('')}</div>
+    <div class="pn"><span></span><a class="btn" href="#age-1">${esc(ageName(HIST.ages[0]))} →</a></div></div>`;
+}
+function age(n, ev) {
+  const a = HIST.ages[n - 1], prev = HIST.ages[n - 2], next = HIST.ages[n];
+  app.innerHTML = `<div class="wrap" style="max-width:936px"><div class="crumb"><a href="#world">Terrae</a> › <a href="#history">${tr('History', 'Histoire')}</a> › ${esc(ageRank(a))}</div>
+    <h1 style="font-size:clamp(32px,6vw,52px)">${esc(ageName(a))}</h1>
+    <div class="agenav">${HIST.ages.map((x, i) => `<a href="#age-${i + 1}"${i === n - 1 ? ' class="on" aria-current="page"' : ''}>${ROMAN[i]} · ${esc(ageName(x).replace(/^(The |L')/, '').replace(/^Âge (du |des )|^Age of /, ''))}</a>`).join('')}</div>
+    <div class="page" style="max-width:900px">${a[LANG][1].map((p, j) => `<p${j || p.length < 120 ? '' : ' class="drop"'}>${linkify(p)}</p>`).join('')}</div>
+    <h2 class="orn"><span>${tr('Notable events', 'Événements marquants')}</span></h2>
+    <ol class="tl">${a.ev.map((e, i) => `<li id="ev-${i}"${String(i) === ev ? ' class="hit"' : ''}><time>${esc(e[LANG][0])}</time><h3>${esc(e[LANG][1])}</h3><p>${linkify(e[LANG][2])}</p></li>`).join('')}</ol>
+    <div class="pn">${prev ? `<a class="btn" href="#age-${n - 1}">← ${esc(ageName(prev))}</a>` : `<a class="btn" href="#history">← ${tr('History', 'Histoire')}</a>`}${next ? `<a class="btn" href="#age-${n + 1}">${esc(ageName(next))} →</a>` : ''}</div></div>`;
 }
 
 function route() {
   viewers.forEach(v => v.destroy()); viewers = [];
   const id = decodeURIComponent(location.hash.slice(1)) || 'world';
-  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.id === id || (R[id] && R[id].c === a.dataset.id)));
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.id === id || (R[id] && R[id].c === a.dataset.id) || (/^age-/.test(id) && a.dataset.id === 'history')));
+  const ag = id.match(/^age-([1-5])(?:-(\d+))?$/);
   if (C[id]) { continent(C[id]); document.title = C[id].n + ' · Terrae'; }
   else if (R[id]) { region(R[id]); document.title = R[id].n + ' · Terrae'; }
-  else if (id === 'planes') { planes(); document.title = 'The Great Tapestry · Terrae'; }
+  else if (id === 'planes') { planes(); document.title = tr('The Great Tapestry', 'La Grande Tapisserie') + ' · Terrae'; }
+  else if (id === 'history') { chronicle(); document.title = tr('History', 'Histoire') + ' · Terrae'; }
+  else if (ag) { age(+ag[1], ag[2]); document.title = ageName(HIST.ages[ag[1] - 1]) + ' · Terrae'; }
   else { world(); document.title = 'World of Terrae'; }
   window.scrollTo(0, 0); $('#res').style.display = 'none';
+  const hit = $('.tl .hit'); if (hit) hit.scrollIntoView({ block: 'center' });
 }
-addEventListener('hashchange', route); route();
 
 // ───── search: regions, rulers, capitals, places, planes
-const idx = [];
-D.continents.forEach(c => idx.push({ t: c.n, s: 'Continent', h: c.id, k: c.n + ' ' + c.s }));
-D.regions.forEach(r => {
-  const A = (window.TERRAE_ATLAS || {})[r.id];
-  idx.push({ t: r.n, s: C[r.c].n + ' · ' + r.realm, h: r.id, k: [r.n, r.rul, r.cap, r.al, r.s].join(' ') + (A ? ' ' + A.sections.map(x => x[1].join(' ')).join(' ') + ' ' + A.stats.map(x => x[1]).join(' ') : '') });
-  if (A) { A.features.forEach(([, subs]) => subs.forEach(([, items]) => items.forEach(([n, d]) => idx.push({ t: n, s: 'Place in ' + short(r.n), h: r.id, k: n + ' ' + d })))); }
-  else r.p.forEach(([n, s]) => idx.push({ t: n, s: 'Place in ' + short(r.n), h: r.id, k: n + ' ' + s }));
-});
-D.planes.forEach(p => idx.push({ t: p.n, s: p.g, h: 'planes', k: p.n + ' ' + p.s }));
+let idx = [];
+function index() {
+  idx = [];
+  D.continents.forEach(c => idx.push({ t: c.n, s: 'Continent', h: c.id, k: c.n + ' ' + c.s }));
+  D.regions.forEach(r => {
+    const A = ATLAS[r.id], where = tr('Place in ', 'Lieu : ') + sn(r);
+    idx.push({ t: r.n, s: C[r.c].n + ' · ' + r.realm, h: r.id, k: [r.n, ENR[r.id].n, r.rul, r.cap, r.al, r.s].join(' ') + (A ? ' ' + A.sections.map(x => x[1].join(' ')).join(' ') + ' ' + A.stats.map(x => x[1]).join(' ') : '') });
+    if (A) A.features.forEach(([, subs]) => subs.forEach(([, items]) => items.forEach(([n, d]) => idx.push({ t: n, s: where, h: r.id, k: n + ' ' + d }))));
+    else r.p.forEach(([n, s]) => idx.push({ t: n, s: where, h: r.id, k: n + ' ' + s }));
+  });
+  HIST.ages.forEach((a, i) => a.ev.forEach((e, j) => idx.push({ t: e[LANG][1], s: ageName(a) + ' · ' + e[LANG][0], h: `age-${i + 1}-${j}`, k: e[LANG].join(' ') })));
+  D.planes.forEach(p => idx.push({ t: p.n, s: p.g, h: 'planes', k: p.n + ' ' + p.s }));
+}
+localize(); chrome(); index(); addEventListener('hashchange', route); route();
+
 const q = $('#q'), res = $('#res'), norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 q.addEventListener('input', () => {
   const v = norm(q.value.trim());
   if (v.length < 2) { res.style.display = 'none'; return; }
   const hits = idx.map(e => ({ e, sc: norm(e.t).includes(v) ? (norm(e.t).startsWith(v) ? 0 : 1) : norm(e.k).includes(v) ? 2 : 9 })).filter(x => x.sc < 9).sort((a, b) => a.sc - b.sc).slice(0, 12);
-  res.innerHTML = hits.length ? hits.map(({ e }) => `<a href="#${e.h}">${esc(e.t)}<small>${esc(e.s)}</small></a>`).join('') : '<a>No result<small>Try a ruler, a city or a place</small></a>';
+  res.innerHTML = hits.length ? hits.map(({ e }) => `<a href="#${e.h}">${esc(e.t)}<small>${esc(e.s)}</small></a>`).join('') : `<a>${tr('No result', 'Aucun résultat')}<small>${tr('Try a ruler, a city or a place', 'Essayez un souverain, une ville ou un événement')}</small></a>`;
   res.style.display = 'block';
 });
 res.addEventListener('click', () => { q.value = ''; res.style.display = 'none'; });
