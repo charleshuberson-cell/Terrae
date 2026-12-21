@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World of Terrae</title>
+<meta name="claude:search" content="An interactive atlas and wiki for a homebrew 5e fantasy world. Visitors explore a zoomable world map, click a continent to open its own map, then open wiki pages for each nation with rulers, capitals, lore and notable places. Dark violet parchment style like an old fantasy atlas, with search and cross-links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1d1930;--bg2:#272140;--card:#2f2850;--ink:#efe6d2;--mut:#b9add0;--parch:#f1e3c2;--pink:#2a1d14;--acc:#e8b84a;--line:#4a3f6e}
+:root[data-theme=light]{color-scheme:light;--bg:#efe6d2;--bg2:#e4d8bd;--card:#f8f1e1;--ink:#24192e;--mut:#5d4e6e;--line:#cbbb98;--acc:#8a5a00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Alegreya,Georgia,serif;overflow-x:clip}
+a{color:inherit}h1,h2,h3{font-family:"Uncial Antiqua",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.sans{font-family:"Alegreya Sans",system-ui,sans-serif}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:"Uncial Antiqua",serif;font-size:24px;text-decoration:none;background:var(--parch);color:#2a1d14;padding:2px 12px;border:3px double #2a1d14}
+nav{display:flex;gap:4px;flex-wrap:wrap;flex:1}
+nav a{text-decoration:none;padding:8px 10px;border-radius:6px;font-family:"Alegreya Sans",sans-serif;font-weight:500;font-size:15px;color:var(--mut)}
+nav a:hover,nav a.on{color:var(--ink);background:var(--bg2)}
+.search{position:relative;flex:1 1 220px;max-width:340px}
+.search input{width:100%;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--bg2);padding:0 16px;font-size:16px}
+#res{position:absolute;right:0;left:0;top:50px;background:var(--card);border:1px solid var(--line);border-radius:12px;max-height:60vh;overflow:auto;display:none;box-shadow:0 12px 30px #0006}
+#res a{display:block;padding:10px 14px;text-decoration:none;border-bottom:1px solid var(--line)}
+#res a:hover,#res a:focus{background:var(--bg2)}
+#res small{display:block;color:var(--mut);font-size:13px}
+@media(max-width:760px){header{position:static}nav{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto}nav a{flex:none}.search{max-width:none}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#world">Terrae</a>
+  <nav id="nav"></nav>
+  <div class="search"><input id="q" type="search" placeholder="Search the wiki…" aria-label="Search the wiki" autocomplete="off"><div id="res"></div></div>
+</div></header>
+
+<style>
+.map{position:relative;overflow:hidden;background:#2b2442;border-radius:14px;touch-action:none;user-select:none;cursor:grab;border:1px solid var(--line)}
+.map.drag{cursor:grabbing}
+.layer{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.layer img{display:block;width:100%;height:auto;pointer-events:none}
+.hs{position:absolute;transform:translate(-50%,-50%) scale(var(--k,1));border:0;background:none;padding:0;cursor:pointer;width:44px;height:44px}
+.hs::before{content:"";position:absolute;inset:8px;border-radius:50%;border:2px solid var(--acc);background:#e8b84a33;box-shadow:0 0 0 0 #e8b84a88;animation:pulse 2.4s infinite}
+.hs.big{width:120px;height:120px}.hs.big::before{inset:30px}
+.hs span{position:absolute;left:50%;top:100%;transform:translateX(-50%);white-space:nowrap;background:var(--parch);color:#2a1d14;font:700 14px "Alegreya Sans",sans-serif;padding:3px 9px;border:2px solid #2a1d14;opacity:0;transition:.15s;pointer-events:none}
+.hs:hover span,.hs:focus span,.hs.show span{opacity:1}
+@keyframes pulse{70%{box-shadow:0 0 0 14px #e8b84a00}100%{box-shadow:0 0 0 0 #e8b84a00}}
+.hs.sm{width:34px;height:34px}.hs.sm::before{inset:9px;animation:none;background:#e8b84a55}
+.hs.t-water::before{border-color:#7fb4ff;background:#7fb4ff44}.hs.t-nature::before{border-color:#9be37a;background:#9be37a44}
+.hs.t-fort::before,.hs.t-ruin::before{border-color:#f08a6a;background:#f08a6a44}.hs.t-temple::before{border-color:#fff;background:#ffffff44}
+.hs.sel::before{inset:4px;border-width:3px;background:#e8b84a88}.hs.sel span{opacity:1}
+.ctl{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.ctl button{width:44px;height:44px;border-radius:10px;border:1px solid #0006;background:var(--parch);color:#2a1d14;font:700 20px "Alegreya Sans",sans-serif;cursor:pointer}
+.hint{position:absolute;left:12px;bottom:10px;font:500 13px "Alegreya Sans",sans-serif;color:#efe6d2;background:#0008;padding:4px 10px;border-radius:12px;pointer-events:none}
+</style>
+
+<main id="app"></main>
+
+<style>
+.hero{padding-top:22px;padding-bottom:10px}
+.mapw{height:clamp(320px,56vw,640px)}
+.hero h1{font-size:clamp(34px,6vw,52px)}
+.lede{max-width:68ch;color:var(--mut);margin:8px 0 18px}
+.mapbig{height:min(62vh,640px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px;margin:18px 0}
+.card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card:hover{border-color:var(--acc)}
+.card h3{font-size:22px;margin-bottom:6px}
+.card p{margin:0;color:var(--mut);font-size:15.5px}
+.card small{display:block;margin-top:8px;color:var(--acc);font:700 13px "Alegreya Sans",sans-serif}
+section.band{background:var(--bg2);margin-top:30px;padding:30px 0;border-block:1px solid var(--line)}
+.band h2{font-size:30px;margin-bottom:8px}
+.crumb{font:500 14px "Alegreya Sans",sans-serif;color:var(--mut);margin:18px 0 6px}
+.crumb a{color:var(--acc)}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:10px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}article aside{order:-1}}
+.realm h2{font-size:22px;margin:22px 0 8px;color:var(--acc)}
+.realm a{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:8px;text-decoration:none;border-bottom:1px solid var(--line)}
+.realm a:hover{background:var(--card)}
+.realm a small{color:var(--mut);font:500 13px "Alegreya Sans",sans-serif;text-align:end}
+article h1{font-size:clamp(32px,5vw,48px);margin-bottom:12px}
+article p{max-width:68ch}
+article p a,.places a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}
+.info{background:var(--parch);color:#2a1d14;border:3px double #2a1d14;padding:14px 16px}
+.info h3{font-size:20px;margin-bottom:8px;text-align:center}
+.info dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:15.5px}
+.info dt{font:700 13px "Alegreya Sans",sans-serif;padding-top:3px}
+.info dd{margin:0}.info a{color:#6b3a00}
+.mini{height:300px;margin-top:14px}
+.places{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.places li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.places b{display:block;font-family:"Alegreya Sans",sans-serif}
+.places span{color:var(--mut);font-size:15px}
+.rmap{height:clamp(300px,52vw,620px)}
+.pick{background:var(--parch);color:#2a1d14;border:3px double #2a1d14;padding:14px 16px;margin-top:12px;min-height:96px}
+.pick h3{font-size:22px}.pick small{font:700 13px "Alegreya Sans",sans-serif;color:#6b3a00}.pick p{margin:6px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.chips button{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:8px 12px;font:500 14px "Alegreya Sans",sans-serif;cursor:pointer;min-height:40px}
+.chips button:hover,.chips button.on{border-color:var(--acc);color:var(--acc)}
+.planes h2{color:var(--acc);font-size:24px;margin:24px 0 10px}
+footer{padding:30px 0 40px;color:var(--mut);font:500 14px "Alegreya Sans",sans-serif;border-top:1px solid var(--line);margin-top:30px}
+.btn{display:inline-block;background:var(--acc);color:#1d1930;text-decoration:none;font:700 16px "Alegreya Sans",sans-serif;padding:12px 18px;border-radius:10px;min-height:44px}
+</style>
+
+<footer><div class="wrap">World of Terrae — homebrew setting, 5e compatible. Maps and lore by their author. This wiki is generated from <code>data.js</code>.</div></footer>
+
+<script src="data.js"></script>
+<script>
+{
+const D = window.TERRAE, $ = s => document.querySelector(s), app = $('#app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const C = Object.fromEntries(D.continents.map(c => [c.id, c]));
+const R = Object.fromEntries(D.regions.map(r => [r.id, r]));
+
+// Names that become wiki links inside text: full names + short names ("Gault", "Khalor"…)
+const short = n => n.replace(/^(Duchy|Kingdom|Tetrarchy|Province|Colony|County|Wilds|Free Towns|Dwarven Holds|Orc Hordes|Frozen Realm|Tribes|Jungles|Mountains|Tundra|Canyons|Blightlands|Forest|City-State|Archipelago|Free City|Emirates|Isle|Frozen Wastes|Crownlands) of (the )?/, '').replace(/^The /, '');
+const links = [];
+D.regions.forEach(r => { links.push([r.n, r.id]); const s = short(r.n); if (s !== r.n) links.push([s, r.id]); });
+D.continents.forEach(c => links.push([c.n, c.id]));
+links.sort((a, b) => b[0].length - a[0].length);
+const rx = new RegExp('\\b(' + links.map(l => l[0].replace(/[.*+?^${}()|[\]\\']/g, '\\$&')).join('|') + ')\\b', 'g');
+const L = Object.fromEntries(links);
+function linkify(text, self) {
+  const seen = new Set();
+  return esc(text).replace(rx, m => { const id = L[m]; if (!id || id === self || seen.has(id)) return m; seen.add(id); return `<a href="#${id}">${m}</a>`; });
+}
+
+// ───── nav
+$('#nav').innerHTML = D.continents.map(c => `<a href="#${c.id}" data-id="${c.id}">${c.n}</a>`).join('') + `<a href="#planes" data-id="planes">Planes</a>`;
+
+// ───── map viewer (drag, wheel, pinch, buttons)
+function mapViewer(el, src, spots, opt = {}) {
+  el.innerHTML = `<div class="layer"><img alt="${esc(opt.alt || 'Map')}" src="${src}">${spots.map((s, i) =>
+    `<button class="hs${opt.big ? ' big' : ''}${opt.pick ? ' sm t-' + s.t : ''}${s.on ? ' show' : ''}" style="left:${s.x}%;top:${s.y}%" data-go="${s.id || ''}" data-i="${i}" aria-label="${esc(s.n)}"><span>${esc(s.n)}</span></button>`).join('')}</div>
+    <div class="ctl"><button data-z="1.4" aria-label="Zoom in">+</button><button data-z="0.7" aria-label="Zoom out">−</button><button data-z="0" aria-label="Reset view">⟲</button></div>
+    ${opt.hint ? `<div class="hint">${opt.hint}</div>` : ''}`;
+  const layer = el.querySelector('.layer'), img = el.querySelector('img');
+  let k = 1, tx = 0, ty = 0, base = 1, moved = false;
+  const pts = new Map(); let last = null;
+  function fit() {
+    const W = el.clientWidth, H = el.clientHeight, iw = img.naturalWidth, ih = img.naturalHeight;
+    if (!iw) return;
+    layer.style.width = iw + 'px';
+    base = opt.cover ? Math.max(W / iw, H / ih) : Math.min(W / iw, H / ih);
+    k = base;
+    if (opt.focus) { tx = W / 2 - opt.focus.x / 100 * iw * k; ty = H / 2 - opt.focus.y / 100 * ih * k; }
+    else { tx = (W - iw * k) / 2; ty = (H - ih * k) / 2; }
+    clamp(); draw();
+  }
+  function clamp() {
+    const W = el.clientWidth, H = el.clientHeight, w = img.naturalWidth * k, h = img.naturalHeight * k;
+    tx = w < W ? (W - w) / 2 : Math.min(0, Math.max(W - w, tx));
+    ty = h < H ? (H - h) / 2 : Math.min(0, Math.max(H - h, ty));
+  }
+  function draw() { layer.style.transform = `translate(${tx}px,${ty}px) scale(${k})`; layer.style.setProperty('--k', 1 / k); }
+  function zoom(f, cx, cy) {
+    const nk = Math.min(base * 6, Math.max(base, k * f));
+    tx = cx - (cx - tx) * nk / k; ty = cy - (cy - ty) * nk / k; k = nk; clamp(); draw();
+  }
+  img.complete ? fit() : img.addEventListener('load', fit);
+  const ro = new ResizeObserver(fit); ro.observe(el);
+  el.addEventListener('wheel', e => { e.preventDefault(); const b = el.getBoundingClientRect(); zoom(e.deltaY < 0 ? 1.15 : 0.87, e.clientX - b.left, e.clientY - b.top); }, { passive: false });
+  el.addEventListener('pointerdown', e => {
+    if (e.target.closest('.ctl')) return;
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = false; last = null; el.classList.add('drag');
+  });
+  el.addEventListener('pointermove', e => {
+    if (!pts.has(e.pointerId)) return;
+    const p = pts.get(e.pointerId), dx = e.clientX - p.x, dy = e.clientY - p.y;
+    if (Math.abs(dx) + Math.abs(dy) > 4 && !moved) { moved = true; try { el.setPointerCapture(e.pointerId); } catch (_) {} }
+    if (pts.size === 1 && moved) { tx += dx; ty += dy; clamp(); draw(); }
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pts.size === 2) {
+      const [a, b] = [...pts.values()], d = Math.hypot(a.x - b.x, a.y - b.y), r = el.getBoundingClientRect();
+      if (last) zoom(d / last, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top);
+      last = d; moved = true;
+    }
+  });
+  const up = e => { pts.delete(e.pointerId); if (pts.size < 2) last = null; if (!pts.size) el.classList.remove('drag'); };
+  el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+  el.addEventListener('click', e => {
+    const z = e.target.closest('[data-z]');
+    if (z) { const f = +z.dataset.z; if (!f) fit(); else zoom(f, el.clientWidth / 2, el.clientHeight / 2); return; }
+    const h = e.target.closest('[data-go]');
+    if (h && !moved) { if (opt.pick) { el.querySelectorAll('.hs').forEach(b => b.classList.toggle('sel', b === h)); opt.pick(+h.dataset.i); } else location.hash = h.dataset.go; }
+  });
+  return { destroy: () => ro.disconnect() };
+}
+
+let viewers = [];
+function mount(el, ...a) { viewers.push(mapViewer(el, ...a)); }
+
+// ───── views
+function world() {
+  app.innerHTML = `<div class="wrap hero">
+    <h1>The World of Terrae</h1>
+    <p class="lede">A homebrew world of five continents, rival empires, sleeping dragons and restless dead. Drag and zoom the map, then pick a continent to explore its nations.</p>
+    <div class="map mapw" id="m"></div>
+    <div class="grid">${D.continents.map(c => `<a class="card" href="#${c.id}"><h3>${c.n}</h3><p>${esc(c.s)}</p><small>${D.regions.filter(r => r.c === c.id).length} regions · ${c.realms.length} realms</small></a>`).join('')}</div>
+  </div>
+  <section class="band"><div class="wrap two">
+    <div><h2>The Great Tapestry</h2><p class="lede">Beyond Terrae lie the Faerie and Shadow Planes, the Elemental Belt, the Astral Sea and the Outer Planes where gods hold court and souls find their rest.</p><a class="btn" href="#planes">Explore the planes</a></div>
+    <div><h2>The books</h2><p class="lede">Player Handbook, Book of Monsters, NPCs & Magic Items and the Atlases of Terrae.</p><a class="btn" href="https://itch.io" rel="noopener">Find them on itch.io</a><p class="sans" style="color:var(--mut);font-size:13px">Placeholder link: replace it with your itch.io page.</p></div>
+  </div></section>`;
+  mount($('#m'), 'maps/world.jpg', D.continents.map(c => ({ id: c.id, n: c.n, x: c.x, y: c.y, on: true })), { big: true, cover: true, alt: 'World map of Terrae', hint: 'Drag · pinch or scroll to zoom · tap a continent' });
+}
+
+function continent(c) {
+  const rs = D.regions.filter(r => r.c === c.id);
+  app.innerHTML = `<div class="wrap">
+    <div class="crumb"><a href="#world">Terrae</a> › ${c.n}</div>
+    <h1 style="font-size:clamp(34px,6vw,52px)">${c.n}</h1>
+    <p class="lede">${linkify(c.s, c.id)}</p>
+    <div class="two"><div class="map mapbig" id="m"></div>
+    <div>${c.realms.map(rl => `<div class="realm"><h2>${esc(rl)}</h2>${rs.filter(r => r.realm === rl).map(r => `<a href="#${r.id}"><span>${esc(short(r.n))}${(D.regionMaps || {})[r.id] ? ' <small style="color:var(--acc)">· map</small>' : ''}</span><small>${esc(r.cap.replace(/ \(.*/, ''))}</small></a>`).join('')}</div>`).join('')}</div></div>
+  </div>`;
+  mount($('#m'), c.map, rs.map(r => ({ id: r.id, n: r.n, x: r.x, y: r.y })), { alt: 'Map of ' + c.n, hint: 'Tap a region to open its page' });
+}
+
+function region(r) {
+  const c = C[r.c], kin = D.regions.filter(x => x.realm === r.realm && x.id !== r.id), rm = (D.regionMaps || {})[r.id];
+  app.innerHTML = `<div class="wrap"><article>
+    <div class="crumb"><a href="#world">Terrae</a> › <a href="#${c.id}">${c.n}</a> › ${esc(r.realm)}</div>
+    <div class="two">
+      <div><h1>${esc(r.n)}</h1>${r.s.split('\n\n').map(p => `<p>${linkify(p, r.id)}</p>`).join('')}
+        <h2 style="font-size:26px;margin-top:26px">Notable places</h2>
+        <ul class="places">${r.p.map(([n, s]) => `<li><b>${esc(n)}</b><span>${linkify(s, r.id)}</span></li>`).join('')}</ul>
+        ${kin.length ? `<h2 style="font-size:22px;margin-top:22px">Also in ${esc(r.realm)}</h2><p>${kin.map(k => `<a href="#${k.id}">${esc(k.n)}</a>`).join(' · ')}</p>` : ''}
+      </div>
+      <aside><div class="info"><h3>${esc(short(r.n))}</h3><dl>
+        <dt>Allegiance</dt><dd>${esc(r.al)}</dd><dt>Ruler</dt><dd>${esc(r.rul)}</dd><dt>Capital</dt><dd>${esc(r.cap)}</dd>
+        <dt>Continent</dt><dd><a href="#${c.id}">${c.n}</a></dd></dl></div>
+        <div class="map mini" id="m"></div></aside>
+    </div>
+    ${rm ? `<h2 style="font-size:28px;margin-top:30px">Regional map</h2><p class="sans" style="color:var(--mut);font-size:14px;margin:4px 0 10px">Tap a place on the map or in the list.</p><div class="map rmap" id="rm"></div><div class="pick" id="pk"><h3>${esc(short(r.n))}</h3><p>${rm.pts.length} places on this map. Choose one to read about it.</p></div>
+      <div class="chips">${rm.pts.map((p, i) => `<button data-p="${i}">${esc(p[0])}</button>`).join('')}</div>` : ''}
+    </article></div>`;
+  mount($('#m'), c.map, [{ id: c.id, n: short(r.n), x: r.x, y: r.y, on: true }], { cover: true, focus: { x: r.x, y: r.y }, alt: 'Location of ' + r.n });
+  if (rm) {
+    const T = { capital: 'Capital', town: 'Settlement', fort: 'Keep or fort', temple: 'Temple', ruin: 'Ruin or wonder', nature: 'Land', water: 'Water' };
+    const show = i => {
+      const [n, t, , , d] = rm.pts[i];
+      $('#pk').innerHTML = `<small>${T[t] || t}</small><h3>${esc(n)}</h3><p>${linkify(d, r.id)}</p>`;
+      document.querySelectorAll('.chips button').forEach(b => b.classList.toggle('on', +b.dataset.p === i));
+      document.querySelectorAll('#rm .hs').forEach(b => b.classList.toggle('sel', +b.dataset.i === i));
+    };
+    mount($('#rm'), rm.map, rm.pts.map(([n, t, x, y]) => ({ n, t, x, y })), { pick: show, cover: true, focus: { x: rm.pts.reduce((a, p) => a + p[2], 0) / rm.pts.length, y: rm.pts.reduce((a, p) => a + p[3], 0) / rm.pts.length }, alt: 'Map of ' + r.n, hint: 'Drag · zoom · tap a place' });
+    document.querySelector('.chips').addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (b) show(+b.dataset.p); });
+  }
+}
+
+function planes() {
+  const g = [...new Set(D.planes.map(p => p.g))];
+  app.innerHTML = `<div class="wrap planes"><div class="crumb"><a href="#world">Terrae</a> › The Great Tapestry</div>
+    <h1 style="font-size:clamp(34px,6vw,52px)">The Great Tapestry</h1>
+    <p class="lede">At the heart lie the Mortal Planes, bridged by the mists of the Ethereal Plane. The four Inner Planes circle them like a ring of stars; beyond the Astral Sea, the immovable Outer Planes anchor the cosmic order.</p>
+    ${g.map(n => `<h2>${n}</h2><div class="grid">${D.planes.filter(p => p.g === n).map(p => `<div class="card"><h3 style="font-size:19px">${esc(p.n)}</h3><p>${linkify(p.s)}</p></div>`).join('')}</div>`).join('')}</div>`;
+}
+
+function route() {
+  viewers.forEach(v => v.destroy()); viewers = [];
+  const id = decodeURIComponent(location.hash.slice(1)) || 'world';
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.id === id || (R[id] && R[id].c === a.dataset.id)));
+  if (C[id]) { continent(C[id]); document.title = C[id].n + ' · Terrae'; }
+  else if (R[id]) { region(R[id]); document.title = R[id].n + ' · Terrae'; }
+  else if (id === 'planes') { planes(); document.title = 'The Great Tapestry · Terrae'; }
+  else { world(); document.title = 'World of Terrae'; }
+  window.scrollTo(0, 0); $('#res').style.display = 'none';
+}
+addEventListener('hashchange', route); route();
+
+// ───── search: regions, rulers, capitals, places, planes
+const idx = [];
+D.continents.forEach(c => idx.push({ t: c.n, s: 'Continent', h: c.id, k: c.n + ' ' + c.s }));
+D.regions.forEach(r => {
+  idx.push({ t: r.n, s: C[r.c].n + ' · ' + r.realm, h: r.id, k: [r.n, r.rul, r.cap, r.al, r.s].join(' ') });
+  r.p.forEach(([n, s]) => idx.push({ t: n, s: 'Place in ' + short(r.n), h: r.id, k: n + ' ' + s }));
+});
+D.planes.forEach(p => idx.push({ t: p.n, s: p.g, h: 'planes', k: p.n + ' ' + p.s }));
+const q = $('#q'), res = $('#res'), norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+q.addEventListener('input', () => {
+  const v = norm(q.value.trim());
+  if (v.length < 2) { res.style.display = 'none'; return; }
+  const hits = idx.map(e => ({ e, sc: norm(e.t).includes(v) ? (norm(e.t).startsWith(v) ? 0 : 1) : norm(e.k).includes(v) ? 2 : 9 })).filter(x => x.sc < 9).sort((a, b) => a.sc - b.sc).slice(0, 12);
+  res.innerHTML = hits.length ? hits.map(({ e }) => `<a href="#${e.h}">${esc(e.t)}<small>${esc(e.s)}</small></a>`).join('') : '<a>No result<small>Try a ruler, a city or a place</small></a>';
+  res.style.display = 'block';
+});
+res.addEventListener('click', () => { q.value = ''; res.style.display = 'none'; });
+document.addEventListener('click', e => { if (!e.target.closest('.search')) res.style.display = 'none'; });
+}
+</script>
+</body>
+</html>
