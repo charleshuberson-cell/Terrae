@@ -6,7 +6,7 @@
 <title>World of Terrae</title>
 <meta name="claude:search" content="An interactive atlas and wiki for a homebrew 5e fantasy world. Visitors explore a zoomable world map, click a continent to open its own map, then open wiki pages for each nation with rulers, capitals, lore and notable places. Dark violet parchment style like an old fantasy atlas, with search and cross-links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;600;700&family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@500;700&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#1d1930;--bg2:#272140;--card:#2f2850;--ink:#efe6d2;--mut:#b9add0;--parch:#f1e3c2;--pink:#2a1d14;--acc:#e8b84a;--line:#4a3f6e}
 :root[data-theme=light]{color-scheme:light;--bg:#efe6d2;--bg2:#e4d8bd;--card:#f8f1e1;--ink:#24192e;--mut:#5d4e6e;--line:#cbbb98;--acc:#8a5a00}
@@ -110,9 +110,63 @@ footer{padding:30px 0 40px;color:var(--mut);font:500 14px "Alegreya Sans",sans-s
 .btn{display:inline-block;background:var(--acc);color:#1d1930;text-decoration:none;font:700 16px "Alegreya Sans",sans-serif;padding:12px 18px;border-radius:10px;min-height:44px}
 </style>
 
+<style>
+/* ───── Fantasy theme */
+:root{--bg:#14101c;--bg2:#1f1830;--card:#231b35;--line:#4b3a66;--acc:#e3b04b;--gold2:#f6d98a;--ink:#efe6d2;--mut:#bfb2d4;--parch:#f2e4c4}
+body{background-color:var(--bg);
+ background-image:
+  radial-gradient(1200px 600px at 15% -10%,#3b2a5c88,transparent 60%),
+  radial-gradient(900px 500px at 100% 0%,#5a2f1f55,transparent 60%),
+  radial-gradient(1400px 900px at 50% 120%,#0b0a12,transparent 70%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .8 0 0 0 0 .6 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cg fill='%23f6d98a'%3E%3Ccircle cx='23' cy='41' r='.8' opacity='.35'/%3E%3Ccircle cx='170' cy='22' r='.6' opacity='.25'/%3E%3Ccircle cx='260' cy='130' r='.9' opacity='.3'/%3E%3Ccircle cx='90' cy='210' r='.6' opacity='.2'/%3E%3Ccircle cx='210' cy='270' r='.7' opacity='.25'/%3E%3Ccircle cx='130' cy='120' r='.5' opacity='.2'/%3E%3C/g%3E%3C/svg%3E");
+ background-attachment:fixed,fixed,fixed,scroll,scroll}
+h1,.logo{font-family:"Cinzel Decorative","Cinzel",Georgia,serif;font-weight:700;letter-spacing:.02em}
+h2,h3{font-family:"Cinzel",Georgia,serif;font-weight:600;letter-spacing:.03em}
+h1{background:linear-gradient(180deg,var(--gold2),var(--acc) 60%,#b07a22);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 2px 18px #e3b04b22}
+header{background:color-mix(in srgb,#120e19 88%,transparent);border-bottom:0;box-shadow:0 1px 0 #e3b04b55,0 6px 20px #0008}
+.logo{background:none;color:var(--gold2);border:0;padding:2px 4px;font-size:26px;text-shadow:0 0 14px #e3b04b55}
+nav a{font-family:"Cinzel",serif;font-weight:600;letter-spacing:.04em;font-size:14px}
+nav a.on{color:var(--gold2);background:#e3b04b1a}
+.card{background:linear-gradient(180deg,#2a2040,#1d1630);border:1px solid #e3b04b44;box-shadow:inset 0 0 0 4px #14101c,inset 0 0 0 5px #e3b04b22,0 10px 30px #0006}
+.card:hover{border-color:var(--acc);box-shadow:inset 0 0 0 4px #14101c,inset 0 0 0 5px #e3b04b66,0 10px 30px #0008}
+.card h3{color:var(--gold2)}
+section.band{background:linear-gradient(180deg,#1b1528cc,#14101ccc);border-block:1px solid #e3b04b44}
+.map{border:1px solid #e3b04b55;box-shadow:0 0 0 4px #14101c,0 0 0 5px #e3b04b33,0 16px 40px #000a}
+.realm h2{color:var(--gold2)}
+.orn{display:flex;align-items:center;gap:14px;margin:34px 0 14px;color:var(--gold2);font-size:clamp(22px,3vw,28px)}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#e3b04b99,transparent)}
+.orn span::before,.orn span::after{content:"\25C6";font-size:.45em;color:var(--acc);vertical-align:middle;margin:0 .6em}
+/* parchment page */
+.page{position:relative;background:#f1e2bf;color:#2b1d12;border-radius:6px;padding:clamp(18px,3.5vw,40px);
+ background-image:radial-gradient(ellipse at center,transparent 55%,#c9a46a66 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .1 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+ box-shadow:0 0 0 1px #8a6a3a,0 0 0 6px #1a1422,0 0 0 7px #e3b04b55,0 20px 50px #000c}
+.page h2{color:#5a2c0c;font-size:clamp(20px,2.6vw,25px);margin:26px 0 8px;padding-bottom:6px;border-bottom:1px solid #8a6a3a66}
+.page h2:first-child{margin-top:0}
+.page h3{color:#6b3a10;font-size:17px;margin:18px 0 8px}
+.page p{margin:0 0 12px;font-size:17.5px;line-height:1.7}
+.page a{color:#8a3b00;text-decoration-color:#8a3b0077}
+.page .drop::first-letter{float:left;font:700 3.6em/0.85 "Cinzel Decorative",serif;color:#7a2e0a;margin:6px 10px 0 0}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:0 0 6px;padding:0;list-style:none}
+.feat li{background:#fff6e033;border:1px solid #8a6a3a55;border-radius:6px;padding:10px 12px;font-size:15.5px;line-height:1.5}
+.feat b{display:block;font-family:"Cinzel",serif;font-weight:700;color:#4a230a;font-size:15px;margin-bottom:2px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}
+.toc button{border:1px solid #e3b04b55;background:#e3b04b12;color:var(--gold2);border-radius:18px;padding:7px 13px;font:600 13px "Cinzel",serif;letter-spacing:.04em;cursor:pointer;min-height:38px}
+.toc button:hover{background:#e3b04b2a}
+.info{background:#f1e2bf;box-shadow:0 0 0 1px #8a6a3a,0 0 0 5px #1a1422,0 0 0 6px #e3b04b55;border:0}
+.info h3{font-family:"Cinzel Decorative",serif;color:#5a2c0c}
+.info dd{margin:0}
+.info dd.long{grid-column:1/-1;font-size:14.5px;line-height:1.5;margin-top:-2px}
+.info dt.long{grid-column:1/-1}
+.pick{box-shadow:0 0 0 1px #8a6a3a,0 0 0 5px #1a1422,0 0 0 6px #e3b04b55;border:0;background:#f1e2bf}
+footer{border-top:1px solid #e3b04b44}
+.btn{background:linear-gradient(180deg,var(--gold2),var(--acc));color:#1d1424;font-family:"Cinzel",serif}
+</style>
+
 <footer><div class="wrap">World of Terrae — homebrew setting, 5e compatible. Maps and lore by their author. This wiki is generated from <code>data.js</code>.</div></footer>
 
 <script src="data.js"></script>
+<script src="atlas-hyperios.js"></script>
 <script>
 {
 const D = window.TERRAE, $ = s => document.querySelector(s), app = $('#app');
@@ -227,22 +281,39 @@ function continent(c) {
 
 function region(r) {
   const c = C[r.c], kin = D.regions.filter(x => x.realm === r.realm && x.id !== r.id), rm = (D.regionMaps || {})[r.id];
+  const A = (window.TERRAE_ATLAS || {})[r.id];
+  const LONG = /Settlements|Races|Alignments|Religions|Languages/;
+  const stats = A ? A.stats.map(([k, v]) => LONG.test(k) ? `<dt class="long">${esc(k)}</dt><dd class="long">${linkify(v, r.id)}</dd>` : `<dt>${esc(k)}</dt><dd>${linkify(v, r.id)}</dd>`).join('')
+    : `<dt>Allegiance</dt><dd>${esc(r.al)}</dd><dt>Ruler</dt><dd>${esc(r.rul)}</dd><dt>Capital</dt><dd>${esc(r.cap)}</dd>`;
+  const sid = t => 's-' + t.toLowerCase().replace(/[^a-z]+/g, '-');
+  let body, toc = [];
+  if (A) {
+    body = A.sections.map(([h, ps], i) => { toc.push([sid(h), h.replace(/ and .*/, '')]); return `<h2 id="${sid(h)}">${esc(h)}</h2>${ps.map((p, j) => `<p${i === 0 && j === 0 ? ' class="drop"' : ''}>${linkify(p, r.id)}</p>`).join('')}`; }).join('');
+    if (A.features.length) {
+      toc.push(['s-features', 'Places']);
+      body += `<h2 id="s-features">Geographical Features</h2>` + A.features.map(([g, subs]) => subs.map(([sh, items]) => `<h3>${esc(g === 'Landmarks' ? sh : sh)}</h3><ul class="feat">${items.map(([n, d]) => `<li><b>${esc(n)}</b>${linkify(d, r.id)}</li>`).join('')}</ul>`).join('')).join('');
+    }
+  } else {
+    body = r.s.split('\n\n').map((p, j) => `<p${j === 0 ? ' class="drop"' : ''}>${linkify(p, r.id)}</p>`).join('') +
+      `<h2>Notable places</h2><ul class="feat">${r.p.map(([n, s]) => `<li><b>${esc(n)}</b>${linkify(s, r.id)}</li>`).join('')}</ul>`;
+  }
+  if (rm) toc.push(['s-map', 'Regional map']);
   app.innerHTML = `<div class="wrap"><article>
     <div class="crumb"><a href="#world">Terrae</a> › <a href="#${c.id}">${c.n}</a> › ${esc(r.realm)}</div>
+    <h1>${esc(r.n)}</h1>
+    ${toc.length > 1 ? `<div class="toc">${toc.map(([id, t]) => `<button data-s="${id}">${esc(t)}</button>`).join('')}</div>` : ''}
     <div class="two">
-      <div><h1>${esc(r.n)}</h1>${r.s.split('\n\n').map(p => `<p>${linkify(p, r.id)}</p>`).join('')}
-        <h2 style="font-size:26px;margin-top:26px">Notable places</h2>
-        <ul class="places">${r.p.map(([n, s]) => `<li><b>${esc(n)}</b><span>${linkify(s, r.id)}</span></li>`).join('')}</ul>
-        ${kin.length ? `<h2 style="font-size:22px;margin-top:22px">Also in ${esc(r.realm)}</h2><p>${kin.map(k => `<a href="#${k.id}">${esc(k.n)}</a>`).join(' · ')}</p>` : ''}
-      </div>
-      <aside><div class="info"><h3>${esc(short(r.n))}</h3><dl>
-        <dt>Allegiance</dt><dd>${esc(r.al)}</dd><dt>Ruler</dt><dd>${esc(r.rul)}</dd><dt>Capital</dt><dd>${esc(r.cap)}</dd>
+      <div class="page">${body}</div>
+      <aside><div class="info"><h3>${esc(short(r.n))}</h3><dl>${stats}
         <dt>Continent</dt><dd><a href="#${c.id}">${c.n}</a></dd></dl></div>
-        <div class="map mini" id="m"></div></aside>
+        <div class="map mini" id="m"></div>
+        ${kin.length ? `<h2 style="font-size:18px;margin:18px 0 8px;color:var(--gold2)">Also in ${esc(r.realm)}</h2><p class="sans" style="margin:0">${kin.map(k => `<a href="#${k.id}" style="color:var(--acc)">${esc(short(k.n))}</a>`).join(' · ')}</p>` : ''}
+      </aside>
     </div>
-    ${rm ? `<h2 style="font-size:28px;margin-top:30px">Regional map</h2><p class="sans" style="color:var(--mut);font-size:14px;margin:4px 0 10px">Tap a place on the map or in the list.</p><div class="map rmap" id="rm"></div><div class="pick" id="pk"><h3>${esc(short(r.n))}</h3><p>${rm.pts.length} places on this map. Choose one to read about it.</p></div>
+    ${rm ? `<h2 class="orn" id="s-map"><span>Regional map</span></h2><p class="sans" style="color:var(--mut);font-size:14px;margin:4px 0 10px">Tap a place on the map or in the list.</p><div class="map rmap" id="rm"></div><div class="pick" id="pk"><h3>${esc(short(r.n))}</h3><p>${rm.pts.length} places on this map. Choose one to read about it.</p></div>
       <div class="chips">${rm.pts.map((p, i) => `<button data-p="${i}">${esc(p[0])}</button>`).join('')}</div>` : ''}
     </article></div>`;
+  document.querySelectorAll('.toc button').forEach(b => b.onclick = () => document.getElementById(b.dataset.s).scrollIntoView({ behavior: 'smooth', block: 'start' }));
   mount($('#m'), c.map, [{ id: c.id, n: short(r.n), x: r.x, y: r.y, on: true }], { cover: true, focus: { x: r.x, y: r.y }, alt: 'Location of ' + r.n });
   if (rm) {
     const T = { capital: 'Capital', town: 'Settlement', fort: 'Keep or fort', temple: 'Temple', ruin: 'Ruin or wonder', nature: 'Land', water: 'Water' };
@@ -281,8 +352,10 @@ addEventListener('hashchange', route); route();
 const idx = [];
 D.continents.forEach(c => idx.push({ t: c.n, s: 'Continent', h: c.id, k: c.n + ' ' + c.s }));
 D.regions.forEach(r => {
-  idx.push({ t: r.n, s: C[r.c].n + ' · ' + r.realm, h: r.id, k: [r.n, r.rul, r.cap, r.al, r.s].join(' ') });
-  r.p.forEach(([n, s]) => idx.push({ t: n, s: 'Place in ' + short(r.n), h: r.id, k: n + ' ' + s }));
+  const A = (window.TERRAE_ATLAS || {})[r.id];
+  idx.push({ t: r.n, s: C[r.c].n + ' · ' + r.realm, h: r.id, k: [r.n, r.rul, r.cap, r.al, r.s].join(' ') + (A ? ' ' + A.sections.map(x => x[1].join(' ')).join(' ') + ' ' + A.stats.map(x => x[1]).join(' ') : '') });
+  if (A) { A.features.forEach(([, subs]) => subs.forEach(([, items]) => items.forEach(([n, d]) => idx.push({ t: n, s: 'Place in ' + short(r.n), h: r.id, k: n + ' ' + d })))); }
+  else r.p.forEach(([n, s]) => idx.push({ t: n, s: 'Place in ' + short(r.n), h: r.id, k: n + ' ' + s }));
 });
 D.planes.forEach(p => idx.push({ t: p.n, s: p.g, h: 'planes', k: p.n + ' ' + p.s }));
 const q = $('#q'), res = $('#res'), norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
