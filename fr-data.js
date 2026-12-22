@@ -2,10 +2,10 @@
 window.TERRAE_FR = {
  "c": {
   "hyperios": "Le vieux cœur du monde connu. L'Argos féodal et l'empire maritime d'Albion se font face de part et d'autre de la Narrow Sea, les tétrarchies elfiques de Silmenor s'accrochent aux ruines de leur empire perdu, Druzia est une terre de brume, de gnolls, de nains et de vampires, et le nord gelé de Nordheim appartient aux orcs, aux pillards et aux géants.",
-  "awaska": "Le Nouveau Monde, découvert par les drakkars caréliens en 991. Au sud, le royaume de Xoltan est né des ruines de l'empire naga de Nakarath ; au nord, les tribus libres de Chenariel partagent leur terre avec des fées, des gobelins et un dragon blanc endormi, tandis que les colonies d'Albion brûlent d'une révolte ouverte.",
+  "awaska": "Le Nouveau Monde, découvert par les drakkars caréliens en 991 de l'Âge des Hommes. Au sud, le royaume de Xoltan est né des ruines de l'empire naga de Nakarath ; au nord, les tribus libres de Chenariel partagent leur terre avec des fées, des gobelins et un dragon blanc endormi, tandis que les colonies d'Albion brûlent d'une révolte ouverte.",
   "mbai": "Un continent de déserts, de fleuves et de forêts. L'immortel calife Arwasul règne sur Nasria grâce à ses élixirs, Kemeth garde les épaves des vaisseaux mankaras et le dragon de bronze endormi Hekalos, et Malinke maintient la dragonne verte Visseria scellée au sud.",
   "kaleshi": "L'empire de Bordomir du Tyran Noir, gouverné en secret par le dragon noir Darion, menace les cités démocratiques de la Ligue de Galakos. À l'est, Pardesh pleure encore la dragonne d'or qu'il avait enchaînée, et en Sarovia les morts des Witchlands se relèvent.",
-  "jaelung": "Le Trône du Dragon de Shao est vide depuis 1042, tandis que cinq provinces intriguent pour l'obtenir. Au-delà du Thunderwall, le khan Temugar a uni cavaliers, gnolls et trolls, et dans les mers du sud de Jalaray, les morts ne partent jamais vraiment."
+  "jaelung": "Le Trône du Dragon de Shao est vide depuis 1042 de l'Âge des Hommes, tandis que cinq provinces intriguent pour l'obtenir. Au-delà du Thunderwall, le khan Temugar a uni cavaliers, gnolls et trolls, et dans les mers du sud de Jalaray, les morts ne partent jamais vraiment."
  },
  "r": {
   "iztamac": {
@@ -55,7 +55,7 @@ window.TERRAE_FR = {
    "al": "Empire de Silmenor",
    "rul": "Tétrarque Elaris Vaelor",
    "cap": "Aelindra (35 600)",
-   "s": "La côte que Khalor arracha à Xoltan en 1012, élevée au rang de tétrarchie en 1202. Ses plantations, travaillées par des Xoltani asservis, font sa richesse.\n\nLa guerre de frontière avec Xoltan fait toujours rage, et les pirates de Kalopo s'attaquent à ses flottes.",
+   "s": "La côte que Khalor arracha à Xoltan en 1012 de l'Âge des Hommes, élevée au rang de tétrarchie en 1202 de l'Âge des Hommes. Ses plantations, travaillées par des Xoltani asservis, font sa richesse.\n\nLa guerre de frontière avec Xoltan fait toujours rage, et les pirates de Kalopo s'attaquent à ses flottes.",
    "p": [
     "Au-dessus de la lumineuse Bay of Lights.",
     "Corail lumineux qui bat comme un cœur.",
@@ -69,9 +69,9 @@ window.TERRAE_FR = {
    "al": "Chenariel (Alliance de Tahoma)",
    "rul": "Tawaki Ashenhawk, Chef de guerre",
    "cap": "Council Fire of Tahoma (7 000)",
-   "s": "Le cœur de Chenariel : la prairie à l'ouest, d'anciennes forêts à l'est, et partout la voix des esprits. En 1204, les tribus jurèrent au Feu du Conseil de combattre ensemble les colons.\n\nLe Chef de guerre veut rejeter Westreach à la mer, mais les tribus des forêts, qui vivent du commerce, craignent sa guerre.",
+   "s": "Le cœur de Chenariel : la prairie à l'ouest, d'anciennes forêts à l'est, et partout la voix des esprits. En 1204 de l'Âge des Hommes, les tribus jurèrent au Feu du Conseil de combattre ensemble les colons.\n\nLe Chef de guerre veut rejeter Westreach à la mer, mais les tribus des forêts, qui vivent du commerce, craignent sa guerre.",
    "p": [
-    "Jamais éteint depuis 1204.",
+    "Jamais éteint depuis 1204 de l'Âge des Hommes.",
     "Montagne sacrée des visions.",
     "Passage vers le Plan Féerique.",
     "Ruines brûlées laissées en avertissement.",
@@ -97,7 +97,7 @@ window.TERRAE_FR = {
    "al": "Aucune (tribus gobelines)",
    "rul": "Chefs de guerre rivaux (Skarza le Mangeur d'Or)",
    "cap": "Skarza's Warren (5 200)",
-   "s": "Les montagnes des gobelins depuis l'Âge du Chaos. En 1038, on trouva de l'or dans leurs rivières, et la ruée commença.\n\nLes gobelins voient les mineurs comme des voleurs ; Tenok est en guerre contre les colons comme contre les tribus, et le froid de Brokan gèle parfois des vallées entières.",
+   "s": "Les montagnes des gobelins depuis l'Âge du Chaos. En 1038 de l'Âge des Hommes, on trouva de l'or dans leurs rivières, et la ruée commença.\n\nLes gobelins voient les mineurs comme des voleurs ; Tenok est en guerre contre les colons comme contre les tribus, et le froid de Brokan gèle parfois des vallées entières.",
    "p": [
     "Forteresse de falaise pleine d'or volé.",
     "Les puits de mine y croisent les tunnels gobelins.",
@@ -125,7 +125,7 @@ window.TERRAE_FR = {
    "al": "Empire d'Albion (en révolte)",
    "rul": "Contesté (seigneur-général Crane / Congrès de Freehold)",
    "cap": "Kingsport (24 600)",
-   "s": "La plus riche colonie d'Albion, en révolte depuis 1179. L'autorité impériale s'est effondrée, mais l'indépendance n'est jamais venue : chaque ville se défend seule et les hors-la-loi chevauchent libres.\n\nL'Impératrice a maintenant envoyé une armée, sous les ordres du seigneur-général Crane, pour la reprendre.",
+   "s": "La plus riche colonie d'Albion, en révolte depuis 1179 de l'Âge des Hommes. L'autorité impériale s'est effondrée, mais l'indépendance n'est jamais venue : chaque ville se défend seule et les hors-la-loi chevauchent libres.\n\nL'Impératrice a maintenant envoyé une armée, sous les ordres du seigneur-général Crane, pour la reprendre.",
    "p": [
     "Quartier général de l'expédition impériale.",
     "Où se réunit le Congrès.",
@@ -139,7 +139,7 @@ window.TERRAE_FR = {
    "al": "Empire d'Albion (en révolte)",
    "rul": "Capitaines pirates rivaux ; la Compagnie de l'Ancre Noire sur Anchor Isle",
    "cap": "Port Mercy (9 800)",
-   "s": "Autrefois carrefour de la traite, aujourd'hui un nid de pirates et de corsaires depuis l'effondrement de l'autorité impériale en 1179.\n\nSeule Anchor Isle reste loyale, tenue par la Compagnie de l'Ancre Noire, tandis que des marrons se cachent dans les montagnes de Kalopo Major.",
+   "s": "Autrefois carrefour de la traite, aujourd'hui un nid de pirates et de corsaires depuis l'effondrement de l'autorité impériale en 1179 de l'Âge des Hommes.\n\nSeule Anchor Isle reste loyale, tenue par la Compagnie de l'Ancre Noire, tandis que des marrons se cachent dans les montagnes de Kalopo Major.",
    "p": [
     "Bastion de Nell Blackwood.",
     "Forteresse de la Compagnie et marché aux esclaves.",
@@ -279,7 +279,7 @@ window.TERRAE_FR = {
    "al": "Empire de Bordomir",
    "rul": "Isman, le Tyran Noir (en titre) ; le Grand Vizir Mezrael (en vérité)",
    "cap": "Qaradun (58 400)",
-   "s": "Autrefois un splendide sultanat, cœur de l'empire de Bordomir depuis 1066. Le Tyran Noir est mort depuis longtemps ; son corps est maintenu en vie par la magie du dragon noir Darion, qui règne sous les traits du Grand Vizir Mezrael.\n\nLes Légions Noires se massent à nouveau aux frontières de Salom.",
+   "s": "Autrefois un splendide sultanat, cœur de l'empire de Bordomir depuis 1066 de l'Âge des Hommes. Le Tyran Noir est mort depuis longtemps ; son corps est maintenu en vie par la magie du dragon noir Darion, qui règne sous les traits du Grand Vizir Mezrael.\n\nLes Légions Noires se massent à nouveau aux frontières de Salom.",
    "p": [
     "Marbre noir, salles closes.",
     "Où se rassemblent les légions.",
@@ -335,7 +335,7 @@ window.TERRAE_FR = {
    "al": "Ligue de Galakos",
    "rul": "Shaaron, le Roi-Magicien",
    "cap": "Shaar (38 600)",
-   "s": "Des îles vouées à la magie arcanique. Depuis 1009, la cité-État de Shaar les domine, gouvernée par un archimage vénéré comme un dieu vivant.\n\nLes autres îles honorent Theleros et le traitent d'imposteur, mais nulle ne peut résister à son pouvoir.",
+   "s": "Des îles vouées à la magie arcanique. Depuis 1009 de l'Âge des Hommes, la cité-État de Shaar les domine, gouvernée par un archimage vénéré comme un dieu vivant.\n\nLes autres îles honorent Theleros et le traitent d'imposteur, mais nulle ne peut résister à son pouvoir.",
    "p": [
     "La tour de Shaaron.",
     "Chaque élève y prête serment.",
@@ -363,7 +363,7 @@ window.TERRAE_FR = {
    "al": "Royaume de Namthar",
    "rul": "Kavadar IV, Roi des Rois",
    "cap": "Esfaran (52 300)",
-   "s": "Le plus ancien royaume de Kaleshi, enrichi par la dragonne d'or Qumrand, que ses rois enchaînèrent pendant quinze siècles. Depuis son évasion en 961, l'âge d'or est fini.\n\nSes palais sont splendides, son trésor est vide, et ses souverains rêvent de l'enchaîner à nouveau.",
+   "s": "Le plus ancien royaume de Kaleshi, enrichi par la dragonne d'or Qumrand, que ses rois enchaînèrent pendant quinze siècles. Depuis son évasion en 961 de l'Âge des Hommes, l'âge d'or est fini.\n\nSes palais sont splendides, son trésor est vide, et ses souverains rêvent de l'enchaîner à nouveau.",
    "p": [
     "Où Qumrand fut retenue.",
     "Des transmutateurs en quête d'or infini.",
@@ -377,7 +377,7 @@ window.TERRAE_FR = {
    "al": "Ordre de la Veille Dorée",
    "rul": "Abbé d'Or Rinzhak",
    "cap": "Lhazar (16 200)",
-   "s": "Les plus hauts sommets de Kaleshi, patrie des drakéides d'or qui libérèrent Qumrand en 961. Depuis, Zanareth est son refuge et son sanctuaire.\n\nNul en dehors de l'Ordre ne sait où dort la dragonne.",
+   "s": "Les plus hauts sommets de Kaleshi, patrie des drakéides d'or qui libérèrent Qumrand en 961 de l'Âge des Hommes. Depuis, Zanareth est son refuge et son sanctuaire.\n\nNul en dehors de l'Ordre ne sait où dort la dragonne.",
    "p": [
     "Plus haut sommet de Kaleshi.",
     "Œufs de dragons d'or.",
@@ -453,15 +453,15 @@ window.TERRAE_FR = {
     "Navires retenus « pour fièvre ».",
     "Où s'échouent les noyés.",
     "On y voit les feux des Witchlands.",
-    "Quilles brûlées de l'an 330."
+    "Quilles brûlées de l'an 330 de l'Âge des Hommes."
    ]
   },
   "crownlands": {
    "n": "Crownlands de Shao",
-   "al": "Empire de Shao (trône vacant depuis 1042)",
+   "al": "Empire de Shao (trône vacant depuis 1042 de l'Âge des Hommes)",
    "rul": "Le Grand Secrétariat (Grand Chancelier Wei Lanshan)",
    "cap": "Shaojing (96 500)",
-   "s": "Le cœur de Shao. L'empereur fut assassiné en 1042 sans successeur, et le Trône du Dragon est vide depuis.\n\nSeule une dynastie qui contrôle les Crownlands en plus de sa propre province peut le revendiquer ; Huozai semble la plus proche.",
+   "s": "Le cœur de Shao. L'empereur fut assassiné en 1042 de l'Âge des Hommes sans successeur, et le Trône du Dragon est vide depuis.\n\nSeule une dynastie qui contrôle les Crownlands en plus de sa propre province peut le revendiquer ; Huozai semble la plus proche.",
    "p": [
     "Le Trône du Dragon, vide.",
     "Gardée par des golems d'argile.",
@@ -475,9 +475,9 @@ window.TERRAE_FR = {
    "al": "Empire de Shao",
    "rul": "Gouverneur Lei Zhanfeng, Grand Maréchal du Nord",
    "cap": "Beishan (24 800)",
-   "s": "Le bouclier nord de Shao, gardien du Thunderwall. Depuis 1042, elle garde le mur seule.\n\nElle veut le trône pour forcer chaque province à défendre le nord contre le nouveau khan.",
+   "s": "Le bouclier nord de Shao, gardien du Thunderwall. Depuis 1042 de l'Âge des Hommes, elle garde le mur seule.\n\nElle veut le trône pour forcer chaque province à défendre le nord contre le nouveau khan.",
    "p": [
-    "Achevé en 458.",
+    "Achevé en 458 de l'Âge des Hommes.",
     "Les émissaires de Turmin y attendent.",
     "Moines guerriers au-dessus des nuages.",
     "Les armes de Shao.",
@@ -817,7 +817,7 @@ window.TERRAE_FR = {
    "Lagune à huîtres aux cabanes de pêcheurs sur pilotis. Pop. 2 600.",
    "Village de moulins sur la Dourdanne. Pop. 1 900.",
    "Forteresse à l'extrémité ouest des Guardian Mountains, gardant la route côtière et le principal col vers Khalor.",
-   "Fort de guet sur la pointe nord de Sablemer, bâti après les raids caréliens de 800-805 et tenu par des guetteurs halfelins et humains.",
+   "Fort de guet sur la pointe nord de Sablemer, bâti après les raids caréliens de 800-805 de l'Âge des Hommes et tenu par des guetteurs halfelins et humains.",
    "Humble chapelle de Wakbar où chaque chevalier de la Table de Chêne prête serment.",
    "Vaste ceinture de dunes le long des côtes nord et ouest, les plus hautes d'Hyperios, remodelées par les vents.",
    "Le comté halfelin de Puy : prairies, vergers, haies et villages aux portes rondes.",
@@ -859,7 +859,7 @@ window.TERRAE_FR = {
    "Vieille forteresse sur la Blacktear, en lisière de Grimfell, aujourd'hui la prison la plus redoutée de l'empire, où traîtres et capitaines rebelles attendent leur jugement.",
    "Vaste temple sur un îlot rocheux au large de Portsmere, où les capitaines scellent leurs contrats et dont les archives conservent les généalogies de l'empire.",
    "Cercle de pierres dressées sur le promontoire oriental de Grimfell, où Arthus fut couronné et où chaque souverain d'Albion est encore proclamé.",
-   "Restes d'une forteresse silménorienne de l'occupation de 679-701, encore fouillés par les chasseurs de trésors.",
+   "Restes d'une forteresse silménorienne de l'occupation de 679-701 de l'Âge des Elfes, encore fouillés par les chasseurs de trésors.",
    "Cœur fertile de villages halfelins, de vergers et de bourgs marchands.",
    "Lande venteuse de pierres dressées que les bergers évitent après le crépuscule.",
    "Ancienne forêt royale, refuge de hors-la-loi, de braconniers et de cours seelies.",

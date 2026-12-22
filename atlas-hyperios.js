@@ -72,7 +72,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
     "Culture and People",
     [
      "The people of Gault see themselves as the true Argosians, heirs of Loic the Brave and guardians of the kingdom's traditions. Chivalry, courtly manners, fine food and wine are matters of pride, and the castles of the Verdancelle attract poets, painters, architects and diplomats from across Hyperios.",
-     "The north and west keep their own identities. The people of Caerhelm descend partly from the Carelian raiders who settled the coast after the raids of 800-805; proud horsemen and sailors, they still honor Donnar beside the gods of Argos. In Penmor, fishermen and shepherds speak of fairy courts, drowned cities and standing stones that walk on stormy nights."
+     "The north and west keep their own identities. The people of Caerhelm descend partly from the Carelian raiders who settled the coast after the raids of 800-805 of the Age of Men; proud horsemen and sailors, they still honor Donnar beside the gods of Argos. In Penmor, fishermen and shepherds speak of fairy courts, drowned cities and standing stones that walk on stormy nights."
     ]
    ]
   ],
@@ -255,7 +255,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    [
     "General Description",
     [
-     "The Duchy of Provent is the sunlit south of Argos, a land of vineyards, lavender and great harbors on the Inner Sea. Conquered by the elven general Aelthir Valmyr in 455-461 of the Age of Elves, it remained a province of the Great Silmenorian Empire for three centuries, and the elves left their mark everywhere: arenas, aqueducts, roads, temples and villas still stand among the olive groves. Gault annexed Provent during the Unification of Argos (479-502), but never truly made it northern.",
+     "The Duchy of Provent is the sunlit south of Argos, a land of vineyards, lavender and great harbors on the Inner Sea. Conquered by the elven general Aelthir Valmyr in 455-461 of the Age of Elves, it remained a province of the Great Silmenorian Empire for three centuries, and the elves left their mark everywhere: arenas, aqueducts, roads, temples and villas still stand among the olive groves. Gault annexed Provent during the Unification of Argos (479-502 of the Age of Men), but never truly made it northern.",
      "Today Provent is the second power of the kingdom. Its fleets dominate the Argosian trade of the Inner Sea, and its duke, Raymond of Provent, is the richest lord of Argos. Loyal in words to King Louis the Young, he makes no secret of his own claim to the throne, and the court of Alarion watches the south with growing unease."
     ]
    ],
@@ -424,7 +424,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
     "General Description",
     [
      "The Duchy of Puy is the smallest duchy of Argos and its most virtuous. A green country of rolling hills, vineyards and windswept shores, it is home to proud knights, peaceful halfling shires and a deep distrust of arcane magic. When the elven magisters of Silmenor conquered Puy in 455-461 of the Age of Elves, its knights fought them with steel and prayer, and the memory of that resistance still shapes the duchy today.",
-     "Legend says that when the elven empire fell, the knight-king Aurelien the Just drove the last magisters from Puy with his sword Aubeclaire, and gathered his companions around the Oak Table. Puy remained a kingdom until Argos annexed it during the Unification (479-502), but its knights never forgot their oath. Today they are the most loyal sword of the Crown."
+     "Legend says that when the elven empire fell, the knight-king Aurelien the Just drove the last magisters from Puy with his sword Aubeclaire, and gathered his companions around the Oak Table. Puy remained a kingdom until Argos annexed it during the Unification (479-502 of the Age of Men), but its knights never forgot their oath. Today they are the most loyal sword of the Crown."
     ]
    ],
    [
@@ -530,7 +530,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
        ],
        [
         "Horn Watch",
-        "A watchtower fort on the northern point of Sablemer, built after the Carelian raids of 800-805 and still manned by halfling and human watchmen."
+        "A watchtower fort on the northern point of Sablemer, built after the Carelian raids of 800-805 of the Age of Men and still manned by halfling and human watchmen."
        ]
       ]
      ],
@@ -591,7 +591,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
     "General Description",
     [
      "The Kingdom of Alderwick is the largest land of the Albion Isles and the heart of the Empire of Albion. It was here that the native tribes drove out the silmenorian settlers in 458-460 of the Age of Men, and here that Arthus of Alderwick was crowned first ruler of Albion. From the docks of Wyncaster, the empire's fleets once sailed to found the colonies of Westreach and Kalopo in Awaska, and the riches of the New World made Albion the greatest maritime power of Hyperios.",
-     "That glory has been wounded. Since 1179, Westreach and Kalopo have been in open revolt, and imperial authority has all but vanished from the richest colonies of the empire, though Wyncaster has never recognized their independence. The union of the tribes of Tahoma in 1204 closed what remained of the frontier. In the taverns of Portsmere and the halls of Wyncaster, the humiliation is raw, and the cry to restore order grows louder every year."
+     "That glory has been wounded. Since 1179 of the Age of Men, Westreach and Kalopo have been in open revolt, and imperial authority has all but vanished from the richest colonies of the empire, though Wyncaster has never recognized their independence. The union of the tribes of Tahoma in 1204 of the Age of Men closed what remained of the frontier. In the taverns of Portsmere and the halls of Wyncaster, the humiliation is raw, and the cry to restore order grows louder every year."
     ]
    ],
    [
@@ -711,7 +711,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
       [
        [
         "Eastwatch Ruins",
-        "The crumbling remains, on the cliffs of the south-east, of a silmenorian fortress from the occupation of 679-701, still searched by treasure hunters."
+        "The crumbling remains, on the cliffs of the south-east, of a silmenorian fortress from the occupation of 679-701 of the Age of Elves, still searched by treasure hunters."
        ]
       ]
      ],
@@ -1123,8 +1123,8 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    [
     "General Description",
     [
-     "Conquered by the Great Silmenorian Empire in the Third War of the Magisters (534-539 AE), Khalor became the empire's window on the world. After the Great Cataclysm and the fall of the emperors, it was one of the three pillars of the Triumvirate, and today it is the wealthiest of the four tetrarchies of Silmenor: a city of canals and palaces whose merchant fleets sail to the ends of Terrae.",
-     "It was a Khalorian merchant, Permili, who sailed around Kaleshi and opened the first sea route to Jaelung in 105 AH, and Khalor that conquered the gold-rich coast of Glowreef from the Kingdom of Xoltan in 1012. Since 997, it has also been locked in the War of the Two Shores against the Caliphate of Nasria, an endless conflict of corsairs, naval battles and broken truces that no side has ever won."
+     "Conquered by the Great Silmenorian Empire in the Third War of the Magisters (534-539 of the Age of Elves), Khalor became the empire's window on the world. After the Great Cataclysm and the fall of the emperors, it was one of the three pillars of the Triumvirate, and today it is the wealthiest of the four tetrarchies of Silmenor: a city of canals and palaces whose merchant fleets sail to the ends of Terrae.",
+     "It was a Khalorian merchant, Permili, who sailed around Kaleshi and opened the first sea route to Jaelung in 105 of the Age of Men, and Khalor that conquered the gold-rich coast of Glowreef from the Kingdom of Xoltan in 1012 of the Age of Men. Since 997 of the Age of Men, it has also been locked in the War of the Two Shores against the Caliphate of Nasria, an endless conflict of corsairs, naval battles and broken truces that no side has ever won."
     ]
    ],
    [
@@ -1145,7 +1145,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
     "Governance and Law",
     [
      "Khalor is a province of the Empire of Silmenor, ruled by a tetrarch chosen for life by the Council of Tides, the assembly of the great elven houses inscribed in the Golden Book. Tetrarch Valerion Ithrandel, shrewd and ambitious, dreams of restoring the empire under Khalor's banner.",
-     "Khalor's closest partner within Silmenor is Glowreef, its former colony, raised to the rank of a full province by its governor Elaris Vaelor in 1202. Khalorian fleets still carry most of its trade, though some old houses of Valtheris grumble that the colony now keeps its wealth for itself."
+     "Khalor's closest partner within Silmenor is Glowreef, its former colony, raised to the rank of a full province by its governor Elaris Vaelor in 1202 of the Age of Men. Khalorian fleets still carry most of its trade, though some old houses of Valtheris grumble that the colony now keeps its wealth for itself."
     ]
    ],
    [
@@ -1316,7 +1316,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
     "General Description",
     [
      "The Shatterlands were once Erdalor, heart of the Great Silmenorian Empire and site of its capital, Silmenopolis. In the year 750 of the Age of Elves, uncontrolled magic destroyed the city in the Great Cataclysm, and tidal waves and firestorms broke the land into an archipelago. What followed was the darkest chapter of elven history: the Purge of the arcane spellcasters by Emperor Celerus, the flight of the refugees who would become the dark elves, the emperor's assassination and the birth of the Triumvirate.",
-     "Today the Shatterlands are still largely in ruins, a tetrarchy poorer than Khalor yet prouder than all. But the archipelago refuses to die. Its rulers rebuild, raise new legions and dream of shining once more, and of reconquering what was lost: the dwarven mountains of Altavira, freed in 412-423 AH, and the old imperial provinces that became the Kingdom of Argos."
+     "Today the Shatterlands are still largely in ruins, a tetrarchy poorer than Khalor yet prouder than all. But the archipelago refuses to die. Its rulers rebuild, raise new legions and dream of shining once more, and of reconquering what was lost: the dwarven mountains of Altavira, freed in 412-423 of the Age of Men, and the old imperial provinces that became the Kingdom of Argos."
     ]
    ],
    [
@@ -1492,8 +1492,8 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    [
     "General Description",
     [
-     "Falenor was conquered by the Great Silmenorian Empire in the Third War of the Magisters (534-539 AE) and became one of its richest provinces. After the fall of the emperors, it was one of the three pillars of the Triumvirate, and it remains a tetrarchy of the Empire of Silmenor. For more than five centuries, it has also been the rampart of the living against the night.",
-     "In 666 AH, the County of Velstrad, founded by Falenor in 451 to guard its northern border, fell into the Eternal Night and under the rule of vampires. The War of the Dead (666-689) ended in stalemate, and since then the legions of Falenor have stood guard on the Dead Wall, a fortified frontier facing the darkness. Falenor holds the line alone, and it has not forgiven the other tetrarchies for it."
+     "Falenor was conquered by the Great Silmenorian Empire in the Third War of the Magisters (534-539 of the Age of Elves) and became one of its richest provinces. After the fall of the emperors, it was one of the three pillars of the Triumvirate, and it remains a tetrarchy of the Empire of Silmenor. For more than five centuries, it has also been the rampart of the living against the night.",
+     "In 666 of the Age of Men, the County of Velstrad, founded by Falenor in 451 of the Age of Men to guard its northern border, fell into the Eternal Night and under the rule of vampires. The War of the Dead (666-689 of the Age of Men) ended in stalemate, and since then the legions of Falenor have stood guard on the Dead Wall, a fortified frontier facing the darkness. Falenor holds the line alone, and it has not forgiven the other tetrarchies for it."
     ]
    ],
    [
@@ -1680,7 +1680,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    [
     "General Description",
     [
-     "Altavira is a land of high peaks and deep halls, and of a war that has never ended. Around the year 200 of the Age of Dragons, the red dragon Tvorak forged an army of red dragonborn beneath these mountains, until the hill dwarves of Khaz Molnir drove him out in 172 of the Age of Elves, forcing him to flee through a hidden portal to the plane of Urmissir. Conquered by Silmenor in 606-610, the dwarves won back their freedom in the Battle Under the Mountain (412-423 AH).",
+     "Altavira is a land of high peaks and deep halls, and of a war that has never ended. Around the year 200 of the Age of Dragons, the red dragon Tvorak forged an army of red dragonborn beneath these mountains, until the hill dwarves of Khaz Molnir drove him out in 172 of the Age of Elves, forcing him to flee through a hidden portal to the plane of Urmissir. Conquered by Silmenor in 606-610 of the Age of Elves, the dwarves won back their freedom in the Battle Under the Mountain (412-423 of the Age of Men).",
      "Today Altavira is the strongest power of Druzia, a confederation of dwarven clans with no king. Below, the goblins of the deep warrens fight them for every gallery; above, the Shatterlands dream of reconquest, gnoll packs from Skarnwald raid the northern valleys, the vampire lords of Velstrad buy their steel, and in the dark, a sect of red dragonborn prays for the return of Tvorak."
     ]
    ],
@@ -2225,8 +2225,8 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    [
     "General Description",
     [
-     "The County of Velstrad was founded in the year 451 of the Age of Men to defend Falenor against raiders from Nordheim and Druzia. Two centuries later, in 666, a supernatural darkness fell upon the county. The sun has not risen over Velstrad since: only a crimson moon lights its lands.",
-     "With the Eternal Night came the vampires. The War of the Dead (666-689) against Falenor ended in stalemate and a heavily fortified frontier. Today, Velstrad is the most powerful of the vampire counties of Druzia, ruled by an undying count and his court of blood."
+     "The County of Velstrad was founded in the year 451 of the Age of Men to defend Falenor against raiders from Nordheim and Druzia. Two centuries later, in 666 of the Age of Men, a supernatural darkness fell upon the county. The sun has not risen over Velstrad since: only a crimson moon lights its lands.",
+     "With the Eternal Night came the vampires. The War of the Dead (666-689 of the Age of Men) against Falenor ended in stalemate and a heavily fortified frontier. Today, Velstrad is the most powerful of the vampire counties of Druzia, ruled by an undying count and his court of blood."
     ]
    ],
    [
@@ -2246,7 +2246,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    [
     "Governance and Law",
     [
-     "Count Mircea Velescu rules from Castle Morvast at the head of a court of vampire boyars, each lord of a district. Few know the truth: Mircea was the mortal count of Velstrad, and it was he who, in 666, performed the Rite of the Crimson Moon at the Crimson Altar, sacrificing the sun of his own land to gain eternal life.",
+     "Count Mircea Velescu rules from Castle Morvast at the head of a court of vampire boyars, each lord of a district. Few know the truth: Mircea was the mortal count of Velstrad, and it was he who, in 666 of the Age of Men, performed the Rite of the Crimson Moon at the Crimson Altar, sacrificing the sun of his own land to gain eternal life.",
      "Mortals have rights, written and enforced: the count considers his peasants a herd to be preserved, not wasted. Rival vampire lords of Druzia covet Velstrad, his boyars plot endlessly, and mortal rebels shelter in the forests, some say with Falenor's gold."
     ]
    ],
@@ -2354,7 +2354,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
       [
        [
         "The Crimson Altar",
-        "The place where Mircea performed the Rite of the Crimson Moon in 666. The altar still bleeds, and the count alone may approach it."
+        "The place where Mircea performed the Rite of the Crimson Moon in 666 of the Age of Men. The altar still bleeds, and the count alone may approach it."
        ]
       ]
      ]
@@ -2577,7 +2577,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    [
     "General Description",
     [
-     "The Kingdom of Carelia was founded in the year 250 of the Age of Elves on lands torn from the frost giants. Its people became the greatest seafarers of the north: for centuries, Carelian longships raided Albion (752-862) and Argos (800-805), founded the Kingdom of Radomir in Kaleshi (330 AH), and discovered the continent of Awaska in 991.",
+     "The Kingdom of Carelia was founded in the year 250 of the Age of Elves on lands torn from the frost giants. Its people became the greatest seafarers of the north: for centuries, Carelian longships raided Albion (752-862 of the Age of Men) and Argos (800-805 of the Age of Men), founded the Kingdom of Radomir in Kaleshi (330 of the Age of Men), and discovered the continent of Awaska in 991 of the Age of Men.",
      "Today, Carelia trades as much as it raids, but its hunger has never faded. Its jarls still seek glory and gold across the seas, its king dreams of driving the giants from the north, and its warriors will sail against any kingdom rich enough to be worth the voyage."
     ]
    ],
