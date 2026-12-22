@@ -377,7 +377,7 @@ window.TERRAE.regionMaps = {
     ["Southern Stoneveil", "nature", 71.2, 26.6, "Southern end of the Stoneveil, mined by the dwarves of Khaz Thalver."],
     ["Durelle", "water", 59.6, 59.6, "Great river of Provent, from the Southern Stoneveil to the harbor of Aubeville."],
     ["Corelle", "water", 37.5, 53.7, "Clear, swift river from Mount Aiguevent to the sea at Rosemore."],
-    ["Inner Sea", "water", 54.3, 87.2, "Warm sea at the heart of the old elven empire, crossed by Proventine galleys and Nasrian corsairs."]
+    ["Inner Sea", "water", 54.3, 87.2, "Warm sea at the heart of the old elven empire, crossed by Provential galleys and Nasrian corsairs."]
   ]},
   alderwick: { map: "maps/alderwick.jpg", pts: [
     ["Wyncaster", "capital", 53.4, 55.1, "Capital of Albion and largest port of Hyperios, seat of Empress Rowena II and the Imperial Court. Pop. 58,400."],

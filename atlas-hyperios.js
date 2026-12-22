@@ -283,8 +283,8 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    [
     "Culture and People",
     [
-     "The Proventines are known for their warmth, their festivals and their sharp tongues. They enjoy wine, song and spectacle, and the travelling circuses of Provent tour the whole of Hyperios. Many look down on the stiff administrators sent from Alarion, and mock the north as cold, grey and dull.",
-     "The elven heritage is a source of pride. High elven families still live in their ancestral villas, intermarried with the Argosian nobility, and many Proventines speak a little Elvish. In Gault, this heritage feeds old suspicions that the south's loyalty lies closer to Silmenor than to Alarion."
+     "The Proventials are known for their warmth, their festivals and their sharp tongues. They enjoy wine, song and spectacle, and the travelling circuses of Provent tour the whole of Hyperios. Many look down on the stiff administrators sent from Alarion, and mock the north as cold, grey and dull.",
+     "The elven heritage is a source of pride. High elven families still live in their ancestral villas, intermarried with the Argosian nobility, and many Proventials speak a little Elvish. In Gault, this heritage feeds old suspicions that the south's loyalty lies closer to Silmenor than to Alarion."
     ]
    ]
   ],
@@ -350,7 +350,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
       [
        [
         "Castelon",
-        "A fortress at the northern gate of the duchy, where the western branch of the Durelle leaves the mountains. It guards the road to Gault and is the first Proventine stronghold any royal army would meet."
+        "A fortress at the northern gate of the duchy, where the western branch of the Durelle leaves the mountains. It guards the road to Gault and is the first Provential stronghold any royal army would meet."
        ],
        [
         "Loubastide",

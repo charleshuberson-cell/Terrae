@@ -844,7 +844,7 @@ window.TERRAE_FR = {
    "Extrémité sud du Stoneveil, exploitée par les nains de Khaz Thalver.",
    "Grand fleuve de Provent, du Southern Stoneveil au port d'Aubeville.",
    "Rivière claire et vive, du mont Aiguevent à la mer, à Rosemore.",
-   "Mer chaude au cœur du vieil empire elfique, sillonnée par les galères proventines et les corsaires nasriens."
+   "Mer chaude au cœur du vieil empire elfique, sillonnée par les galères proventiales et les corsaires nasriens."
   ],
   "alderwick": [
    "Capitale d'Albion et plus grand port d'Hyperios, siège de l'impératrice Rowena II et de la Cour impériale. Pop. 58 400.",
