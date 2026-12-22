@@ -14,3 +14,8 @@ Published with GitHub Pages.
 - `fr-atlas-hyperios.js`: French text of `atlas-hyperios.js`.
 - Anything missing in French on region pages falls back to English. When a place is added or moved in `data.js` or `atlas-hyperios.js`, make the same change in the French file.
 - Direct links: `/?lang=fr` or `/?lang=en`.
+
+## Players section
+- `players.js`: races and classes, English and French. Entries without `id`, and subclasses in `rest`, show only their name and link to the book.
+- `BOOK_URL` in `index.html` is the page where the Player Handbook is sold.
+- `art/`: illustrations (`-s` files are the thumbnails).

@@ -174,6 +174,22 @@ section.band{background:linear-gradient(180deg,#1b1528cc,#14101ccc);border-block
 .tl a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}
 .tl li.hit{border-color:var(--acc);box-shadow:0 0 0 3px #e3b04b44}
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 0 10px}
+/* players */
+.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,190px),1fr));gap:14px;margin:12px 0 18px}
+.pcard{display:block;text-decoration:none;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#2a2040,#1d1630);border:1px solid #e3b04b44;box-shadow:0 10px 30px #0006}
+.pcard:hover{border-color:var(--acc)}
+.pcard img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.pcard b{display:block;padding:10px 12px 12px;font:600 17px "Cinzel",serif;color:var(--gold2);text-align:center}
+.locked{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.locked a{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px dashed #e3b04b55;border-radius:18px;color:var(--mut);font:500 15px "Alegreya Sans",sans-serif;text-decoration:none}
+.locked a:hover{color:var(--gold2);border-color:var(--acc)}
+.locked svg{width:12px;height:14px;flex:none;fill:var(--acc)}
+.buy{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin:26px 0;padding:20px 24px;border:1px solid #e3b04b66;border-radius:14px;background:linear-gradient(90deg,#3a2a4c,#241a38)}
+.buy p{margin:0;max-width:52ch;font-size:17px}
+.buy .btn{margin:0}
+.sheet{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+.sheet aside img{display:block;width:100%;border-radius:12px;border:1px solid #e3b04b66;margin-bottom:16px}
+@media(max-width:860px){.sheet{grid-template-columns:1fr}.sheet aside{order:-1}.sheet aside img{max-height:62vh;object-fit:cover;object-position:50% 20%}}
 /* parchment page */
 .page{position:relative;background:#f1e2bf;color:#2b1d12;border-radius:6px;padding:clamp(18px,3.5vw,40px);
  background-image:radial-gradient(ellipse at center,transparent 55%,#c9a46a66 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .1 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
@@ -205,12 +221,15 @@ footer{border-top:1px solid #e3b04b44}
 <script src="data.js"></script>
 <script src="fr-data.js"></script>
 <script src="history.js"></script>
+<script src="players.js"></script>
 <script src="world-map.js"></script>
 <script src="atlas-hyperios.js"></script>
 <script src="fr-atlas-hyperios.js"></script>
 <script>
 {
 const EN = window.TERRAE, FR = window.TERRAE_FR, HIST = window.TERRAE_HISTORY, $ = s => document.querySelector(s), app = $('#app');
+const BOOK_URL = 'https://itch.io'; // ← page where the Player Handbook is sold
+const PL = window.TERRAE_PLAYERS;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 // ───── language: ?lang=fr|en, then the visitor's last choice, then the browser language
@@ -267,7 +286,7 @@ const sn = r => LANG === 'fr' ? MAPNAME[r.id] || short(ENR[r.id].n) : short(r.n)
 // ───── nav, footer, language buttons
 function chrome() {
   document.documentElement.lang = LANG;
-  $('#nav').innerHTML = `<a href="#history" data-id="history">${tr('History', 'Histoire')}</a>` + D.continents.map(c => `<a href="#${c.id}" data-id="${c.id}">${c.n}</a>`).join('') + `<a href="#planes" data-id="planes">${tr('Planes', 'Plans')}</a>`;
+  $('#nav').innerHTML = [['world', 'World', 'Monde'], ['history', 'History', 'Histoire'], ['players', 'Players', 'Joueurs'], ['planes', 'Great Tapestry', 'Grande Tapisserie']].map(([h, e, f]) => `<a href="#${h}" data-id="${h}">${tr(e, f)}</a>`).join('');
   $('#q').placeholder = tr('Search the wiki…', 'Rechercher dans le wiki…'); $('#q').setAttribute('aria-label', tr('Search the wiki', 'Rechercher dans le wiki'));
   $('#foot').textContent = tr('World of Terrae — homebrew setting, 5e compatible. Maps and lore by their author.', 'World of Terrae — univers homebrew, compatible 5e. Cartes et lore par leur auteur.');
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === LANG));
@@ -411,8 +430,9 @@ function world() {
   </div>
   <section class="band"><div class="wrap grid" style="gap:28px;margin-block:0">
     <div><h2>${tr('The Chronicle', 'La Chronique')}</h2><p class="lede">${tr('From the birth of Terrae to the Age of Men: five ages, their wars, their gods, their dragons and the fall of empires.', 'De la naissance de Terrae à l\'Âge des Hommes : cinq âges, leurs guerres, leurs dieux, leurs dragons et la chute des empires.')}</p><a class="btn" href="#history">${tr('Read the history', 'Lire l\'histoire')}</a></div>
+    <div><h2>${tr('Heroes of Terrae', 'Les héros de Terrae')}</h2><p class="lede">${tr('The peoples and the classes your character can belong to, from the knights of Puy to the mankaras of Nirvana.', 'Les peuples et les classes que votre personnage peut rejoindre, des chevaliers de Puy aux mankaras de Nirvana.')}</p><a class="btn" href="#players">${tr('Choose your hero', 'Choisir son héros')}</a></div>
     <div><h2>${tr('The Great Tapestry', 'La Grande Tapisserie')}</h2><p class="lede">${tr('Beyond Terrae lie the Faerie and Shadow Planes, the Elemental Belt, the Astral Sea and the Outer Planes where gods hold court and souls find their rest.', 'Au-delà de Terrae s\'étendent les Plans Féerique et de l\'Ombre, la Ceinture Élémentaire, la Mer Astrale et les Plans Extérieurs, où les dieux tiennent leur cour et où les âmes trouvent le repos.')}</p><a class="btn" href="#planes">${tr('Explore the planes', 'Explorer les plans')}</a></div>
-    <div><h2>${tr('The books', 'Les livres')}</h2><p class="lede">Player Handbook, Book of Monsters, NPCs & Magic Items ${tr('and the Atlases of Terrae.', 'et les Atlas de Terrae.')}</p><a class="btn" href="https://itch.io" rel="noopener">${tr('Find them on itch.io', 'Les trouver sur itch.io')}</a><p class="sans" style="color:var(--mut);font-size:13px">${tr('Placeholder link: replace it with your itch.io page.', 'Lien provisoire, à remplacer par la page itch.io.')}</p></div>
+    <div><h2>${tr('The books', 'Les livres')}</h2><p class="lede">Player Handbook, Book of Monsters, NPCs & Magic Items ${tr('and the Atlases of Terrae.', 'et les Atlas de Terrae.')}</p><a class="btn" href="${BOOK_URL}" target="_blank" rel="noopener">${tr('Find them on itch.io', 'Les trouver sur itch.io')}</a></div>
   </div></section>`;
   const small = innerWidth < 760;
   mount($('#m'), 'maps/world-regions.webp', [], { cover: true, mask: 'maps/ids-world.png', alt: tr('World map of Terrae with its ', 'Carte du monde de Terrae et ses ') + D.regions.length + tr(' regions', ' régions'),
@@ -486,6 +506,45 @@ function planes() {
     ${g.map(n => `<h2>${n}</h2><div class="grid">${D.planes.filter(p => p.g === n).map(p => `<div class="card"><h3 style="font-size:19px">${esc(p.n)}</h3><p>${linkify(p.s)}</p></div>`).join('')}</div>`).join('')}</div>`;
 }
 
+// ───── players: races and classes. Entries without text are locked and lead to the book
+const LX = () => LANG === 'fr' ? 1 : 0, nm = x => x.n[LX()];
+const LOCK = '<svg viewBox="0 0 12 14" aria-hidden="true"><path d="M2 6V4a4 4 0 0 1 8 0v2h1a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2 0h4V4a2 2 0 0 0-4 0z"/></svg>';
+const locked = names => `<div class="locked">${names.map(n => `<a href="${BOOK_URL}" target="_blank" rel="noopener" title="${tr('In the Player Handbook', 'Dans le Player Handbook')}">${LOCK}${esc(n)}</a>`).join('')}</div>`;
+const buy = text => `<div class="buy"><p>${text}</p><a class="btn" href="${BOOK_URL}" target="_blank" rel="noopener">${tr('Get the Player Handbook', 'Acheter le Player Handbook')}</a></div>`;
+const pcard = x => `<a class="pcard" href="#${x.id}"><img src="art/${x.id}-s.webp" alt="" loading="lazy" width="360" height="360"><b>${esc(nm(x))}</b></a>`;
+const subsTotal = PL.classes.reduce((n, c) => n + c.subs.length + c.rest.length, 0);
+function players() {
+  const open = PL.races.filter(x => x.id);
+  app.innerHTML = `<div class="wrap"><div class="crumb"><a href="#world">Terrae</a> › ${tr('Players', 'Joueurs')}</div>
+    <h1 style="font-size:clamp(34px,6vw,52px)">${tr('Heroes of Terrae', 'Les héros de Terrae')}</h1>
+    <p class="lede">${tr(`Discover ${open.length} of the ${PL.races.length} playable races and the ${PL.classes.length} classes. The rest awaits in the Player Handbook.`, `Découvrez ${open.length} des ${PL.races.length} races jouables et les ${PL.classes.length} classes. Le reste vous attend dans le Player Handbook.`)}</p>
+    <div class="agenav toc"><button data-t="p-races">${tr('Races', 'Races')}</button><button data-t="p-classes">${tr('Classes', 'Classes')}</button></div>
+    <h2 class="orn" id="p-races"><span>${tr('Races', 'Races')}</span></h2>
+    ${PL.groups.map((g, i) => `<h3>${esc(g[LX()])}</h3><div class="pcards">${PL.races.filter(x => x.g === i && x.id).map(pcard).join('')}</div>${locked(PL.races.filter(x => x.g === i && !x.id).map(nm))}`).join('')}
+    ${buy(tr(`All ${PL.races.length} races, with their features and traits, are in the Player Handbook.`, `Les ${PL.races.length} races, avec leurs capacités et leurs traits, sont dans le Player Handbook.`))}
+    <h2 class="orn" id="p-classes"><span>${tr('Classes', 'Classes')}</span></h2>
+    <div class="pcards">${PL.classes.map(pcard).join('')}</div>
+    ${buy(tr(`The full rules of the ${PL.classes.length} classes and their ${subsTotal} subclasses are in the Player Handbook.`, `Les règles complètes des ${PL.classes.length} classes et de leurs ${subsTotal} sous-classes sont dans le Player Handbook.`))}</div>`;
+  app.querySelectorAll('.toc button').forEach(b => b.onclick = () => document.getElementById(b.dataset.t).scrollIntoView({ behavior: 'smooth' }));
+}
+const around = (list, x) => { const i = list.indexOf(x), p = list[i - 1], n = list[i + 1]; return `<div class="pn">${p ? `<a class="btn" href="#${p.id}">← ${esc(nm(p))}</a>` : `<a class="btn" href="#players">← ${tr('Players', 'Joueurs')}</a>`}${n ? `<a class="btn" href="#${n.id}">${esc(nm(n))} →</a>` : ''}</div>`; };
+const pcrumb = x => `<div class="crumb"><a href="#world">Terrae</a> › <a href="#players">${tr('Players', 'Joueurs')}</a> › ${esc(x)}</div>`;
+function racePage(x) {
+  app.innerHTML = `<div class="wrap">${pcrumb(PL.groups[x.g][LX()])}<h1 style="font-size:clamp(32px,6vw,52px)">${esc(nm(x))}</h1>
+    <div class="sheet"><div class="page">${x[LANG].map(([h, ps], i) => (h ? `<h2>${esc(h)}</h2>` : '') + ps.map((p, j) => `<p${i + j ? '' : ' class="drop"'}>${linkify(p)}</p>`).join('')).join('')}</div>
+    <aside><img src="art/${x.id}.webp" alt="${esc(nm(x))}"></aside></div>
+    ${buy(tr('Ability scores, features and names: everything you need to play this race is in the Player Handbook.', 'Caractéristiques, capacités et noms : tout ce qu\'il faut pour jouer cette race est dans le Player Handbook.'))}
+    ${around(PL.races.filter(r => r.id), x)}</div>`;
+}
+function classPage(x) {
+  app.innerHTML = `<div class="wrap">${pcrumb('Classes')}<h1 style="font-size:clamp(32px,6vw,52px)">${esc(nm(x))}</h1><p class="lede">${esc(x.d[LX()])}</p>
+    <div class="sheet"><div><div class="page">${x.subs.map(([en, ed, fr, fd]) => `<h2>${esc(tr(en, fr))}</h2><p>${linkify(tr(ed, fd))}</p>`).join('')}</div></div>
+    <aside><img src="art/${x.id}.webp" alt="${esc(nm(x))}"><div class="info"><h3>${esc(nm(x))}</h3><dl><dt>${tr('Hit die', 'Dé de vie')}</dt><dd>${x.hd}</dd><dt>${tr('Saving throws', 'Sauvegardes')}</dt><dd>${esc(x.sv[LX()])}</dd><dt>${tr('Subclasses', 'Sous-classes')}</dt><dd>${x.subs.length + x.rest.length}</dd></dl></div></aside></div>
+    <h2 class="orn"><span>${tr('In the Player Handbook', 'Dans le Player Handbook')}</span></h2>${locked(x.rest)}
+    ${buy(tr(`${x.rest.length} more subclasses and the full rules of this class are waiting in the Player Handbook.`, `${x.rest.length} autres sous-classes et les règles complètes de cette classe vous attendent dans le Player Handbook.`))}
+    ${around(PL.classes, x)}</div>`;
+}
+
 // ───── history: overview, then one page per age
 const ROMAN = ['I', 'II', 'III', 'IV', 'V'], ageName = a => a[LANG][0].split(/ ?: /)[1].replace(/^l/, 'L'), ageRank = a => a[LANG][0].split(/ ?: /)[0];
 const LEN = [['over 40,000 years', 'plus de 40\u202f000 ans'], ['about 6,000 years', 'environ 6\u202f000 ans'], ['nearly 1,000 years', 'près de 1\u202f000 ans'], ['nearly 800 years', 'près de 800 ans'], ['to the present day', 'jusqu\'à nos jours']];
@@ -511,11 +570,16 @@ function age(n, ev) {
 function route() {
   viewers.forEach(v => v.destroy()); viewers = [];
   const id = decodeURIComponent(location.hash.slice(1)) || 'world';
-  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.id === id || (R[id] && R[id].c === a.dataset.id) || (/^age-/.test(id) && a.dataset.id === 'history')));
+  const race = PL.races.find(x => x.id === id), cls = PL.classes.find(x => x.id === id);
+  const tab = /^(history|age-)/.test(id) ? 'history' : id === 'players' || race || cls ? 'players' : id === 'planes' ? 'planes' : 'world';
+  document.querySelectorAll('#nav a').forEach(a => { a.classList.toggle('on', a.dataset.id === tab); });
   const ag = id.match(/^age-([1-5])(?:-(\d+))?$/);
   if (C[id]) { continent(C[id]); document.title = C[id].n + ' · Terrae'; }
   else if (R[id]) { region(R[id]); document.title = R[id].n + ' · Terrae'; }
   else if (id === 'planes') { planes(); document.title = tr('The Great Tapestry', 'La Grande Tapisserie') + ' · Terrae'; }
+  else if (id === 'players') { players(); document.title = tr('Players', 'Joueurs') + ' · Terrae'; }
+  else if (race) { racePage(race); document.title = nm(race) + ' · Terrae'; }
+  else if (cls) { classPage(cls); document.title = nm(cls) + ' · Terrae'; }
   else if (id === 'history') { chronicle(); document.title = tr('History', 'Histoire') + ' · Terrae'; }
   else if (ag) { age(+ag[1], ag[2]); document.title = ageName(HIST.ages[ag[1] - 1]) + ' · Terrae'; }
   else { world(); document.title = 'World of Terrae'; }
@@ -535,6 +599,8 @@ function index() {
     else r.p.forEach(([n, s]) => idx.push({ t: n, s: where, h: r.id, k: n + ' ' + s }));
   });
   HIST.ages.forEach((a, i) => a.ev.forEach((e, j) => idx.push({ t: e[LANG][1], s: ageName(a) + ' · ' + e[LANG][0], h: `age-${i + 1}-${j}`, k: e[LANG].join(' ') })));
+  PL.races.forEach(x => x.id && idx.push({ t: nm(x), s: tr('Race', 'Race'), h: x.id, k: x.n.join(' ') + ' ' + x[LANG].map(y => y[0] + ' ' + y[1].join(' ')).join(' ') }));
+  PL.classes.forEach(x => { idx.push({ t: nm(x), s: tr('Class', 'Classe'), h: x.id, k: x.n.join(' ') + ' ' + x.d[LX()] }); x.subs.forEach(b => idx.push({ t: tr(b[0], b[2]), s: tr('Subclass · ', 'Sous-classe · ') + nm(x), h: x.id, k: b.join(' ') })); });
   D.planes.forEach(p => idx.push({ t: p.n, s: p.g, h: 'planes', k: p.n + ' ' + p.s }));
 }
 localize(); chrome(); index(); addEventListener('hashchange', route); route();
