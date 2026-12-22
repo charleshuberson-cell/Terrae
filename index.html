@@ -153,6 +153,9 @@ section.band{background:linear-gradient(180deg,#1b1528cc,#14101ccc);border-block
 .lang button{border:0;background:none;color:var(--mut);font:600 14px "Cinzel",serif;min-width:44px;height:42px;padding:0 8px;cursor:pointer}
 .lang button[aria-pressed=true]{background:linear-gradient(180deg,var(--gold2),var(--acc));color:#1d1424}
 @media(max-width:760px){header .search{flex:1 1 120px}header .wrap{gap:10px}.logo{font-size:23px}}
+/* regional map at the top of a region page: its places stay on one scrolling line */
+.chips.row{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;margin-bottom:22px;scrollbar-width:thin;scrollbar-color:#e3b04b55 transparent}
+.chips.row button{flex:none}
 /* history */
 .ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:18px 0 30px;counter-reset:a}
 .ages .card h3{font-size:19px}
@@ -447,24 +450,21 @@ function region(r) {
     body = r.s.split('\n\n').map((p, j) => `<p${j === 0 ? ' class="drop"' : ''}>${linkify(p, r.id)}</p>`).join('') +
       `<h2>${tr('Notable places', 'Lieux notables')}</h2><ul class="feat">${r.p.map(([n, s]) => `<li><b>${esc(n)}</b>${linkify(s, r.id)}</li>`).join('')}</ul>`;
   }
-  if (rm) toc.push(['s-map', tr('Regional map', 'Carte régionale')]);
   app.innerHTML = `<div class="wrap"><article>
     <div class="crumb"><a href="#world">Terrae</a> › <a href="#${c.id}">${c.n}</a> › ${esc(r.realm)}</div>
     <h1>${esc(r.n)}</h1>
+    ${rm ? `<div class="map rmap" id="rm"></div><div class="pick" id="pk"><h3>${esc(sn(r))}</h3><p>${rm.pts.length} ${tr('places on this map. Choose one to read about it.', 'lieux sur cette carte. Choisissez-en un pour en savoir plus.')}</p></div>
+      <div class="chips row">${rm.pts.map((p, i) => `<button data-p="${i}">${esc(p[0])}</button>`).join('')}</div>` : ''}
     ${toc.length > 1 ? `<div class="toc">${toc.map(([id, t]) => `<button data-s="${id}">${esc(t)}</button>`).join('')}</div>` : ''}
     <div class="two">
       <div class="page">${body}</div>
       <aside><div class="info"><h3>${esc(sn(r))}</h3><dl>${stats}
         <dt>Continent</dt><dd><a href="#${c.id}">${c.n}</a></dd></dl></div>
-        <div class="map mini" id="m"></div>
         ${kin.length ? `<h2 style="font-size:18px;margin:18px 0 8px;color:var(--gold2)">${tr('Also in', 'Aussi :')} ${esc(r.realm)}</h2><p class="sans" style="margin:0">${kin.map(k => `<a href="#${k.id}" style="color:var(--acc)">${esc(sn(k))}</a>`).join(' · ')}</p>` : ''}
       </aside>
     </div>
-    ${rm ? `<h2 class="orn" id="s-map"><span>${tr('Regional map', 'Carte régionale')}</span></h2><p class="sans" style="color:var(--mut);font-size:14px;margin:4px 0 10px">${tr('Tap a place on the map or in the list.', 'Touchez un lieu sur la carte ou dans la liste.')}</p><div class="map rmap" id="rm"></div><div class="pick" id="pk"><h3>${esc(sn(r))}</h3><p>${rm.pts.length} ${tr('places on this map. Choose one to read about it.', 'lieux sur cette carte. Choisissez-en un pour en savoir plus.')}</p></div>
-      <div class="chips">${rm.pts.map((p, i) => `<button data-p="${i}">${esc(p[0])}</button>`).join('')}</div>` : ''}
     </article></div>`;
   document.querySelectorAll('.toc button').forEach(b => b.onclick = () => document.getElementById(b.dataset.s).scrollIntoView({ behavior: 'smooth', block: 'start' }));
-  mount($('#m'), c.map, [], { mask: `maps/ids-${c.id}.png`, mark: r.id, cover: true, focus: { x: r.x, y: r.y }, alt: tr('Location of ', 'Situation : ') + r.n });
   if (rm) {
     const T = LANG === 'fr' ? { capital: 'Capitale', town: 'Localité', fort: 'Donjon ou fort', temple: 'Temple', ruin: 'Ruine ou merveille', nature: 'Terre', water: 'Eaux' } : { capital: 'Capital', town: 'Settlement', fort: 'Keep or fort', temple: 'Temple', ruin: 'Ruin or wonder', nature: 'Land', water: 'Water' };
     const show = i => {
