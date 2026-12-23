@@ -16,6 +16,6 @@ Published with GitHub Pages.
 - Direct links: `/?lang=fr` or `/?lang=en`.
 
 ## Players section
-- `players.js`: races and classes, English and French. Entries without `id`, and subclasses in `rest`, show only their name and link to the book.
+- `players.js`: races and classes, English and French. Lore only, no stats. An entry without `id`, or a subclass in `rest`, would show only its name and link to the book.
 - `BOOK_URL` in `index.html` is the page where the Player Handbook is sold.
 - `art/`: illustrations (`-s` files are the thumbnails).
