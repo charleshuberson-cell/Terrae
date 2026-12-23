@@ -203,10 +203,61 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
+   "id": "race-dark-elf",
    "g": 0,
    "n": [
     "Dark Elf",
     "Elfe noir"
+   ],
+   "en": [
+    [
+     "",
+     [
+      "The history of the dark elves is one of tragedy, exile, and transformation. Once proud members of the high elven empire of Silmenor, their downfall came at the dawn of the Age of Men. After the Great Cataclysm destroyed Silmenopolis, Emperor Celerus blamed the arcane spellcasters for the catastrophe and ordered their execution throughout the Great Silmenorian Empire. Thousands of high elves fled this Purge. In the fifth year of the Age of Men, a fleet of these refugees was caught in a raging storm while crossing the Sea of Swords and was swept through a dimensional rift into the Shadow Plane. Stranded in this new world, the refugees had no choice but to adapt. The strange energies of the Shadow Plane reshaped them over generations, darkening their skin, whitening their hair, and altering their very souls. From the ashes of Silmenor, the dark elven Kingdom of Dhagor was born. Around the year 400 of the Age of Men, the first dark elves returned to the Material Plane, emerging in the canopy of Motheroot, within the Kingdom of Xoltan in Awaska. Centuries have passed since their exile, but the dark elves have never forgotten their past.",
+      "They have become master manipulators and schemers, hidden in the shadows of both the Material and Shadow Planes, ever plotting their vengeance upon those who cast them aside."
+     ]
+    ],
+    [
+     "Shadow Plane Adaptation",
+     [
+      "The Shadow Plane is a realm of perpetual twilight, where the laws of reality bend and shift without warning and the air thrums with latent arcane power. For the dark elves, once children of the sunlit world, survival demanded transformation. Over centuries of exile, their bodies, minds, and even their souls were slowly reshaped by the plane’s unsettling essence.",
+      "They developed darkvision sharp enough to perceive motion and form where others see only empty void. Their physiques grew lean and unnaturally fluid, their movements silent and seamless, lending them an almost spectral grace well suited to assassins and infiltrators."
+     ]
+    ],
+    [
+     "Silent War",
+     [
+      "The dark elves have never forgotten their homeland. To the rulers of Dhagor, the regions of Silmenor are not sovereign nations, but rebellious provinces, wayward remnants of the empire they were forced to abandon. Their mission is clear: they must return, reclaim, and reshape the Material Plane under their rule.",
+      "However, the dark elves know that brute force alone will not win back their homeland. The high elves remain powerful, their armies strong and their magic deeply entrenched in the lands they now claim. A direct invasion would be suicidal. Instead, the dark elves have waged a long and secret war, one fought not on battlefields, but in halls of power, the underbellies of cities, and the hearts of those who would serve them.",
+      "The rulers of Dhagor have deployed their agents to weaken the provinces of the Empire of Silmenor from within. Secret orders of spies, assassins, and infiltrators have worked for centuries to destabilize these realms. They whisper falsehoods into the ears of noble lords, fuel ancient rivalries between elven houses, and manipulate trade to create economic strife. Civil wars and political conflicts that seem natural are, in truth, carefully orchestrated.",
+      "But deception alone will not win them Silmenor. The dark elves have also built hidden fortresses within the Shadow Plane, strongholds from which they prepare for war. These strongholds serve as training grounds for their warriors, spellcasters, and creatures bred for battle. Once the time is right, these forces will emerge through the Shadow Plane, striking deep into the heart of Silmenor."
+     ]
+    ]
+   ],
+   "fr": [
+    [
+     "",
+     [
+      "L'histoire des elfes noirs est faite de tragédie, d'exil et de métamorphose. Ils furent jadis de fiers membres de l'empire haut elfe de Silmenor, et leur chute survint à l'aube de l'Âge des Hommes. Après la destruction de Silmenopolis par le Grand Cataclysme, l'empereur Celerus tint les mages arcaniques pour responsables et ordonna leur exécution dans tout le Grand Empire silménorien. Des milliers de hauts elfes fuirent cette Purge. En la cinquième année de l'Âge des Hommes, une flotte de ces réfugiés fut prise dans une violente tempête en traversant la Sea of Swords et emportée par une faille dimensionnelle dans le Plan de l'Ombre. Échoués dans ce monde nouveau, les réfugiés n'eurent d'autre choix que de s'adapter. Au fil des générations, les étranges énergies du Plan de l'Ombre les transformèrent, assombrirent leur peau, blanchirent leurs cheveux et altérèrent jusqu'à leur âme. Des cendres de Silmenor naquit Dhagor, le royaume des elfes noirs. Vers l'an 400 de l'Âge des Hommes, les premiers elfes noirs revinrent sur le Plan Matériel et surgirent dans la canopée de Motheroot, au sein du royaume de Xoltan, en Awaska. Des siècles ont passé depuis leur exil, mais les elfes noirs n'ont jamais oublié leur passé.",
+      "Ils sont devenus maîtres de la manipulation et du complot, cachés dans les ombres du Plan Matériel comme du Plan de l'Ombre, et préparent sans relâche leur vengeance contre ceux qui les ont rejetés."
+     ]
+    ],
+    [
+     "L'adaptation au Plan de l'Ombre",
+     [
+      "Le Plan de l'Ombre est un royaume de crépuscule perpétuel, où les lois de la réalité se tordent sans prévenir et où l'air vibre d'un pouvoir arcanique latent. Pour les elfes noirs, enfants d'un monde baigné de soleil, survivre exigea de se transformer. En des siècles d'exil, l'essence troublante de ce plan remodela lentement leur corps, leur esprit et même leur âme.",
+      "Leur vision nocturne devint assez perçante pour distinguer formes et mouvements là où d'autres ne voient que le vide. Leur corps se fit mince et d'une souplesse surnaturelle, leurs gestes silencieux et fluides, d'une grâce presque spectrale qui convient aux assassins et aux infiltrateurs."
+     ]
+    ],
+    [
+     "La guerre silencieuse",
+     [
+      "Les elfes noirs n'ont jamais oublié leur patrie. Pour les souverains de Dhagor, les régions de Silmenor ne sont pas des nations souveraines, mais des provinces rebelles, vestiges égarés de l'empire qu'ils furent contraints d'abandonner. Leur mission est claire : revenir, reconquérir et remodeler le Plan Matériel sous leur règne.",
+      "Les elfes noirs savent pourtant que la force brute ne suffira pas à reprendre leur patrie. Les hauts elfes restent puissants, leurs armées sont fortes et leur magie est profondément ancrée dans les terres qu'ils revendiquent. Une invasion directe serait un suicide. Les elfes noirs mènent donc une longue guerre secrète, non sur les champs de bataille, mais dans les palais, dans les bas-fonds des cités et dans le cœur de ceux qui pourraient les servir.",
+      "Les souverains de Dhagor ont envoyé leurs agents affaiblir de l'intérieur les provinces de l'empire de Silmenor. Depuis des siècles, des ordres secrets d'espions, d'assassins et d'infiltrateurs travaillent à déstabiliser ces royaumes. Ils murmurent des mensonges à l'oreille des seigneurs, attisent les vieilles rivalités entre maisons elfiques et manipulent le commerce pour provoquer des crises. Des guerres civiles et des conflits politiques qui semblent naturels sont en vérité soigneusement orchestrés.",
+      "Mais la tromperie seule ne leur rendra pas Silmenor. Les elfes noirs ont aussi bâti des forteresses cachées dans le Plan de l'Ombre, d'où ils préparent la guerre. Ils y entraînent leurs guerriers, leurs mages et des créatures élevées pour le combat. Le moment venu, ces forces surgiront du Plan de l'Ombre et frapperont Silmenor en plein cœur."
+     ]
+    ]
    ]
   },
   {
@@ -336,10 +387,61 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
+   "id": "race-blood-spawn",
    "g": 1,
    "n": [
     "Blood Spawn",
     "Rejeton du sang"
+   ],
+   "en": [
+    [
+     "",
+     [
+      "Born of dark unions between mortal beings and vampires, or transformed by a vampiric curse arrested midway, the blood spawn are creatures who walk the boundary between life and undeath. Some are created through rituals or blood pacts, while others are born to parents who once consorted with the cursed lords of the Outer Plane of Morkoth.",
+      "Though they carry the scent of undeath, blood spawn are not fully vampire. They are denied the full immortality of their progenitors, but granted a fraction of their power. Many blood spawn emerge into the night with no knowledge of their origin, hunted by their vampire sires or fleeing the blood cults that birthed them. Others serve willingly as enforcers, spies, or favored children of ancient vampire courts, groomed to walk where their sires cannot.",
+      "Over time, some blood spawn choose to make their own way in the world of the living. But the shadow of their bloodline never truly fades, and neither does the thirst."
+     ]
+    ],
+    [
+     "Bloodbound Hunger",
+     [
+      "The hunger never truly leaves a blood spawn. Though they do not require blood as frequently as true vampires, the thirst for vitality always lingers beneath the surface. When given the opportunity, a blood spawn can sink their fangs into a living creature and drain its blood, drawing strength from the stolen vitality while leaving the victim weakened by the loss.",
+      "This hunger is more than a physical need. Blood sustains their unnatural bodies and allows wounds to close with unnatural speed. Some blood spawn feed only from willing companions or livestock, while others embrace their predatory nature and drain their enemies in battle. Whatever path they choose, their connection to blood is magical, ancestral, and impossible to deny."
+     ]
+    ],
+    [
+     "Half-Dead Grace",
+     [
+      "There is an elegance to every movement a blood spawn makes. They move like shadows, their limbs light but deadly, their steps barely touching the ground. Their bloodline grants them speed, agility, and an uncanny ability to survive even the deadliest blows.",
+      "In combat, blood spawn often flow like water, dancing through enemies, slipping through traps, or striking from unexpected angles. Outside of battle, they possess a hypnotic quality that draws attention without effort.",
+      "This unnatural grace is both a gift and a burden, a constant reminder that they are neither fully mortal nor truly dead."
+     ]
+    ]
+   ],
+   "fr": [
+    [
+     "",
+     [
+      "Nés de sombres unions entre mortels et vampires, ou transformés par une malédiction vampirique arrêtée à mi-chemin, les rejetons du sang marchent à la frontière entre la vie et la non-mort. Certains sont créés par des rituels ou des pactes de sang, d'autres naissent de parents qui frayèrent jadis avec les seigneurs maudits du Plan Extérieur de Morkoth.",
+      "Bien qu'ils portent l'odeur de la non-mort, les rejetons du sang ne sont pas tout à fait des vampires. L'immortalité complète de leurs géniteurs leur est refusée, mais ils reçoivent une part de leur pouvoir. Beaucoup s'éveillent dans la nuit sans rien savoir de leur origine, traqués par leur père vampire ou fuyant le culte du sang qui les a fait naître. D'autres servent de leur plein gré comme hommes de main, espions ou enfants favoris d'anciennes cours vampires, formés pour marcher là où leurs maîtres ne le peuvent pas.",
+      "Avec le temps, certains choisissent de tracer leur propre voie dans le monde des vivants. Mais l'ombre de leur lignée ne s'efface jamais vraiment, et la soif non plus."
+     ]
+    ],
+    [
+     "La faim liée au sang",
+     [
+      "La faim ne quitte jamais vraiment un rejeton du sang. S'il n'a pas besoin de sang aussi souvent qu'un vrai vampire, la soif de vitalité couve toujours en lui. Quand l'occasion se présente, il peut planter ses crocs dans une créature vivante et boire son sang, puisant sa force dans la vitalité volée et laissant sa victime affaiblie.",
+      "Cette faim est plus qu'un besoin physique. Le sang soutient leur corps contre nature et referme leurs blessures à une vitesse surnaturelle. Certains ne se nourrissent que de compagnons consentants ou de bétail, d'autres embrassent leur nature de prédateur et vident leurs ennemis au combat. Quelle que soit la voie choisie, leur lien au sang est magique, ancestral et impossible à renier."
+     ]
+    ],
+    [
+     "Une grâce à demi morte",
+     [
+      "Chaque geste d'un rejeton du sang est empreint d'élégance. Il se meut comme une ombre, les membres légers mais mortels, les pas effleurant à peine le sol. Sa lignée lui donne la vitesse, l'agilité et une étrange capacité à survivre aux coups les plus meurtriers.",
+      "Au combat, les rejetons du sang coulent souvent comme l'eau, dansent entre les ennemis, se glissent à travers les pièges ou frappent sous des angles inattendus. Hors du combat, ils ont quelque chose d'hypnotique, qui attire l'attention sans effort.",
+      "Cette grâce surnaturelle est à la fois un don et un fardeau, le rappel constant qu'ils ne sont ni tout à fait mortels, ni vraiment morts."
+     ]
+    ]
    ]
   },
   {
@@ -408,61 +510,10 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
-   "id": "race-goblin",
    "g": 1,
    "n": [
     "Goblin",
     "Gobelin"
-   ],
-   "en": [
-    [
-     "",
-     [
-      "The true origin of goblins remains a mystery, cloaked in the mists of antiquity. Legends claim that goblins were first present in the Outer Plane of Gimachi, the Eternal Battlefield, where they roamed alongside Zinik, the God of Goblins. Their existence in that chaotic realm remains shrouded in myth.",
-      "When the Material Plane was young during the Age of Chaos, goblins were discovered on Terrae, nesting in dark caves and twisting tunnels that crisscrossed the land. As primordial eruptions and trembling earthquakes scarred the earth, these nimble creatures adapted to life in the shadows.",
-      "In the Age of Darkness, goblin tribes either served the dark powers that ruled Terrae, the frost giants, the relentless zvarrix legions of the Hivemind Empire, or the sinister nagas of Lilith, entangling themselves with forces of wicked intent.",
-      "The Age of Dragons saw mighty empires rise, pushing goblins back into subterranean refuges. In the subsequent Age of the Elves, goblin tribes clashed bitterly with dwarven kingdoms, their endless skirmishes carving out a legacy of conflict. Even during the Age of Men, goblins persisted in their raids, striking at dwarven fortresses and surface settlements near their lairs, leaving behind a trail of chaos and mistrust."
-     ]
-    ],
-    [
-     "Mischievous Cunning",
-     [
-      "Goblins are masters of subterfuge, deception, and trickery. Their every action is a calculated move in a larger game of survival. Quick witted and nimble, they devise inventive solutions to problems and often set clever traps for their enemies.",
-      "Their laughter echoes through the dark corridors of their lairs as they delight in outsmarting foes, turning plans upside down and seizing the advantage with irreverent cunning. In a world that consistently underestimates them, goblins survive by thinking on their feet and striking when least expected."
-     ]
-    ],
-    [
-     "Prolific Multiplicity",
-     [
-      "Goblins are numerous and unyielding in their determination to reproduce and expand their clans. Their societies flourish through rapid growth, with goblin families multiplying in the dark corners of Terrae.",
-      "This prolific nature is not only about numbers, it is a strategy for survival. Even after devastating losses, each new generation rises with the same hunger for mischief and conquest. Their chaotic populations are a double edged sword, fostering fierce competition and internal strife while ensuring the goblin spirit endures, wild, unpredictable, and ever adapting."
-     ]
-    ]
-   ],
-   "fr": [
-    [
-     "",
-     [
-      "La véritable origine des gobelins reste un mystère, perdu dans les brumes de l'antiquité. Les légendes affirment qu'ils furent d'abord présents sur le Plan Extérieur de Gimachi, le Champ de bataille éternel, où ils erraient aux côtés de Zinik, dieu des Gobelins. Leur existence dans ce royaume chaotique reste enveloppée de mythes.",
-      "Quand le Plan Matériel était jeune, durant l'Âge du Chaos, on découvrit des gobelins sur Terrae, nichés dans des grottes obscures et des tunnels tortueux. Tandis que les éruptions et les séismes balafraient la terre, ces créatures agiles s'adaptèrent à la vie dans l'ombre.",
-      "À l'Âge des Ténèbres, les tribus gobelines servirent les sombres puissances qui régnaient sur Terrae : les géants du givre, les implacables légions zvarrix de l'empire de l'Esprit-Ruche ou les sinistres nagas de Lilith.",
-      "L'Âge des Dragons vit s'élever de puissants empires, qui repoussèrent les gobelins dans leurs refuges souterrains. À l'Âge des Elfes, les tribus gobelines affrontèrent âprement les royaumes nains, et leurs escarmouches sans fin laissèrent un long héritage de conflit. Même à l'Âge des Hommes, les gobelins poursuivent leurs raids contre les forteresses naines et les établissements de surface proches de leurs repaires, semant le chaos et la méfiance."
-     ]
-    ],
-    [
-     "Une ruse malicieuse",
-     [
-      "Les gobelins sont maîtres du subterfuge, de la tromperie et de la ruse. Chacun de leurs actes est un coup calculé dans une plus vaste partie dont l'enjeu est la survie. Vifs et agiles, ils inventent des solutions ingénieuses et tendent souvent d'habiles pièges à leurs ennemis.",
-      "Leur rire résonne dans les couloirs sombres de leurs repaires quand ils se réjouissent d'avoir dupé un adversaire. Dans un monde qui les sous-estime sans cesse, les gobelins survivent en réfléchissant vite et en frappant quand on s'y attend le moins."
-     ]
-    ],
-    [
-     "Un peuple innombrable",
-     [
-      "Les gobelins sont nombreux et farouchement déterminés à agrandir leurs clans. Leurs sociétés prospèrent par une croissance rapide, et leurs familles se multiplient dans les recoins obscurs de Terrae.",
-      "Cette abondance n'est pas qu'une question de nombre, c'est une stratégie de survie. Même après des pertes terribles, chaque nouvelle génération se lève avec la même soif de malice et de conquête. Cette masse chaotique est une arme à double tranchant : elle nourrit rivalités et luttes internes, mais assure la survie de l'esprit gobelin, sauvage, imprévisible et toujours changeant."
-     ]
-    ]
    ]
   },
   {
@@ -473,67 +524,10 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
-   "id": "race-orc",
    "g": 1,
    "n": [
     "Orc",
     "Orc"
-   ],
-   "en": [
-    [
-     "",
-     [
-      "According to orcish myths, before flame and before sword, there was silence. Then came the first clash of weapons, and from it Krom was born.",
-      "During the Age of Chaos, when Terrae was still young, Krom challenged Marah, the reigning God of War, to a duel on the Outer Plane of Gimachi. As the duel raged, Krom’s battle cries echoed across the multiverse, reaching Terrae’s deepest chasms. His voice shook the ground, and from the molten clay of the Material Plane, orcs were born, summoned into being by the song of war. Upon discovering the surface of Terrae, orc tribes roamed the lands as they were made to conquer, to endure, and to honor Krom, their warfather.",
-      "During the Age of Darkness, many orc clans, seeking strength and survival, pledged themselves to demonic powers and other ruthless empires ruling Terrae at that time.",
-      "With the fall of the dark empires at the end of the Age of Darkness, the orcs, scattered and leaderless, were pushed back into the shadows. The Age of Dragons saw the rise of mighty draconic powers that scorched the lands and claimed dominion. The orcs, seen as remnants of a darker past, were driven into deep caves, jagged mountain valleys, and desolate wastelands, surviving as fractured clans.",
-      "During the Age of Elves, elven kingdoms hunted orcs as dangerous relics of chaos and war. Forced deeper into exile, the orcs became monsters whispered about in border villages.",
-      "During the Age of Men, orc tribes still roam the wild edges of the world. Some seek only to survive, while others ravage neighboring kingdoms in brutal raids, reminding the world that Krom’s fire still burns and that orcs, though cast into shadow, are never truly gone."
-     ]
-    ],
-    [
-     "Built for War",
-     [
-      "Orcs are renowned across Terrae for their unparalleled physical strength, a trait honed through countless years of conflict. Their powerful, muscular frames are built for raw combat, making them formidable opponents in any battle.",
-      "Orcs also have a deep connection to the rhythm of battle, anticipating an enemy’s next move with remarkable precision. Whether through a savage charge or a devastating counterattack, their strength combined with their fierce battle sense makes them among the most feared warriors on the battlefield.",
-      "However, orc warriors are more than wild brutes. They are keen strategists with a profound understanding of warfare. Orcish combat relies not only on overwhelming force but also on instinct and battlefield awareness. Their tactics often focus on breaking enemy lines through a mix of unrelenting aggression and deliberate positioning."
-     ]
-    ],
-    [
-     "Intimidating Outcast",
-     [
-      "Orcs are a race defined by their fearsome presence and the rejection they face from nearly every other civilization. Cast aside by elves, dwarves, humans, and others, orcs have learned to survive on their own terms, relying on strength, resilience, and unbreakable will. This constant rejection has fueled their intimidating reputation. Orcs know that their sheer size, strength, and commanding presence can make even the bravest foes hesitate, and they use this to their advantage in both battle and negotiation.",
-      "The way others look at them, filled with fear and disdain, only sharpens an orc’s resolve. From an early age, many learn that respect is rarely given freely and must instead be taken. Over time, they have honed their physical power and stern demeanor into an aura of intimidation capable of unsettling those who encounter them. Their silence can be as threatening as a war cry, and their steady gaze often says more than words ever could. When entering a new place or engaging in confrontation, an orc’s reputation often precedes them. People see the hulking figure and the glaring eyes, and they know to tread carefully, unsure whether they face a merciless warrior or a disciplined guardian forged by hardship."
-     ]
-    ]
-   ],
-   "fr": [
-    [
-     "",
-     [
-      "Selon les mythes orques, avant la flamme et avant l'épée, il y avait le silence. Puis vint le premier choc des armes, et de lui naquit Krom.",
-      "Durant l'Âge du Chaos, quand Terrae était encore jeune, Krom défia Marah, le dieu de la Guerre en titre, en duel sur le Plan Extérieur de Gimachi. Pendant que le duel faisait rage, ses cris de guerre résonnèrent à travers le multivers et atteignirent les gouffres les plus profonds de Terrae. Sa voix fit trembler le sol, et de l'argile en fusion du Plan Matériel naquirent les orcs, appelés à l'existence par le chant de la guerre. Quand ils découvrirent la surface de Terrae, leurs tribus se mirent à parcourir les terres, faites pour conquérir, endurer et honorer Krom, leur père de guerre.",
-      "Durant l'Âge des Ténèbres, de nombreux clans orcs, en quête de force et de survie, se vouèrent à des puissances démoniaques et à d'autres empires impitoyables qui régnaient alors sur Terrae.",
-      "À la chute des empires obscurs, à la fin de l'Âge des Ténèbres, les orcs, dispersés et sans chefs, furent repoussés dans l'ombre. L'Âge des Dragons vit l'essor de puissances draconiques qui brûlèrent les terres et s'en emparèrent. Vus comme les restes d'un passé plus sombre, les orcs furent chassés vers des cavernes profondes, des vallées escarpées et des terres désolées, où ils survécurent en clans éclatés.",
-      "Durant l'Âge des Elfes, les royaumes elfiques les pourchassèrent comme de dangereuses reliques du chaos et de la guerre. Poussés plus loin encore dans l'exil, les orcs devinrent les monstres dont on parle à voix basse dans les villages de frontière.",
-      "À l'Âge des Hommes, des tribus orques parcourent toujours les marges sauvages du monde. Certaines ne cherchent qu'à survivre, d'autres ravagent les royaumes voisins, rappelant que le feu de Krom brûle encore et que les orcs, même rejetés dans l'ombre, n'ont jamais vraiment disparu."
-     ]
-    ],
-    [
-     "Bâtis pour la guerre",
-     [
-      "Les orcs sont renommés dans tout Terrae pour leur force physique sans pareille, forgée par d'innombrables années de conflit. Leur puissante carrure est faite pour le combat brut et en fait des adversaires redoutables.",
-      "Les orcs ont aussi un lien profond avec le rythme de la bataille et anticipent les gestes de l'ennemi avec une précision remarquable. Par une charge sauvage ou une contre-attaque dévastatrice, leur force alliée à ce sens du combat en fait des guerriers parmi les plus craints.",
-      "Pourtant, les guerriers orcs sont plus que des brutes. Ce sont de fins stratèges, qui comprennent la guerre en profondeur. Leur façon de combattre repose sur la force, mais aussi sur l'instinct et la lecture du champ de bataille. Leurs tactiques visent souvent à briser les lignes ennemies en mêlant assaut incessant et placement réfléchi."
-     ]
-    ],
-    [
-     "Des parias redoutés",
-     [
-      "Les orcs se définissent par leur présence effrayante et par le rejet que leur opposent presque toutes les autres civilisations. Écartés par les elfes, les nains, les humains et bien d'autres, ils ont appris à survivre selon leurs propres règles, par la force, l'endurance et une volonté inflexible. Ce rejet constant a nourri leur réputation. Ils savent que leur taille, leur force et leur prestance font hésiter les plus braves, et ils en jouent au combat comme en négociation.",
-      "Le regard des autres, empli de peur et de mépris, ne fait qu'aiguiser leur résolution. Beaucoup apprennent très jeunes que le respect est rarement offert et qu'il faut le prendre. Leur silence peut être aussi menaçant qu'un cri de guerre, et leur regard fixe en dit souvent plus que des mots. Quand un orc arrive quelque part, sa réputation le précède : on voit la silhouette massive et les yeux ardents, et l'on avance avec prudence, sans savoir si l'on fait face à un guerrier sans pitié ou à un gardien discipliné, forgé par l'épreuve."
-     ]
-    ]
    ]
   },
   {
@@ -605,17 +599,119 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
+   "id": "race-shroomie",
    "g": 2,
    "n": [
     "Shroomie",
     "Shroomie"
+   ],
+   "en": [
+    [
+     "",
+     [
+      "Shroomies are a race of sentient fungal humanoids native to the Faerie Plane. Shroomies arise in dense forests, shadowed groves, and ancient mushroom glades, where spores drift through the air and the boundaries between life and death feel thin.",
+      "Unlike the seelies, another native race of the Faerie Plane known for their goodness and innocence, shroomies embody a different truth of the natural cycle: the necessity of death and decay. While seelies celebrate growth and bloom, shroomies serve as caretakers of decomposition, guiding fallen life back into the soil. Their misunderstood role has led many to view them with suspicion, yet shroomies see decay not as corruption, but as transformation.",
+      "Over time, many shroomie colonies journeyed beyond the Faerie Plane. Some migrated into the Shadow Plane, the Elemental Plane of Earth, or the Material Plane, flourishing in dark forests, humid caves, and forgotten glens hidden from the sun."
+     ]
+    ],
+    [
+     "Spore-Bound Legacy",
+     [
+      "Shroomies are born from drifting spore clouds and intricate fungal webs, and their connection to the cycle of decay and rebirth runs deep.",
+      "They sense subtle shifts in plant life, detect nearby decomposition, and sometimes receive impressions or visions through the spores they inhale. Their minds and instincts are intertwined with the rhythms of the earth, allowing them to track life and death with uncanny awareness.",
+      "This bond enables them to survive in ecosystems that would overwhelm other races. It is said that some shroomies can commune directly with fungal spirits or draw upon the lingering memories of long dead ancestors preserved within ancient spore networks."
+     ]
+    ],
+    [
+     "Fungus Among Us",
+     [
+      "Shroomies are not built for speed or open aggression, but they are remarkably resilient. Their mycelial bodies absorb impact and resist many diseases and toxins. When wounded, they can mend themselves by drawing nutrients from soil or nearby decay. They thrive in low light, high moisture environments, enduring where few others can survive.",
+      "Their ability to release spores grants them limited influence over their surroundings. They can mask scents, signal allies, or cloud the senses of enemies. Often mistaken for simple rot dwellers or harmless growths, shroomies are patient and deliberate survivors who understand nature’s enduring truth: all things perish, and all things return."
+     ]
+    ]
+   ],
+   "fr": [
+    [
+     "",
+     [
+      "Les shroomies sont une race d'humanoïdes fongiques conscients, originaires du Plan Féerique. Ils naissent dans les forêts denses, les bosquets ombragés et d'anciennes clairières à champignons, là où les spores dérivent dans l'air et où la frontière entre la vie et la mort semble mince.",
+      "Contrairement aux seelies, autre race native du Plan Féerique connue pour sa bonté et son innocence, les shroomies incarnent une autre vérité du cycle naturel : la nécessité de la mort et de la décomposition. Quand les seelies célèbrent la croissance et la floraison, les shroomies veillent sur la décomposition et ramènent la vie tombée vers la terre. Ce rôle mal compris leur vaut souvent la méfiance, mais les shroomies voient dans la décomposition une transformation, non une corruption.",
+      "Au fil du temps, de nombreuses colonies de shroomies ont voyagé au-delà du Plan Féerique. Certaines ont migré vers le Plan de l'Ombre, le Plan Élémentaire de la Terre ou le Plan Matériel, et prospèrent dans les forêts sombres, les grottes humides et les vallons oubliés, à l'abri du soleil."
+     ]
+    ],
+    [
+     "L'héritage des spores",
+     [
+      "Les shroomies naissent de nuages de spores à la dérive et de toiles fongiques complexes, et leur lien avec le cycle de la décomposition et de la renaissance est profond.",
+      "Ils sentent les changements subtils de la vie végétale, détectent la décomposition proche et reçoivent parfois des impressions ou des visions à travers les spores qu'ils inhalent. Leur esprit et leurs instincts sont mêlés aux rythmes de la terre, ce qui leur permet de suivre la vie et la mort avec une étrange acuité.",
+      "Ce lien leur permet de survivre dans des milieux qui auraient raison d'autres races. On dit que certains shroomies peuvent communier directement avec des esprits fongiques ou puiser dans les souvenirs d'ancêtres morts depuis longtemps, conservés dans d'anciens réseaux de spores."
+     ]
+    ],
+    [
+     "Des champignons parmi nous",
+     [
+      "Les shroomies ne sont pas faits pour la vitesse ni pour l'agression, mais ils sont remarquablement résistants. Leur corps de mycélium absorbe les chocs et résiste à bien des maladies et des toxines. Blessés, ils peuvent se réparer en puisant des nutriments dans le sol ou dans la décomposition proche. Ils prospèrent dans la pénombre et l'humidité, et endurent là où peu d'autres survivent.",
+      "Leur capacité à libérer des spores leur donne une influence limitée sur leur entourage. Ils peuvent masquer des odeurs, alerter leurs alliés ou brouiller les sens de leurs ennemis. Souvent pris pour de simples créatures de pourriture ou pour des champignons inoffensifs, les shroomies sont des survivants patients et réfléchis, qui comprennent la vérité durable de la nature : tout périt, et tout revient."
+     ]
+    ]
    ]
   },
   {
+   "id": "race-nepthian",
    "g": 2,
    "n": [
     "Nepthian",
     "Nepthian"
+   ],
+   "en": [
+    [
+     "",
+     [
+      "Ancient and enigmatic, the nepthians originate from the Ethereal Plane, a twilight realm that bridges the material world and the afterlife. Legends speak of their creation by Nepthys, the Goddess of the Deceased, who shaped them to serve as shepherds of souls and keepers of forgotten truths. Long before recorded history, nepthians roamed the Ethereal Plane, guiding spirits and preserving the sacred balance between life, death, and rebirth.",
+      "As civilizations rose and fell across Terrae, the nepthians remained apart, their gaze fixed on the eternal. They observed the cycles of mortal life with solemn reverence, recording the passage of ages within grand mausoleums and ethereal archives. Some nepthians descended to the Material Plane, establishing isolated enclaves to teach and safeguard mortal souls. Their long tradition of scholarship, spiritual guidance, and ritual observance shaped a cultural ethos devoted to memory, honor, and reincarnation."
+     ]
+    ],
+    [
+     "Rebirth’s Cycle",
+     [
+      "The most defining feature of the nepthians is their cycle of reincarnation. When a nepthian dies, their soul does not fade but instead enters the womb of a procreating female nepthian, beginning life anew. This endless cycle shapes their understanding of identity, memory, and destiny.",
+      "Though they retain faint impressions of past lives, these recollections are fragmented and indistinct, preventing any single former self from overshadowing the present. Each incarnation becomes a true beginning, encouraging individuality while sustaining a shared sense of purpose within their society.",
+      "Nepthians view death as a sacred transition rather than an end, and this belief underpins their courage and resilience. Through reincarnation, their legacy persists even in the face of catastrophe or loss."
+     ]
+    ],
+    [
+     "Soul’s Whisper",
+     [
+      "Nepthians are never truly alone. Within their minds echo faint fragments of lives long past, offering subtle guidance and quiet wisdom. These whispers of earlier incarnations grant nepthians a rare perspective, enabling them to recognize patterns and connections others might miss.",
+      "While these impressions rarely provide clear answers, they often spark moments of insight or creative clarity. Nepthians describe such experiences as sudden understanding or a powerful sense of déjà vu, as though they have walked a similar path in another age.",
+      "This enduring bond with their soul’s history makes them exceptional scholars, strategists, and spiritual leaders. Yet it also burdens them with a quiet expectation to honor the legacy of those they once were."
+     ]
+    ]
+   ],
+   "fr": [
+    [
+     "",
+     [
+      "Anciens et énigmatiques, les nepthians viennent du Plan Éthéré, un royaume crépusculaire qui relie le monde matériel à l'au-delà. Les légendes racontent qu'ils furent créés par Nepthys, déesse des Défunts, qui les façonna pour servir de bergers des âmes et de gardiens des vérités oubliées. Bien avant l'histoire écrite, les nepthians parcouraient le Plan Éthéré, guidaient les esprits et préservaient l'équilibre sacré entre la vie, la mort et la renaissance.",
+      "Tandis que les civilisations naissaient et tombaient à travers Terrae, les nepthians restèrent à l'écart, le regard fixé sur l'éternité. Ils observèrent avec une révérence solennelle les cycles de la vie mortelle et consignèrent le passage des âges dans de grands mausolées et des archives éthérées. Certains descendirent sur le Plan Matériel et fondèrent des enclaves isolées pour enseigner aux âmes mortelles et les protéger. Leur longue tradition d'érudition, de guidance spirituelle et de rites a forgé une culture vouée à la mémoire, à l'honneur et à la réincarnation."
+     ]
+    ],
+    [
+     "Le cycle de la renaissance",
+     [
+      "Le trait le plus marquant des nepthians est leur cycle de réincarnation. Quand un nepthian meurt, son âme ne s'éteint pas : elle entre dans le ventre d'une nepthiane qui conçoit et recommence une vie nouvelle. Ce cycle sans fin façonne leur compréhension de l'identité, de la mémoire et du destin.",
+      "Ils gardent de faibles impressions de leurs vies passées, mais ces souvenirs sont fragmentés et flous, ce qui empêche qu'un ancien soi n'éclipse le présent. Chaque incarnation est ainsi un véritable commencement, qui encourage l'individualité tout en maintenant un but commun au sein de leur société.",
+      "Les nepthians voient la mort comme un passage sacré plutôt que comme une fin, et cette croyance fonde leur courage et leur résilience. Par la réincarnation, leur héritage perdure même face à la catastrophe ou à la perte."
+     ]
+    ],
+    [
+     "Le murmure de l'âme",
+     [
+      "Les nepthians ne sont jamais vraiment seuls. Dans leur esprit résonnent de faibles fragments de vies passées depuis longtemps, qui leur offrent des conseils subtils et une sagesse discrète. Ces murmures leur donnent un regard rare et leur permettent de reconnaître des motifs et des liens que d'autres ne verraient pas.",
+      "Si ces impressions donnent rarement des réponses claires, elles provoquent souvent des éclairs d'intuition ou de clarté créative. Les nepthians les décrivent comme une compréhension soudaine ou un puissant sentiment de déjà-vu, comme s'ils avaient suivi un chemin semblable en un autre âge.",
+      "Ce lien durable avec l'histoire de leur âme en fait des érudits, des stratèges et des guides spirituels d'exception. Mais il fait aussi peser sur eux une attente silencieuse : honorer l'héritage de ceux qu'ils furent autrefois."
+     ]
+    ]
    ]
   },
   {
@@ -633,57 +729,10 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
-   "id": "race-nereid",
    "g": 2,
    "n": [
     "Nereid",
     "Néréide"
-   ],
-   "en": [
-    [
-     "",
-     [
-      "Forged from the primal waters of the Elemental Belt, the nereids were sculpted by the Elemental Lords, powerful beings who shaped the raw forces of creation. Born of the Elemental Plane of Water, nereids were meant to embody its fluid essence: nurturing, adaptive, and endlessly enduring.",
-      "After the creation of the Material Plane by the Elemental Lords, many nereids crossed into Terrae, drawn to its rivers, lakes, and seas. There, they became guardians of natural sanctuaries, speaking the language of tides and storms and watching over the fragile balance between land and water."
-     ]
-    ],
-    [
-     "Soul of the Tides",
-     [
-      "Nereids are the living current of the Elemental Plane of Water, graceful, fluid, and enduring. From their birth in the pressure crushed depths of the cosmic sea, they carry within them both the memory of oceanic stillness and the fury of the tempest. Their voices ripple with resonance, capable of stirring emotion, calming beasts, or echoing through water like hymns from an ancient world. Many claim the sea listens when a nereid speaks, and sometimes it answers in kind.",
-      "Yet a nereid’s strength lies not only in song. Their bodies and minds are shaped by the ebb and flow of elemental water, granting them remarkable endurance. They withstand crushing depths, freezing currents, and emotional turmoil with equal composure. Where others panic, a nereid remains measured and still, like the abyssal deep waiting for the tide to turn. To face a nereid’s wrath is to confront the silent pull of an undertow, unrelenting, inevitable, and eerily calm."
-     ]
-    ],
-    [
-     "Serenity of the Depths",
-     [
-      "Long attuned to the quiet pulse of ancient waters, nereids possess minds as deep and steady as the ocean floor. Their bond with elemental harmony grants them a natural resistance to manipulation. Charms, compulsions, and mental coercion often break against their will like waves against stone.",
-      "This inner stillness makes them difficult to sway and even harder to command. Whether confronted with honeyed words or enchantments woven from magic, nereids remain anchored by a profound serenity that shields them from outside influence. They do not yield easily, not to persuasion, not to fear, and not to false promises. Their loyalty, like the tide, is earned through patience and trust, never through force."
-     ]
-    ]
-   ],
-   "fr": [
-    [
-     "",
-     [
-      "Forgées dans les eaux primordiales de la Ceinture Élémentaire, les néréides furent sculptées par les Seigneurs Élémentaires, ces êtres puissants qui façonnèrent les forces brutes de la création. Nées du Plan Élémentaire de l'Eau, elles devaient en incarner l'essence fluide : nourricière, changeante et sans fin.",
-      "Après la création du Plan Matériel par les Seigneurs Élémentaires, de nombreuses néréides passèrent sur Terrae, attirées par ses rivières, ses lacs et ses mers. Elles y devinrent les gardiennes de sanctuaires naturels, parlant la langue des marées et des tempêtes et veillant sur le fragile équilibre entre la terre et l'eau."
-     ]
-    ],
-    [
-     "L'âme des marées",
-     [
-      "Les néréides sont le courant vivant du Plan Élémentaire de l'Eau : gracieuses, fluides et endurantes. Nées dans les profondeurs écrasantes de la mer cosmique, elles portent en elles la mémoire du calme océanique et la fureur de la tempête. Leur voix résonne, capable d'émouvoir, d'apaiser les bêtes ou de se propager dans l'eau comme un hymne d'un monde ancien. Beaucoup affirment que la mer écoute quand une néréide parle, et qu'elle lui répond parfois.",
-      "Mais leur force ne tient pas qu'au chant. Le flux et le reflux de l'eau élémentaire ont façonné leur corps et leur esprit et leur donnent une endurance remarquable. Elles supportent les abysses, les courants glacés et les tourments du cœur avec le même calme. Là où d'autres paniquent, une néréide reste posée et immobile, comme les grands fonds qui attendent que la marée tourne. Affronter sa colère, c'est sentir la traction silencieuse d'un courant de fond, implacable et étrangement paisible."
-     ]
-    ],
-    [
-     "La sérénité des profondeurs",
-     [
-      "Accordées depuis longtemps au pouls tranquille des eaux anciennes, les néréides ont un esprit aussi profond et stable que le fond des océans. Leur lien avec l'harmonie élémentaire leur donne une résistance naturelle à la manipulation. Charmes, contraintes et coercition mentale se brisent souvent contre leur volonté comme des vagues sur la pierre.",
-      "Ce calme intérieur les rend difficiles à influencer, et plus encore à commander. Face aux paroles mielleuses comme aux enchantements, elles restent ancrées dans une sérénité qui les protège. Elles ne cèdent facilement ni à la persuasion, ni à la peur, ni aux fausses promesses. Leur loyauté, comme la marée, se gagne par la patience et la confiance, jamais par la force."
-     ]
-    ]
    ]
   },
   {
@@ -708,10 +757,53 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
+   "id": "race-changeling",
    "g": 3,
    "n": [
     "Changeling",
     "Changelin"
+   ],
+   "en": [
+    [
+     "",
+     [
+      "According to ancient legend, changelings were born in the swirling chaos of the Outer Plane of Limbo, shaped by the Proteans, enigmatic entities who formed them from pure, mutable essence. These primordial architects granted changelings their uncanny gift of shapeshifting and infused them with features unlike any mortal race. Their true forms were said to mirror Limbo itself, fluid, alien, and ever shifting. Over countless eras, changelings learned to harmonize with Limbo’s unpredictable energies, forging a culture rooted in flux, adaptability, and freedom. To them, change is not instability, but a sacred constant.",
+      "In time, restless curiosity drove changelings to explore beyond Limbo’s shifting expanse. Slipping through planar rifts into the Material Plane, they encountered a vast tapestry of peoples, customs, and civilizations. Where others might have sought dominion, changelings chose immersion. Preferring observation over conquest, they blended into local populations, hidden among mortals through their mutable forms and ever changing identities. In doing so, they became quiet witnesses to history, shaping events from the shadows while rarely revealing their true origins."
+     ]
+    ],
+    [
+     "Echoes of Limbo",
+     [
+      "Changelings carry an echo of Limbo’s chaos within their souls. In moments of stress, their forms may ripple unexpectedly: skin shimmers in faint iridescent waves, subtle patterns swirl across their flesh, or their eyes flare with a fleeting, primal light. This resonance with their home plane grants them an advantage in turmoil. Their instincts sharpen, their reactions quicken, and they seem drawn toward whatever shape survival or destiny requires."
+     ]
+    ],
+    [
+     "Faces of the Many",
+     [
+      "To changelings, identity is an art. They collect faces and voices like treasured masks, refining accents, mannerisms, and habits with patient precision. Some craft dozens of personas, each with a distinct history and temperament, while others devote themselves to perfecting a single favored form. Among their kind, they teach the delicate craft of transformation, mastering posture, gesture, and tone so thoroughly that even the wary are convinced. This devotion to persona and reinvention lies at the heart of changeling culture, where self is not fixed, but ever evolving."
+     ]
+    ]
+   ],
+   "fr": [
+    [
+     "",
+     [
+      "Selon une légende ancienne, les changelins naquirent dans le chaos tourbillonnant du Plan Extérieur de Limbo, façonnés par les Protéens, des entités énigmatiques qui les formèrent d'une essence pure et changeante. Ces architectes primordiaux leur accordèrent leur étrange don de métamorphose et des traits sans égal chez les races mortelles. On dit que leur vraie forme reflétait Limbo lui-même, fluide, étrangère et toujours mouvante. Au fil d'innombrables ères, les changelins apprirent à s'accorder aux énergies imprévisibles de Limbo et forgèrent une culture ancrée dans le flux, l'adaptabilité et la liberté. Pour eux, le changement n'est pas de l'instabilité, mais une constante sacrée.",
+      "Avec le temps, une curiosité insatiable poussa les changelins à explorer au-delà de l'étendue mouvante de Limbo. Passant par des failles planaires vers le Plan Matériel, ils y découvrirent une vaste mosaïque de peuples, de coutumes et de civilisations. Là où d'autres auraient cherché à dominer, les changelins choisirent de s'immerger. Préférant l'observation à la conquête, ils se fondirent dans les populations, cachés parmi les mortels par leurs formes changeantes et leurs identités sans cesse renouvelées. Ils devinrent ainsi les témoins silencieux de l'histoire, influençant les événements dans l'ombre et révélant rarement leur véritable origine."
+     ]
+    ],
+    [
+     "Échos de Limbo",
+     [
+      "Les changelins portent dans leur âme un écho du chaos de Limbo. Dans les moments de tension, leur forme peut onduler de façon inattendue : leur peau miroite en vagues irisées, des motifs subtils tourbillonnent sur leur chair, ou leurs yeux s'embrasent d'une lumière primordiale fugace. Cette résonance avec leur plan natal leur donne un avantage dans la tourmente. Leurs instincts s'aiguisent, leurs réactions s'accélèrent, et ils semblent attirés vers la forme qu'exigent la survie ou le destin."
+     ]
+    ],
+    [
+     "Mille visages",
+     [
+      "Pour les changelins, l'identité est un art. Ils collectionnent visages et voix comme des masques précieux, et affinent accents, manières et habitudes avec une patiente précision. Certains créent des dizaines de personnages, chacun avec son histoire et son tempérament ; d'autres se consacrent à perfectionner une seule forme préférée. Entre eux, ils enseignent l'art délicat de la transformation et maîtrisent si bien la posture, le geste et le ton que même les plus méfiants s'y laissent prendre. Ce goût du personnage et de la réinvention est au cœur de leur culture, où le soi n'est pas fixe, mais toujours en évolution."
+     ]
+    ]
    ]
   },
   {
@@ -736,10 +828,49 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
+   "id": "race-kasman",
    "g": 3,
    "n": [
     "Kasman",
     "Kasman"
+   ],
+   "en": [
+    [
+     "",
+     [
+      "Kasmen are a race born in the unforgiving and labyrinthine realms of the Outer Plane of Tartarus, a place of endless corridors, shifting stone, and whispered treachery. Shaped by the brutal conditions of their homeland, they are small, resourceful, and deadly. Every step in Tartarus demands caution, and every mistake carries consequence. Known for resilience and adaptability, kasmen have forged a distinct identity as survivors, schemers, and patient strategists who endure where stronger beings fall.",
+      "Though originally created as servants by the dark entities that rule Tartarus, kasmen gradually evolved beyond blind obedience. Exposure to cruelty and constant danger sharpened their minds and hardened their resolve. Over generations, they became independent thinkers, questioning their chains and learning to navigate the politics of their masters. Today, they are both feared and respected for their ability to thrive in perilous environments, relying on agility, calculated manipulation, and sharp political instinct to survive. Whether maneuvering through the physical maze of Tartarus or the social labyrinth of rival powers, kasmen endure through foresight, subtlety, and relentless will."
+     ]
+    ],
+    [
+     "Unparalleled Cunning",
+     [
+      "Kasmen are renowned for exceptional intellect and strategic insight, traits honed within the shifting labyrinths of Tartarus. Their minds are as sharp as their claws, excelling in both long term planning and swift, decisive action.",
+      "In a realm where survival demands more than strength, kasmen learned to outthink their enemies, achieving through strategy what brute force cannot. They anticipate traps, read unstable terrain, and prepare layered contingencies.",
+      "Masters of deception, kasmen manipulate circumstances and individuals to their advantage. Their adaptability in volatile situations makes them formidable tacticians across the multiverse.",
+      "Kasmen are skilled at reading environments and uncovering hidden motives. In political intrigue, warfare, or rivalry, they identify weaknesses and exploit them with precision. This discipline and resourcefulness allow kasmen to endure conditions that would destroy others.",
+      "Their intelligence is practical rather than abstract. Kasmen excel in tactics, negotiation, infiltration, and espionage, turning even mundane situations into opportunities through wit, patience, and calculated pressure."
+     ]
+    ]
+   ],
+   "fr": [
+    [
+     "",
+     [
+      "Les kasmen sont une race née dans les royaumes impitoyables et labyrinthiques du Plan Extérieur de Tartarus, un lieu de couloirs sans fin, de pierre mouvante et de trahisons murmurées. Façonnés par les conditions brutales de leur patrie, ils sont petits, débrouillards et mortels. Chaque pas en Tartarus exige la prudence, et chaque erreur se paie. Connus pour leur résilience et leur adaptabilité, les kasmen se sont forgé une identité de survivants, d'intrigants et de patients stratèges, qui tiennent là où des êtres plus forts tombent.",
+      "Créés à l'origine comme serviteurs par les sombres entités qui règnent sur Tartarus, les kasmen dépassèrent peu à peu l'obéissance aveugle. La cruauté et le danger constant aiguisèrent leur esprit et durcirent leur résolution. Au fil des générations, ils apprirent à penser par eux-mêmes, à remettre en question leurs chaînes et à naviguer dans la politique de leurs maîtres. Aujourd'hui, on les craint et on les respecte pour leur capacité à prospérer dans des milieux périlleux, grâce à leur agilité, à leur sens de la manipulation et à un instinct politique aigu. Dans le dédale de pierre de Tartarus comme dans le labyrinthe social des puissances rivales, les kasmen survivent par la prévoyance, la subtilité et une volonté implacable."
+     ]
+    ],
+    [
+     "Une ruse sans pareille",
+     [
+      "Les kasmen sont renommés pour leur intelligence exceptionnelle et leur sens stratégique, affûtés dans les labyrinthes mouvants de Tartarus. Leur esprit est aussi tranchant que leurs griffes et excelle dans la planification à long terme comme dans l'action rapide et décisive.",
+      "Dans un royaume où survivre demande plus que de la force, les kasmen ont appris à penser mieux que leurs ennemis et à obtenir par la stratégie ce que la force brute ne peut donner. Ils anticipent les pièges, déchiffrent les terrains instables et préparent plusieurs plans de secours.",
+      "Maîtres de la tromperie, les kasmen manipulent les circonstances et les individus à leur avantage. Leur aisance dans les situations instables en fait de redoutables tacticiens à travers le multivers.",
+      "Les kasmen savent lire un environnement et découvrir les motifs cachés. Dans l'intrigue politique, la guerre ou la rivalité, ils repèrent les faiblesses et les exploitent avec précision. Cette discipline et cette débrouillardise leur permettent d'endurer des conditions qui en détruiraient d'autres.",
+      "Leur intelligence est pratique plutôt qu'abstraite. Les kasmen excellent en tactique, en négociation, en infiltration et en espionnage, et changent même les situations banales en occasions grâce à leur esprit, à leur patience et à une pression calculée."
+     ]
+    ]
    ]
   },
   {
@@ -886,59 +1017,10 @@ window.TERRAE_PLAYERS = {
    ]
   },
   {
-   "id": "race-ursine",
    "g": 3,
    "n": [
     "Ursine",
     "Ursine"
-   ],
-   "en": [
-    [
-     "",
-     [
-      "The ursines trace their lineage to the heart of the Outer Plane of Ysgard, the plane of heroic sagas and floating islands. Legends tell of their creation by Wodan, the Prophet God, who shaped them from the raw strength of the land and imbued them with the relentless spirit of warriors. In ancient times, ursine warbands roamed the floating islands of Ysgard, engaging in battles that would be sung of for centuries. These trials forged a people who value honor, glory, and kinship above all else.",
-      "Ursines have long maintained strong tribal bonds, with each generation adding new chapters to the great sagas of their ancestors. Some have left Ysgard to carve their own legends upon the Material Plane, whether as mercenaries, champions, or lone wanderers seeking personal enlightenment. Despite frequent clashes with outsiders, ursines are respected as steadfast allies and feared as relentless foes.",
-      "They act with integrity, refusing to strike down a defenseless opponent and showing respect to worthy adversaries. An ursine warrior does not fight for conquest or cruelty, but for the protection of their tribe and the thrill of a worthy challenge. Among their kind, great warriors are often granted titles reflecting their deeds, such as “Stormfang,” “Ironclaw,” or “Heart of Thunder.” These names carry immense weight, signifying valor and legacy. Even in exile or on distant journeys, an ursine remains true to their code, embodying the spirit of a warrior wherever they roam."
-     ]
-    ],
-    [
-     "Bestial Endurance",
-     [
-      "Ursines are built for survival in the harshest environments, whether amid the perilous islands of Ysgard or within the frozen tundras and deep forests of the Material Plane. Their resilience is legendary, enabling them to endure fatigue, hunger, and pain in ways that astonish other peoples. An ursine warrior can fight tirelessly for days, surviving wounds that would fell a lesser being. Their powerful physique, combined with natural resistance to exhaustion and physical hardship, allows them to traverse perilous landscapes without faltering. For an ursine, battle is a proving ground, and survival is a test of both strength and will.",
-      "Beyond physical endurance, ursines possess an indomitable spirit that makes them resistant to fear and despair. Whether standing against an overwhelming horde or enduring long journeys through brutal climates, an ursine refuses to yield to adversity. Their connection to the primal forces of Ysgard grants them an almost supernatural capacity for recovery, at times seeming to shake off injuries that would cripple others. This relentless drive and endurance make them formidable warriors, devoted protectors, and steadfast survivors in even the direst circumstances."
-     ]
-    ],
-    [
-     "Ysgardian Valor",
-     [
-      "Ursines follow an ancient warrior code that prizes courage, strength, and unwavering loyalty. This code, passed down through generations, teaches that an ursine must confront challenges directly, never retreating in the face of danger unless it serves a greater purpose. To die with honor in battle is considered a noble fate, yet to live and continue fighting for one’s kin and ideals is an even greater triumph.",
-      "Those who uphold this code are not merely warriors, but guardians of their people’s honor and living embodiments of their ancestral legacy."
-     ]
-    ]
-   ],
-   "fr": [
-    [
-     "",
-     [
-      "Les ursines font remonter leur lignée au cœur du Plan Extérieur d'Ysgard, le plan des sagas héroïques et des îles flottantes. Les légendes racontent que Wodan, le Dieu Prophète, les façonna dans la force brute de la terre et leur insuffla l'esprit inflexible des guerriers. Aux temps anciens, les bandes de guerre ursines parcouraient les îles flottantes d'Ysgard et livraient des batailles que l'on chanterait pendant des siècles. Ces épreuves forgèrent un peuple qui place l'honneur, la gloire et la parenté au-dessus de tout.",
-      "Les ursines ont toujours gardé des liens tribaux solides, et chaque génération ajoute de nouveaux chapitres aux grandes sagas des ancêtres. Certains ont quitté Ysgard pour écrire leur propre légende sur le Plan Matériel, comme mercenaires, champions ou voyageurs solitaires en quête d'éveil. Malgré de fréquents heurts avec les étrangers, on les respecte comme des alliés fidèles et on les craint comme des ennemis implacables.",
-      "Ils agissent avec droiture, refusent d'abattre un adversaire sans défense et témoignent du respect aux ennemis valeureux. Un guerrier ursine ne se bat ni pour la conquête ni par cruauté, mais pour protéger sa tribu et pour le frisson d'un défi à sa mesure. Les grands guerriers reçoivent souvent un titre qui reflète leurs exploits, comme « Croc-Tempête », « Griffe-de-Fer » ou « Cœur-de-Tonnerre ». Ces noms ont un poids immense et disent la valeur et l'héritage. Même en exil ou au bout d'un long voyage, un ursine reste fidèle à son code et incarne l'esprit du guerrier partout où il va."
-     ]
-    ],
-    [
-     "Une endurance bestiale",
-     [
-      "Les ursines sont faits pour survivre dans les milieux les plus rudes, des îles périlleuses d'Ysgard aux toundras gelées et aux forêts profondes du Plan Matériel. Leur résistance est légendaire : ils endurent la fatigue, la faim et la douleur d'une façon qui stupéfie les autres peuples. Un guerrier ursine peut se battre des jours durant et survivre à des blessures qui abattraient un être plus faible. Leur physique puissant et leur résistance naturelle à l'épuisement leur permettent de traverser des terres dangereuses sans faiblir. Pour un ursine, la bataille est un lieu où faire ses preuves, et la survie met à l'épreuve la force autant que la volonté.",
-      "Au-delà de l'endurance physique, les ursines ont un esprit indomptable, qui résiste à la peur et au désespoir. Face à une horde écrasante ou au cours d'un long voyage dans un climat brutal, un ursine refuse de céder. Leur lien avec les forces primordiales d'Ysgard leur donne une capacité de guérison presque surnaturelle. Cette ténacité en fait de redoutables guerriers, des protecteurs dévoués et des survivants à toute épreuve."
-     ]
-    ],
-    [
-     "La valeur d'Ysgard",
-     [
-      "Les ursines suivent un ancien code guerrier qui prise le courage, la force et une loyauté sans faille. Transmis de génération en génération, il enseigne qu'un ursine doit affronter les défis de face et ne jamais reculer devant le danger, sauf pour servir un but plus grand. Mourir avec honneur au combat est un noble destin, mais vivre et continuer à se battre pour les siens et ses idéaux est un triomphe plus grand encore.",
-      "Ceux qui respectent ce code ne sont pas de simples guerriers, mais les gardiens de l'honneur de leur peuple et l'incarnation vivante de l'héritage de leurs ancêtres."
-     ]
-    ]
    ]
   },
   {
