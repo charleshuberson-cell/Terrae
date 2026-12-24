@@ -279,7 +279,7 @@ window.TERRAE_PLAYERS = {
     [
      "Sacred Guardians of the Mountains",
      [
-      "Hill dwarves are the self proclaimed guardians of the mountains, believing it is their duty to protect these ancient lands from intruders and defilers.",
+      "Hill dwarves are the self-proclaimed guardians of the mountains, believing it is their duty to protect these ancient lands from intruders and defilers.",
       "Many hill dwarf settlements are built within the heart of the mountains, concealed from those who would seek to exploit their riches.",
       "Dwarven rangers and druids patrol the wilderness to fend off poachers, invaders, and corrupting forces. Their knowledge of mountain paths, hidden tunnels, and natural defenses allows them to repel even the most determined enemies. In times of war, hill dwarves will fight to the last breath to defend their sacred homeland, for to them the mountains are the very foundation of their existence."
      ]
@@ -389,7 +389,7 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Halflings are one of the oldest races living on Terrae. Their origins trace back to the Age of Chaos, when an extraplanar race known as the cherubs descended from the Outer Plane of Gemelli through unstable portals into the Material Plane. Isolated from their celestial homeland, these outsiders gradually adapted to the world of Terrae over tens of thousands of years. In time, they evolved into the diminutive but resilient people now known as halflings.",
+      "Halflings are one of the oldest races living on Terrae. Their origins trace back to the Age of Chaos, when an extraplanar race known as the cherubs descended from the Outer Plane of Gemelli through unstable portals into the Material Plane. Isolated from their celestial homeland, these outsiders gradually adapted to the world of Terrae over thousands of years. In time, they evolved into the diminutive but resilient people now known as halflings.",
       "Among these early halflings, some settled in the gentle hills and fertile valleys of Terrae, dedicating themselves to the cultivation of the land and the preservation of peace. These halflings became known as the stonefield halflings, guardians of the earth, nurturers of nature, and the quiet heartbeat of rural Terrae.",
       "Whether standing proudly in a golden wheat field, offering bread and stories by the fire, or facing down an enemy twice their size, stonefield halflings remind the world that even the smallest folk can carry the heaviest burdens and do so with heart."
      ]
@@ -411,7 +411,7 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Les halfelins sont l'une des plus anciennes races de Terrae. Leurs origines remontent à l'Âge du Chaos, quand une race extraplanaire, les chérubins, descendit du Plan Extérieur de Gemelli vers le Plan Matériel par des portails instables. Coupés de leur patrie céleste, ces étrangers s'adaptèrent peu à peu au monde de Terrae, sur des dizaines de milliers d'années. Avec le temps, ils devinrent le peuple petit mais résistant que l'on nomme aujourd'hui halfelins.",
+      "Les halfelins sont l'une des plus anciennes races de Terrae. Leurs origines remontent à l'Âge du Chaos, quand une race extraplanaire, les chérubins, descendit du Plan Extérieur de Gemelli vers le Plan Matériel par des portails instables. Coupés de leur patrie céleste, ces étrangers s'adaptèrent peu à peu au monde de Terrae, sur des milliers d'années. Avec le temps, ils devinrent le peuple petit mais résistant que l'on nomme aujourd'hui halfelins.",
       "Parmi ces premiers halfelins, certains s'établirent dans les douces collines et les vallées fertiles de Terrae et se consacrèrent à la culture de la terre et à la préservation de la paix. On les connaît sous le nom de halfelins stonefield : gardiens de la terre, nourriciers de la nature et cœur tranquille des campagnes de Terrae.",
       "Qu'ils se tiennent fièrement dans un champ de blé doré, qu'ils offrent du pain et des histoires au coin du feu ou qu'ils affrontent un ennemi deux fois plus grand qu'eux, les halfelins stonefield rappellent au monde que même les plus petits peuvent porter les plus lourds fardeaux, et le faire avec cœur."
      ]
@@ -441,7 +441,7 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "During the tumultuous Age of Chaos, a celestial race known as the cherubs accidentally traversed dimensional portals and found themselves stranded on Terrae, the Material Plane. These beings, once residents of the Outer Plane of Gemelli, were separated from their celestial homeland and exposed to the harshness of the physical world. Struggling to adapt, the cherubs slowly transformed over the course of tens of thousands of years.",
+      "During the tumultuous Age of Chaos, a celestial race known as the cherubs accidentally traversed dimensional portals and found themselves stranded on Terrae, the Material Plane. These beings, once residents of the Outer Plane of Gemelli, were separated from their celestial homeland and exposed to the harshness of the physical world. Struggling to adapt, the cherubs slowly transformed over the course of thousands of years.",
       "Through hardship, intermingling with the essence of Terrae, and the natural resilience of their kind, they eventually became the halflings, a race of charming, nimble beings filled with a boundless zest for life.",
       "In the shadow of the Age of Darkness, the halflings diverged into two distinct lineages: the stonefield halflings, who chose solitude and harmony with the earth, and the goldfinger halflings, who turned their gaze toward civilization, invention, and the bustling promise of the first cities."
      ]
@@ -459,7 +459,7 @@ window.TERRAE_PLAYERS = {
      [
       "Goldfinger halflings have long been masters of subtlety and grace. Whether slipping unnoticed through a crowd, lifting a key from a distracted noble, or choosing just the right words to avoid suspicion, they are often underestimated, and that suits them well.",
       "Their small size, quick hands, and sharp minds make them natural infiltrators, spies, and illusionists. They excel at avoiding conflict when necessary, navigating urban environments with ease, and using charm and wit to disarm foes before a blade is ever drawn.",
-      "In cities, they are shadows and whispers. In social settings, they are silver tongued foxes. While not all goldfinger halflings engage in mischief or thievery, their cleverness and stealth have earned them a reputation as unpredictable, and often indispensable, wild cards."
+      "In cities, they are shadows and whispers. In social settings, they are silver-tongued foxes. While not all goldfinger halflings engage in mischief or thievery, their cleverness and stealth have earned them a reputation as unpredictable, and often indispensable, wild cards."
      ]
     ]
    ],
@@ -467,7 +467,7 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Durant le tumulte de l'Âge du Chaos, une race céleste, les chérubins, traversa par accident des portails dimensionnels et se retrouva échouée sur Terrae, le Plan Matériel. Ces êtres, jadis habitants du Plan Extérieur de Gemelli, furent coupés de leur patrie céleste et exposés à la rudesse du monde physique. Peinant à s'adapter, les chérubins se transformèrent lentement, sur des dizaines de milliers d'années.",
+      "Durant le tumulte de l'Âge du Chaos, une race céleste, les chérubins, traversa par accident des portails dimensionnels et se retrouva échouée sur Terrae, le Plan Matériel. Ces êtres, jadis habitants du Plan Extérieur de Gemelli, furent coupés de leur patrie céleste et exposés à la rudesse du monde physique. Peinant à s'adapter, les chérubins se transformèrent lentement, sur des milliers d'années.",
       "Par l'épreuve, par le mélange avec l'essence de Terrae et par leur résistance naturelle, ils finirent par devenir les halfelins, une race d'êtres charmants et agiles, animés d'une joie de vivre sans limites.",
       "Dans l'ombre de l'Âge des Ténèbres, les halfelins se séparèrent en deux lignées : les halfelins stonefield, qui choisirent la solitude et l'harmonie avec la terre, et les halfelins goldfinger, qui tournèrent leur regard vers la civilisation, l'invention et les promesses animées des premières cités."
      ]
@@ -501,8 +501,8 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Born of dark unions between mortal beings and vampires, or transformed by a vampiric curse arrested midway, the blood spawn are creatures who walk the boundary between life and undeath. Some are created through rituals or blood pacts, while others are born to parents who once consorted with the cursed lords of the Outer Plane of Morkoth.",
-      "Though they carry the scent of undeath, blood spawn are not fully vampire. They are denied the full immortality of their progenitors, but granted a fraction of their power. Many blood spawn emerge into the night with no knowledge of their origin, hunted by their vampire sires or fleeing the blood cults that birthed them. Others serve willingly as enforcers, spies, or favored children of ancient vampire courts, groomed to walk where their sires cannot.",
+      "Born of dark unions between mortal beings and vampires, or transformed by a vampiric curse arrested midway, the blood spawn are creatures who walk the boundary between life and undeath. Some are created through rituals or blood pacts, while others are born to parents who once consorted with the cursed lords of the Outer Plane of Sareth.",
+      "Though they carry the scent of undeath, blood spawn are not fully vampiric. They are denied the full immortality of their progenitors, but granted a fraction of their power. Many blood spawn emerge into the night with no knowledge of their origin, hunted by their vampire sires or fleeing the blood cults that birthed them. Others serve willingly as enforcers, spies, or favored children of ancient vampire courts, groomed to walk where their sires cannot.",
       "Over time, some blood spawn choose to make their own way in the world of the living. But the shadow of their bloodline never truly fades, and neither does the thirst."
      ]
     ],
@@ -526,7 +526,7 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Nés de sombres unions entre mortels et vampires, ou transformés par une malédiction vampirique arrêtée à mi-chemin, les rejetons du sang marchent à la frontière entre la vie et la non-mort. Certains sont créés par des rituels ou des pactes de sang, d'autres naissent de parents qui frayèrent jadis avec les seigneurs maudits du Plan Extérieur de Morkoth.",
+      "Nés de sombres unions entre mortels et vampires, ou transformés par une malédiction vampirique arrêtée à mi-chemin, les rejetons du sang marchent à la frontière entre la vie et la non-mort. Certains sont créés par des rituels ou des pactes de sang, d'autres naissent de parents qui frayèrent jadis avec les seigneurs maudits du Plan Extérieur de Sareth.",
       "Bien qu'ils portent l'odeur de la non-mort, les rejetons du sang ne sont pas tout à fait des vampires. L'immortalité complète de leurs géniteurs leur est refusée, mais ils reçoivent une part de leur pouvoir. Beaucoup s'éveillent dans la nuit sans rien savoir de leur origine, traqués par leur père vampire ou fuyant le culte du sang qui les a fait naître. D'autres servent de leur plein gré comme hommes de main, espions ou enfants favoris d'anciennes cours vampires, formés pour marcher là où leurs maîtres ne le peuvent pas.",
       "Avec le temps, certains choisissent de tracer leur propre voie dans le monde des vivants. Mais l'ombre de leur lignée ne s'efface jamais vraiment, et la soif non plus."
      ]
@@ -576,7 +576,7 @@ window.TERRAE_PLAYERS = {
      [
       "Throughout dragonborn culture, proving one's worth is an essential part of life. From a young age, dragonborn undergo a series of trials designed to test their strength, intellect, and devotion to their heritage. These trials vary between clans but often include physical challenges, combat tests, and demonstrations of wisdom and leadership. The highest challenge, known as the Draconic Ascendance, is reserved for those who seek the greatest recognition within dragonborn society.",
       "This trial often involves a dangerous journey to an ancient dragon's lair, where the challenger must seek the dragon's blessing or prove themselves in battle. Those who succeed earn a title of immense prestige, solidifying their place among their people.",
-      "Failure in the Trials of Ascension is not met with disgrace, but rather seen as a lesson. Those who fall short may attempt the trials again after further preparation, though repeated failure can drive a dragonborn toward exile or a life of self imposed wandering."
+      "Failure in the Trials of Ascension is not met with disgrace, but rather seen as a lesson. Those who fall short may attempt the trials again after further preparation, though repeated failure can drive a dragonborn toward exile or a life of self-imposed wandering."
      ]
     ]
    ],
@@ -617,10 +617,10 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Gnolls are a race of hyena like humanoids with a reputation for savagery. Legends tell of their origins being tied to demonic forces, particularly the influence of the demon lord Lupina, an ancient and primal force born from the Abyss itself.",
+      "Gnolls are a race of hyena-like humanoids with a reputation for savagery. Legends tell of their origins being tied to demonic forces, particularly the influence of the demon lord Lupina, an ancient and primal force born from the Abyss itself.",
       "In the early days of creation, Lupina existed as a wild and formless predator within the Outer Plane of the Abyss. Her fate changed when the Blood Moon Rain, a cursed phenomenon from the neighboring Outer Plane of T’Zehen, soaked her domain. This rain, a manifestation of Shirva, the Goddess of Blood’s eternal suffering, transformed Lupina into something far more terrible.",
       "Under the Blood Moon’s influence, Lupina became the embodiment of predatory instinct and the uncontrollable fury of beasts.",
-      "In her quest to expand her influence, Lupina sought to infect the creatures of the Material Plane with her curse. During the Age of Darkness, she descended upon Terrae, where her essence bled into the land. The wild wolf packs, already fierce and untamed, were drawn to her call. She offered them her blessing, the Crimson Rain, and those who drank were transformed, their bodies warped into twisted hybrids. These became the first gnolls, monstrous and feral beings devoted entirely to her will. The gnolls quickly became her chosen emissaries, worshipping Lupina as their eternal matron.",
+      "In her quest to expand her influence, Lupina sought to infect the creatures of the Material Plane with her curse. During the Age of Darkness, she descended upon Terrae, where her essence bled into the land. The wild wolf packs, already fierce and untamed, were drawn to her call. She offered them her blessing, the Crimson Rain, and those who drank were transformed, their bodies warped into twisted hybrids. Nothing of the wolf remained: they rose on two legs, humanoids with the heads and cackling laughter of hyenas. These became the first gnolls, monstrous and feral beings devoted entirely to her will. The gnolls quickly became her chosen emissaries, worshipping Lupina as their eternal matron.",
       "Though most gnolls remain bound to their brutal and predatory heritage, some have rejected Lupina’s influence.",
       "These individuals often struggle against their nature, seeking to carve out their own path beyond the endless cycle of violence that has defined their kind for generations."
      ]
@@ -648,7 +648,7 @@ window.TERRAE_PLAYERS = {
       "Les gnolls sont une race d'humanoïdes proches de la hyène, réputés pour leur sauvagerie. Les légendes lient leurs origines à des forces démoniaques, en particulier à l'influence de la seigneure démon Lupina, une force ancienne et primitive née des Abysses mêmes.",
       "Aux premiers jours de la création, Lupina n'était qu'un prédateur sauvage et sans forme au sein du Plan Extérieur des Abysses. Son destin changea quand la Pluie de la Lune de Sang, un phénomène maudit venu du Plan Extérieur voisin de T'Zehen, détrempa son domaine. Cette pluie, manifestation de la souffrance éternelle de Shirva, déesse du Sang, transforma Lupina en quelque chose de bien plus terrible.",
       "Sous l'influence de la Lune de Sang, Lupina devint l'incarnation de l'instinct du prédateur et de la fureur incontrôlable des bêtes.",
-      "Pour étendre son influence, Lupina chercha à contaminer les créatures du Plan Matériel avec sa malédiction. Durant l'Âge des Ténèbres, elle descendit sur Terrae, où son essence s'écoula dans la terre. Les meutes de loups, déjà féroces et indomptées, répondirent à son appel. Elle leur offrit sa bénédiction, la Pluie écarlate, et ceux qui en burent furent transformés, le corps déformé en hybrides monstrueux. Ce furent les premiers gnolls, des êtres sauvages entièrement voués à sa volonté. Ils devinrent vite ses émissaires et vénérèrent Lupina comme leur matrone éternelle.",
+      "Pour étendre son influence, Lupina chercha à contaminer les créatures du Plan Matériel avec sa malédiction. Durant l'Âge des Ténèbres, elle descendit sur Terrae, où son essence s'écoula dans la terre. Les meutes de loups, déjà féroces et indomptées, répondirent à son appel. Elle leur offrit sa bénédiction, la Pluie écarlate, et ceux qui en burent furent transformés, le corps déformé en hybrides monstrueux. Rien du loup ne subsista : ils se dressèrent sur deux jambes, humanoïdes à tête de hyène et au rire caquetant. Ce furent les premiers gnolls, des êtres sauvages entièrement voués à sa volonté. Ils devinrent vite ses émissaires et vénérèrent Lupina comme leur matrone éternelle.",
       "La plupart des gnolls restent liés à cet héritage brutal et prédateur, mais certains ont rejeté l'influence de Lupina.",
       "Ceux-là luttent souvent contre leur nature et cherchent à tracer leur propre voie, hors du cycle sans fin de violence qui définit leur espèce depuis des générations."
      ]
@@ -684,13 +684,13 @@ window.TERRAE_PLAYERS = {
       "The true origin of goblins remains a mystery, cloaked in the mists of antiquity. Legends claim that goblins were first present in the Outer Plane of Gimachi, the Eternal Battlefield, where they roamed alongside Zinik, the God of Goblins. Their existence in that chaotic realm remains shrouded in myth.",
       "When the Material Plane was young during the Age of Chaos, goblins were discovered on Terrae, nesting in dark caves and twisting tunnels that crisscrossed the land. As primordial eruptions and trembling earthquakes scarred the earth, these nimble creatures adapted to life in the shadows.",
       "In the Age of Darkness, goblin tribes either served the dark powers that ruled Terrae, the frost giants, the relentless zvarrix legions of the Hivemind Empire, or the sinister nagas of Lilith, entangling themselves with forces of wicked intent.",
-      "The Age of Dragons saw mighty empires rise, pushing goblins back into subterranean refuges. In the subsequent Age of the Elves, goblin tribes clashed bitterly with dwarven kingdoms, their endless skirmishes carving out a legacy of conflict. Even during the Age of Men, goblins persisted in their raids, striking at dwarven fortresses and surface settlements near their lairs, leaving behind a trail of chaos and mistrust."
+      "The Age of Dragons saw mighty empires rise, pushing goblins back into subterranean refuges. In the subsequent Age of Elves, goblin tribes clashed bitterly with dwarven kingdoms, their endless skirmishes carving out a legacy of conflict. Even during the Age of Men, goblins persisted in their raids, striking at dwarven fortresses and surface settlements near their lairs, leaving behind a trail of chaos and mistrust."
      ]
     ],
     [
      "Mischievous Cunning",
      [
-      "Goblins are masters of subterfuge, deception, and trickery. Their every action is a calculated move in a larger game of survival. Quick witted and nimble, they devise inventive solutions to problems and often set clever traps for their enemies.",
+      "Goblins are masters of subterfuge, deception, and trickery. Their every action is a calculated move in a larger game of survival. Quick-witted and nimble, they devise inventive solutions to problems and often set clever traps for their enemies.",
       "Their laughter echoes through the dark corridors of their lairs as they delight in outsmarting foes, turning plans upside down and seizing the advantage with irreverent cunning. In a world that consistently underestimates them, goblins survive by thinking on their feet and striking when least expected."
      ]
     ],
@@ -698,7 +698,7 @@ window.TERRAE_PLAYERS = {
      "Prolific Multiplicity",
      [
       "Goblins are numerous and unyielding in their determination to reproduce and expand their clans. Their societies flourish through rapid growth, with goblin families multiplying in the dark corners of Terrae.",
-      "This prolific nature is not only about numbers, it is a strategy for survival. Even after devastating losses, each new generation rises with the same hunger for mischief and conquest. Their chaotic populations are a double edged sword, fostering fierce competition and internal strife while ensuring the goblin spirit endures, wild, unpredictable, and ever adapting."
+      "This prolific nature is not only about numbers, it is a strategy for survival. Even after devastating losses, each new generation rises with the same hunger for mischief and conquest. Their chaotic populations are a double-edged sword, fostering fierce competition and internal strife while ensuring the goblin spirit endures, wild, unpredictable, and ever-adapting."
      ]
     ]
    ],
@@ -742,7 +742,7 @@ window.TERRAE_PLAYERS = {
       "The nagas are a race of serpentfolk of the Material Plane, created during the Age of Darkness by Lilith, the Demonlord of Snakes, when she slithered into Terrae. Emerging from the depths of the Abyss, she passed through a dimensional rift and appeared in the jungles of southern Awaska as a small common serpent. There, she fed on the essence of the world, growing ever larger and more powerful. Her presence warped the land, spawning venomous monstrosities and giving rise to the first nagas, who came to revere her as their dark goddess.",
       "For centuries, the golden ziggurats of the naga empire flourished under Lilith’s rule, expanding across the southern continent.",
       "Yet their empire met its downfall during the Age of Dragons, when Inkar, the avatar of Tyrus, God of Justice, led a divine crusade against Lilith. With the aid of Pachama, the Great Brass Wyrm, Inkar slew Lilith and dismantled her empire. Her body destroyed, her soul returned to the Abyss.",
-      "Though their goddess was cast down, the nagas endured. Many nagas still worship Lilith and pray for her return to the Material Plane. Now scattered and divided, they weave their own destinies, some seeking to rebuild their fallen empire, others forging new paths in an ever changing world."
+      "Though their goddess was cast down, the nagas endured. Many nagas still worship Lilith and pray for her return to the Material Plane. Now scattered and divided, they weave their own destinies, some seeking to rebuild their fallen empire, others forging new paths in an ever-changing world."
      ]
     ],
     [
@@ -973,7 +973,7 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Born from the magical energies of the Faerie Plane, seelies are wooden, plant like humanoids deeply intertwined with the natural world.",
+      "Born from the magical energies of the Faerie Plane, seelies are wooden, plant-like humanoids deeply intertwined with the natural world.",
       "Known on Terrae since the Age of Chaos, their depictions in ancient cave paintings suggest they have long influenced the primal cultures of the Material Plane.",
       "Seelies are often viewed as protectors of the environment and symbols of harmony with nature. However, their playful and unpredictable nature means they can just as easily confound, mislead, or test those who cross their path."
      ]
@@ -1147,9 +1147,9 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "The jez’lan are an ancient and enigmatic race of frog like beings whose origins trace back to a distant planet known as N’Vulith, located deep within the Astral Plane. This mysterious world was once a vibrant cradle of life and knowledge, covered in lush fungal forests, crystalline spires, and shimmering lakes filled with bioluminescent organisms. The jez’lans lived in harmony with their environment, guided by spiritual philosophies and deep psionic traditions that shaped every aspect of their society.",
+      "The jez'lan are an ancient and enigmatic race of frog-like beings whose origins trace back to a distant planet known as N'Vulith, located deep within the Astral Plane. This mysterious world was once a vibrant cradle of life and knowledge, covered in lush fungal forests, crystalline spires, and shimmering lakes filled with bioluminescent organisms. The jez'lans lived in harmony with their environment, guided by spiritual philosophies and deep psionic traditions that shaped every aspect of their society.",
       "However, their golden age ended violently thousands of years ago when the zvarrix legions of Flegemon descended upon N’Vulith to enslave its inhabitants and harvest their psionic energy. Despite their formidable mental defenses and advanced fusion of magic and technology, the jez’lans were ultimately overwhelmed. Entire cities were shattered, the skies torn open by planar rifts, and the land poisoned by Flegemon’s corruption.",
-      "The war left N’Vulith in ruins. Its atmosphere thinned, its surface scorched, and its oceans evaporated. Once a realm of beauty and tranquility, the planet became a desolate, moon like wasteland scattered with broken crystal towers and abandoned temples. The jez’lans who survived fled into the void of the Astral Plane, carrying with them the last fragments of their culture and memory."
+      "The war left N'Vulith in ruins. Its atmosphere thinned, its surface scorched, and its oceans evaporated. Once a realm of beauty and tranquility, the planet became a desolate, moon-like wasteland scattered with broken crystal towers and abandoned temples. The jez'lans who survived fled into the void of the Astral Plane, carrying with them the last fragments of their culture and memory."
      ]
     ],
     [
@@ -1276,7 +1276,7 @@ window.TERRAE_PLAYERS = {
     [
      "Soul of the Tides",
      [
-      "Nereids are the living current of the Elemental Plane of Water, graceful, fluid, and enduring. From their birth in the pressure crushed depths of the cosmic sea, they carry within them both the memory of oceanic stillness and the fury of the tempest. Their voices ripple with resonance, capable of stirring emotion, calming beasts, or echoing through water like hymns from an ancient world. Many claim the sea listens when a nereid speaks, and sometimes it answers in kind.",
+      "Nereids are the living current of the Elemental Plane of Water, graceful, fluid, and enduring. From their birth in the pressure-crushed depths of the cosmic sea, they carry within them both the memory of oceanic stillness and the fury of the tempest. Their voices ripple with resonance, capable of stirring emotion, calming beasts, or echoing through water like hymns from an ancient world. Many claim the sea listens when a nereid speaks, and sometimes it answers in kind.",
       "Yet a nereid’s strength lies not only in song. Their bodies and minds are shaped by the ebb and flow of elemental water, granting them remarkable endurance. They withstand crushing depths, freezing currents, and emotional turmoil with equal composure. Where others panic, a nereid remains measured and still, like the abyssal deep waiting for the tide to turn. To face a nereid’s wrath is to confront the silent pull of an undertow, unrelenting, inevitable, and eerily calm."
      ]
     ],
@@ -1376,8 +1376,8 @@ window.TERRAE_PLAYERS = {
      "",
      [
       "Born from the fiery heart of the Elemental Plane of Fire, vulcans are a proud and martial race forged by the Elemental Lords. Shaped from molten rock and living flame, vulcans embody the fury, brilliance, and resilience of fire.",
-      "With glowing, flame kissed features and a spiritual bond to fire, they represent passion, honor, and the drive for creation and combat. Fire is sacred to them, as much a tool of creation as of destruction.",
-      "Fiercely loyal to their traditions, vulcans are master smiths, bold warriors, and determined adventurers. Whether battling in magma lit arenas or forging legendary weapons, their culture reveres strength, willpower, and skill."
+      "With glowing, flame-kissed features and a spiritual bond to fire, they represent passion, honor, and the drive for creation and combat. Fire is sacred to them, as much a tool of creation as of destruction.",
+      "Fiercely loyal to their traditions, vulcans are master smiths, bold warriors, and determined adventurers. Whether battling in magma-lit arenas or forging legendary weapons, their culture reveres strength, willpower, and skill."
      ]
     ],
     [
@@ -1444,7 +1444,7 @@ window.TERRAE_PLAYERS = {
      [
       "Archons are more than warriors; they are living embodiments of law, justice, and righteousness. They answer the call to defend not only the laws of their realm, but the laws of the cosmos, intervening wherever needed to restore balance. Whether facing fiends, tyrants, or corrupt powers, they act with clarity and conviction.",
       "Their devotion to these principles is deeply ingrained, and they view the defense of order as a sacred duty, often accepting personal sacrifice for the greater good. Archons measure their worth not in glory, but in the stability and peace their actions preserve.",
-      "Archons do not act out of self interest. They believe their actions must always serve the greater cause of goodness, even at great cost. They are often the first to charge into battle against demonic or infernal forces, their presence inspiring hope in allies and fear in enemies. Where they stand, lines hold firm and courage is rekindled."
+      "Archons do not act out of self-interest. They believe their actions must always serve the greater cause of goodness, even at great cost. They are often the first to charge into battle against demonic or infernal forces, their presence inspiring hope in allies and fear in enemies. Where they stand, lines hold firm and courage is rekindled."
      ]
     ],
     [
@@ -1493,8 +1493,8 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "According to ancient legend, changelings were born in the swirling chaos of the Outer Plane of Limbo, shaped by the Proteans, enigmatic entities who formed them from pure, mutable essence. These primordial architects granted changelings their uncanny gift of shapeshifting and infused them with features unlike any mortal race. Their true forms were said to mirror Limbo itself, fluid, alien, and ever shifting. Over countless eras, changelings learned to harmonize with Limbo’s unpredictable energies, forging a culture rooted in flux, adaptability, and freedom. To them, change is not instability, but a sacred constant.",
-      "In time, restless curiosity drove changelings to explore beyond Limbo’s shifting expanse. Slipping through planar rifts into the Material Plane, they encountered a vast tapestry of peoples, customs, and civilizations. Where others might have sought dominion, changelings chose immersion. Preferring observation over conquest, they blended into local populations, hidden among mortals through their mutable forms and ever changing identities. In doing so, they became quiet witnesses to history, shaping events from the shadows while rarely revealing their true origins."
+      "According to ancient legend, changelings were born in the swirling chaos of the Outer Plane of Limbo, shaped by the Proteans, enigmatic entities who formed them from pure, mutable essence. These primordial architects granted changelings their uncanny gift of shapeshifting and infused them with features unlike any mortal race. Their true forms were said to mirror Limbo itself, fluid, alien, and ever-shifting. Over countless eras, changelings learned to harmonize with Limbo's unpredictable energies, forging a culture rooted in flux, adaptability, and freedom. To them, change is not instability, but a sacred constant.",
+      "In time, restless curiosity drove changelings to explore beyond Limbo's shifting expanse. Slipping through planar rifts into the Material Plane, they encountered a vast tapestry of peoples, customs, and civilizations. Where others might have sought dominion, changelings chose immersion. Preferring observation over conquest, they blended into local populations, hidden among mortals through their mutable forms and ever-changing identities. In doing so, they became quiet witnesses to history, shaping events from the shadows while rarely revealing their true origins."
      ]
     ],
     [
@@ -1506,7 +1506,7 @@ window.TERRAE_PLAYERS = {
     [
      "Faces of the Many",
      [
-      "To changelings, identity is an art. They collect faces and voices like treasured masks, refining accents, mannerisms, and habits with patient precision. Some craft dozens of personas, each with a distinct history and temperament, while others devote themselves to perfecting a single favored form. Among their kind, they teach the delicate craft of transformation, mastering posture, gesture, and tone so thoroughly that even the wary are convinced. This devotion to persona and reinvention lies at the heart of changeling culture, where self is not fixed, but ever evolving."
+      "To changelings, identity is an art. They collect faces and voices like treasured masks, refining accents, mannerisms, and habits with patient precision. Some craft dozens of personas, each with a distinct history and temperament, while others devote themselves to perfecting a single favored form. Among their kind, they teach the delicate craft of transformation, mastering posture, gesture, and tone so thoroughly that even the wary are convinced. This devotion to persona and reinvention lies at the heart of changeling culture, where self is not fixed, but ever-evolving."
      ]
     ]
    ],
@@ -1557,8 +1557,8 @@ window.TERRAE_PLAYERS = {
     [
      "Celestial Mischief",
      [
-      "Though inherently good natured, cherubs delight in harmless pranks and playful antics. Their mischief is never cruel, but purposeful. It serves to teach gentle lessons, question rigid authority, or simply spark laughter in moments of gloom. This playful trickery is rooted in their belief that joy and surprise are essential to a meaningful life.",
-      "Cherubs often use wit and cunning to outmaneuver foes, ease tense social exchanges, or expose hypocrisy with a well timed jest. Their tricks are crafted with care, guiding outcomes toward humility, understanding, or communal harmony. In this way, their mischief serves a higher purpose, aligning with their devotion to joy, balance, and the quiet correction of injustice."
+      "Though inherently good-natured, cherubs delight in harmless pranks and playful antics. Their mischief is never cruel, but purposeful. It serves to teach gentle lessons, question rigid authority, or simply spark laughter in moments of gloom. This playful trickery is rooted in their belief that joy and surprise are essential to a meaningful life.",
+      "Cherubs often use wit and cunning to outmaneuver foes, ease tense social exchanges, or expose hypocrisy with a well-timed jest. Their tricks are crafted with care, guiding outcomes toward humility, understanding, or communal harmony. In this way, their mischief serves a higher purpose, aligning with their devotion to joy, balance, and the quiet correction of injustice."
      ]
     ]
    ],
@@ -1664,7 +1664,7 @@ window.TERRAE_PLAYERS = {
     [
      "Infernal Mindscape",
      [
-      "Hellions are molded in both flesh and thought. From their earliest existence, their minds are shaped by the oppressive will of the Hells, trained to endure torment, resist temptation, and navigate the cold logic of infernal law. In quiet moments, they may hear faint whispers, echoes of command and calculation that are not entirely their own.",
+      "Hellions are molded in both flesh and thought. From their earliest existence, their minds are shaped by the oppressive will of Hell, trained to endure torment, resist temptation, and navigate the cold logic of infernal law. In quiet moments, they may hear faint whispers, echoes of command and calculation that are not entirely their own.",
       "This mental forging grants them rare resilience against manipulation and magical coercion. Even among mortals, hellions think in layers, weighing outcomes and concealing intent behind controlled composure. Their dreams are seldom peaceful. They are haunted by memories not fully theirs, by visions of burning skies, chains of command, and contracts sealed in screams.",
       "Their eyes, attuned to shadow and flame, pierce darkness with ease. Where others falter in gloom, a hellion moves with certainty, guided not by light alone but by instinct, discipline, and the lingering presence of powers older than mortal time."
      ]
@@ -1753,13 +1753,13 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Originating from Dromaar, the Outer Plane known as the Land of Beasts, leonars are powerful feline humanoids whose prides have endured since the realm’s earliest ages. Their ancestors learned to survive through keen senses, silent movement, and the strength of their jaws and claws. Leonar legends speak of primal forces that shaped their people, though each pride preserves its own account of those beginnings. Today, leonars carry their traditions beyond Dromaar, guided by loyalty to their pride and respect for the balance between hunter and prey."
+      "Originating from Varund, the Outer Plane known as the Land of Beasts, leonars are powerful feline humanoids whose prides have endured since the realm's earliest ages. Their ancestors learned to survive through keen senses, silent movement, and the strength of their jaws and claws. Leonar legends speak of primal forces that shaped their people, though each pride preserves its own account of those beginnings. Today, leonars carry their traditions beyond Varund, guided by loyalty to their pride and respect for the balance between hunter and prey."
      ]
     ],
     [
      "The Pride’s Roar",
      [
-      "A leonar’s roar is more than a display of strength. Across Dromaar’s hunting grounds, it warns intruders, rallies scattered companions, and signals that a pride will defend its own. Young leonars learn when to raise their voices and when silence offers greater protection. A roar given without cause can reveal a hidden hunter or endanger the pride; one sounded at the right moment can stop an enemy’s advance.",
+      "A leonar's roar is more than a display of strength. Across Varund's hunting grounds, it warns intruders, rallies scattered companions, and signals that a pride will defend its own. Young leonars learn when to raise their voices and when silence offers greater protection. A roar given without cause can reveal a hidden hunter or endanger the pride; one sounded at the right moment can stop an enemy's advance.",
       "Leonars who travel alone often retain this instinct. When danger threatens their companions, they may answer with the same commanding roar once used to guard their ancestral territories."
      ]
     ],
@@ -1775,13 +1775,13 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Venus de Dromaar, le Plan Extérieur connu comme la Terre des Bêtes, les leonars sont de puissants humanoïdes félins dont les clans existent depuis les premiers âges de ce royaume. Leurs ancêtres apprirent à survivre grâce à leurs sens aiguisés, à leurs pas silencieux et à la force de leurs mâchoires et de leurs griffes. Leurs légendes parlent de forces primordiales qui façonnèrent leur peuple, mais chaque clan garde son propre récit de ces origines. Aujourd'hui, les leonars portent leurs traditions au-delà de Dromaar, guidés par la loyauté envers leur clan et le respect de l'équilibre entre chasseur et proie."
+      "Venus de Varund, le Plan Extérieur connu comme la Terre des Bêtes, les leonars sont de puissants humanoïdes félins dont les clans existent depuis les premiers âges de ce royaume. Leurs ancêtres apprirent à survivre grâce à leurs sens aiguisés, à leurs pas silencieux et à la force de leurs mâchoires et de leurs griffes. Leurs légendes parlent de forces primordiales qui façonnèrent leur peuple, mais chaque clan garde son propre récit de ces origines. Aujourd'hui, les leonars portent leurs traditions au-delà de Varund, guidés par la loyauté envers leur clan et le respect de l'équilibre entre chasseur et proie."
      ]
     ],
     [
      "Le rugissement du clan",
      [
-      "Le rugissement d'un leonar est plus qu'une démonstration de force. Sur les terrains de chasse de Dromaar, il avertit les intrus, rallie les compagnons dispersés et annonce qu'un clan défendra les siens. Les jeunes leonars apprennent quand élever la voix et quand le silence protège mieux. Un rugissement sans raison peut trahir un chasseur caché ou mettre le clan en danger ; lancé au bon moment, il peut arrêter l'avancée d'un ennemi.",
+      "Le rugissement d'un leonar est plus qu'une démonstration de force. Sur les terrains de chasse de Varund, il avertit les intrus, rallie les compagnons dispersés et annonce qu'un clan défendra les siens. Les jeunes leonars apprennent quand élever la voix et quand le silence protège mieux. Un rugissement sans raison peut trahir un chasseur caché ou mettre le clan en danger ; lancé au bon moment, il peut arrêter l'avancée d'un ennemi.",
       "Les leonars qui voyagent seuls gardent souvent cet instinct. Quand un danger menace leurs compagnons, ils répondent parfois par le même rugissement impérieux qui gardait jadis leurs territoires ancestraux."
      ]
     ],
@@ -1821,7 +1821,7 @@ window.TERRAE_PLAYERS = {
      "Natural Fighter",
      [
       "Magars are instinctively gifted warriors, combining brutal strength with intuitive combat awareness. From a young age, they engage in martial training, hunting dangerous beasts, and fighting among peers. This lifelong practice molds them into naturally efficient and versatile fighters.",
-      "Whether armed or unarmed, a Magar knows how to end a fight quickly. Their combat instincts are so refined that they often act before thinking, using momentum, balance, and raw force to outmaneuver their enemies. Even without formal instruction, a Magar can adapt to any weapon, often turning improvised tools into deadly instruments of war."
+      "Whether armed or unarmed, a magar knows how to end a fight quickly. Their combat instincts are so refined that they often act before thinking, using momentum, balance, and raw force to outmaneuver their enemies. Even without formal instruction, a magar can adapt to any weapon, often turning improvised tools into deadly instruments of war."
      ]
     ]
    ],
@@ -2035,7 +2035,7 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Born in the endless chaos of the Outer Plane of the Abyss, the sheitans are a race forged by the will and malevolence of ancient Demon Lords. Twisted by abyssal magic and tempered in infernal fire, these insectoid beings embody what it means to survive in one of the most hostile realms of existence. Terrifying in appearance yet undeniably fascinating, sheitans reflect the chaos, brutality, and ruthless cunning of their infernal homeland.",
+      "Born in the endless chaos of the Outer Plane of the Abyss, the sheitans are a race forged by the will and malevolence of ancient Demon Lords. Twisted by demonic magic and tempered in abyssal fire, these insectoid beings embody what it means to survive in one of the most hostile realms of existence. Terrifying in appearance yet undeniably fascinating, sheitans reflect the chaos, brutality, and ruthless cunning of their infernal homeland.",
       "Originally created as expendable servitors and shock troops for their demonic overlords, sheitans have long since evolved beyond their intended purpose. Freed through rebellion, exile, or gradual independence, they carved a place for themselves in the multiverse through sheer will, pragmatism, and relentless adaptability. Some still serve greater powers, others conquer in their own name, and many walk solitary paths as mercenaries, warlords, or wanderers with a legacy of fire in their veins.",
       "With hardened exoskeletons that deflect blade and flame alike, razor-sharp instincts born of constant danger, and minds honed by unending strife, sheitans are both strategists and survivors. Feared on the battlefield and respected as hunters and tacticians, they have proven time and again that even those born in darkness can carve their own destiny across the planes."
      ]
@@ -2063,7 +2063,7 @@ window.TERRAE_PLAYERS = {
     [
      "",
      [
-      "Nés dans le chaos sans fin du Plan Extérieur des Abysses, les sheitans sont une race forgée par la volonté et la malveillance d'anciens seigneurs démons. Déformés par la magie abyssale et trempés au feu infernal, ces êtres insectoïdes incarnent la survie dans l'un des royaumes les plus hostiles qui soient. D'apparence terrifiante et pourtant fascinante, les sheitans reflètent le chaos, la brutalité et la ruse impitoyable de leur patrie infernale.",
+      "Nés dans le chaos sans fin du Plan Extérieur des Abysses, les sheitans sont une race forgée par la volonté et la malveillance d'anciens seigneurs démons. Déformés par la magie abyssale et trempés au feu démoniaque, ces êtres insectoïdes incarnent la survie dans l'un des royaumes les plus hostiles qui soient. D'apparence terrifiante et pourtant fascinante, les sheitans reflètent le chaos, la brutalité et la ruse impitoyable de leur patrie abyssale.",
       "Créés à l'origine comme serviteurs jetables et troupes de choc de leurs maîtres démoniaques, les sheitans ont depuis longtemps dépassé le but qu'on leur avait donné. Libérés par la rébellion, l'exil ou une lente indépendance, ils se sont fait une place dans le multivers par leur seule volonté, leur pragmatisme et une adaptabilité sans relâche. Certains servent encore de plus grandes puissances, d'autres conquièrent en leur nom propre, et beaucoup suivent des voies solitaires de mercenaires, de seigneurs de guerre ou d'errants, un héritage de feu dans les veines.",
       "Avec leur exosquelette durci qui détourne la lame comme la flamme, leurs instincts tranchants nés d'un danger constant et leur esprit affûté par des luttes sans fin, les sheitans sont à la fois stratèges et survivants. Craints sur les champs de bataille, respectés comme chasseurs et tacticiens, ils ont maintes fois prouvé que même ceux qui naissent dans les ténèbres peuvent forger leur propre destin à travers les plans."
      ]
@@ -2212,7 +2212,7 @@ window.TERRAE_PLAYERS = {
      "",
      [
       "Born from the crimson rain that fell from the Blood Moon onto the surface of T’Zehen, the zvarrixs are the sinister creations of Flegemon. These octopus-like humanoids embody the dark will of their master, serving as extensions of his consciousness and instruments of his inscrutable designs. Bound by a pervasive psionic link to Flegemon, the zvarrixs are shaped by loyalty, cunning, and an unrelenting sense of purpose.",
-      "Their origin in the Outer Plane of T’Zehen is steeped in eldritch horror. Once ordinary inhabitants of the plane, they were transformed by the chaotic crimson energy channeled by Flegemon, remade as devoted servants of the Hivemind. While the vast majority of zvarrixs remain loyal to their creator, a rare few have broken free from his influence, wandering the multiverse as rogue beings struggling to define their own identity."
+      "Their origin in the Outer Plane of T'Zehen is steeped in eldritch horror. The plane was barren until the storms of the Blood Moon drenched it in crimson rain, and from that rain the first zvarrixs rose, already bound to the will of the Hivemind. While the vast majority of zvarrixs remain loyal to their creator, a rare few have broken free from his influence, wandering the multiverse as rogue beings struggling to define their own identity."
      ]
     ],
     [
@@ -2235,7 +2235,7 @@ window.TERRAE_PLAYERS = {
      "",
      [
       "Nés de la pluie écarlate tombée de la Lune de Sang sur la surface de T'Zehen, les zvarrix sont les sinistres créations de Flegemon. Ces humanoïdes semblables à des pieuvres incarnent la sombre volonté de leur maître, prolongements de sa conscience et instruments de ses desseins impénétrables. Liés à Flegemon par un lien psionique omniprésent, les zvarrix sont façonnés par la loyauté, la ruse et un sens implacable de leur but.",
-      "Leur origine, dans le Plan Extérieur de T'Zehen, baigne dans l'horreur occulte. Autrefois simples habitants du plan, ils furent transformés par l'énergie écarlate et chaotique canalisée par Flegemon et refaits en serviteurs dévoués de l'Esprit-Ruche. La grande majorité des zvarrix restent fidèles à leur créateur, mais de rares individus se sont libérés de son influence et errent dans le multivers en renégats, peinant à définir leur propre identité."
+      "Leur origine, dans le Plan Extérieur de T'Zehen, baigne dans l'horreur occulte. Là où rien ne vivait, les pluies de la Lune de Sang et la volonté de Flegemon leur donnèrent forme, serviteurs dévoués de l'Esprit-Ruche. La grande majorité des zvarrix restent fidèles à leur créateur, mais de rares individus se sont libérés de son influence et errent dans le multivers en renégats, peinant à définir leur propre identité."
      ]
     ],
     [
@@ -2286,15 +2286,15 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Path of the Chosen Blade",
-     "Some barbarians do not seek gold or conquest, only worthy opponents. They wander from one challenge to the next until a god takes notice. Marah, the God of War, Wakbar, the God of Courage, and Valir, the God of Vengeance are said to choose such warriors more often than any other deity. Once chosen, the barbarian is never truly alone in battle again: a divine weapon answers their fury, and their patron watches every fight they wage.",
+     "Some barbarians do not seek gold or conquest, only worthy opponents. They wander from one challenge to the next until a god takes notice. Marah, the God of War, Wakbar, the God of Courage, and Valir, the God of Vengeance are said to choose such warriors more often than any other deity. Once chosen, the barbarian is never alone in battle: a divine weapon answers their fury, and their patron watches every fight they wage.",
      "Voie de la Lame élue",
      "Certains barbares ne cherchent ni l'or ni la conquête, seulement des adversaires à leur mesure. Ils vont de défi en défi jusqu'à ce qu'un dieu les remarque. Marah, dieu de la Guerre, Wakbar, dieu du Courage, et Valir, dieu de la Vengeance, choisiraient ces guerriers plus souvent que toute autre divinité. Une fois élu, le barbare n'est plus jamais vraiment seul au combat : une arme divine répond à sa fureur, et son patron observe chacune de ses batailles."
     ],
     [
      "Path of the Cruel Rider",
-     "It is well known that the majority of barbarians are more animalistic but these barbarians have realized how much that can benefit them. Cruel Riders are barbarians that have specialized their fighting abilities to include an animal mount to aid them in battle.",
+     "Most barbarians charge into battle on foot. Cruel Riders bring a beast with them. Many learn their craft among the horse clans of Khojin or the warg packs of the Howling Steppes, and share their rage with their mount until both fight as one.",
      "Voie du Cavalier cruel",
-     "On sait que la plupart des barbares ont quelque chose d'animal, mais ceux-ci ont compris tout le profit qu'ils pouvaient en tirer. Les Cavaliers cruels sont des barbares qui ont spécialisé leur art du combat pour y associer une monture qui les aide dans la bataille."
+     "La plupart des barbares chargent à pied. Les Cavaliers cruels, eux, amènent une bête au combat. Beaucoup apprennent leur art parmi les clans de cavaliers de Khojin ou les meutes de wargs des Howling Steppes, et partagent leur rage avec leur monture jusqu'à ne plus faire qu'un avec elle."
     ],
     [
      "Path of the Hellborn",
@@ -2316,9 +2316,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Path of the Primal Warrior",
-     "Beyond the last villages of Chenariel and across the Howling Steppes of Turmin, nature offers no mercy. Those who survive there learn to be cunning, patient, and above all hard to kill. The Primal Warriors embody that struggle. Their rage is not mere anger but a raw refusal to die, a will to cling to one more breath and turn the fight around. Many of them honor Kernunnos, the God of Nature, as the great hunter who tests the strong.",
+     "Beyond the last villages of Chenariel and across the Howling Steppes of Turmin, nature offers no mercy. Those who survive there learn to be cunning, patient, and above all hard to kill. The Primal Warriors embody that struggle. Their rage is not mere anger but a raw refusal to die, a will to cling to one more breath and turn the fight around. Many of them honor Kernunnos, the God of Nature, as the great guardian of the wild who tests the strong.",
      "Voie du Guerrier primitif",
-     "Au-delà des derniers villages de Chenariel et à travers les Howling Steppes de Turmin, la nature n'offre aucune pitié. Ceux qui y survivent apprennent à être rusés, patients et surtout difficiles à tuer. Les Guerriers primitifs incarnent cette lutte. Leur rage n'est pas une simple colère, mais un refus brut de mourir, la volonté de s'accrocher à un souffle de plus et de renverser le combat. Beaucoup honorent Kernunnos, dieu de la Nature, comme le grand chasseur qui met les forts à l'épreuve."
+     "Au-delà des derniers villages de Chenariel et à travers les Howling Steppes de Turmin, la nature n'offre aucune pitié. Ceux qui y survivent apprennent à être rusés, patients et surtout difficiles à tuer. Les Guerriers primitifs incarnent cette lutte. Leur rage n'est pas une simple colère, mais un refus brut de mourir, la volonté de s'accrocher à un souffle de plus et de renverser le combat. Beaucoup honorent Kernunnos, dieu de la Nature, comme le grand gardien des terres sauvages qui met les forts à l'épreuve."
     ],
     [
      "Path of the Shaman",
@@ -2365,7 +2365,7 @@ window.TERRAE_PLAYERS = {
    "subs": [
     [
      "College of the Acrobat",
-     "In the great arenas of Argos and the travelling circuses of Provent, the College of the Acrobat trains performers who speak through their bodies. Their art is the leap, the spin, and the impossible landing. They believe that a perfectly executed movement carries as much magic as any song, and their spells flow from dance and tumbling rather than from words.",
+     "In the great arenas of Argos and the traveling circuses of Provent, the College of the Acrobat trains performers who speak through their bodies. Their art is the leap, the spin, and the impossible landing. They believe that a perfectly executed movement carries as much magic as any song, and their spells flow from dance and tumbling rather than from words.",
      "Collège de l'Acrobate",
      "Dans les grandes arènes d'Argos et les cirques itinérants de Provent, le collège de l'Acrobate forme des artistes qui parlent avec leur corps. Leur art est le saut, la vrille et la réception impossible. Ils croient qu'un geste parfait porte autant de magie qu'une chanson, et leurs sorts naissent de la danse et de la voltige plutôt que des mots."
     ],
@@ -2462,9 +2462,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Death Domain",
-     "Necron, the God of Undeath, Valir, the God of Vengeance, and Shirva, the Goddess of Blood, all grant this domain to those who serve the darkest truths of mortality. Death Domain clerics wield necrotic magic, bend the undead to their will, and shrug off the chill of the grave. Some are guardians of the boundary between life and death, others seek to erase it altogether.",
+     "Nemokhar, the God of Undeath, Valir, the God of Vengeance, and Shirva, the Goddess of Blood, all grant this domain to those who serve the darkest truths of mortality. Death Domain clerics wield necrotic magic, bend the undead to their will, and shrug off the chill of the grave. Some are guardians of the boundary between life and death, others seek to erase it altogether.",
      "Domaine de la Mort",
-     "Necron, dieu de la Non-mort, Valir, dieu de la Vengeance, et Shirva, déesse du Sang, accordent ce domaine à ceux qui servent les plus sombres vérités de la condition mortelle. Ses clercs manient la magie nécrotique, plient les morts-vivants à leur volonté et ignorent le froid de la tombe. Certains gardent la frontière entre la vie et la mort, d'autres cherchent à l'effacer."
+     "Nemokhar, dieu de la Non-mort, Valir, dieu de la Vengeance, et Shirva, déesse du Sang, accordent ce domaine à ceux qui servent les plus sombres vérités de la condition mortelle. Ses clercs manient la magie nécrotique, plient les morts-vivants à leur volonté et ignorent le froid de la tombe. Certains gardent la frontière entre la vie et la mort, d'autres cherchent à l'effacer."
     ],
     [
      "Dragon Domain",
@@ -2498,7 +2498,7 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Life Domain",
-     "Malwynn, the Goddess of Household, Kernunnos, Proddos, Rah, Teclos, and even Akura grant this domain to those who protect and nurture life. Life Domain clerics are healers first and foremost. They mend wounds in temples and on battlefields alike, and their presence alone gives hope to the dying. Where they walk, the wounded rise again.",
+     "Malwynn, the Goddess of the Household, Kernunnos, Proddos, Rah, Teclos, and even Akura grant this domain to those who protect and nurture life. Life Domain clerics are healers first and foremost. They mend wounds in temples and on battlefields alike, and their presence alone gives hope to the dying. Where they walk, the wounded rise again.",
      "Domaine de la Vie",
      "Malwynn, déesse du Foyer, Kernunnos, Proddos, Rah, Teclos et même Akura accordent ce domaine à ceux qui protègent et nourrissent la vie. Ses clercs sont avant tout des guérisseurs. Ils pansent les blessures dans les temples comme sur les champs de bataille, et leur seule présence donne espoir aux mourants. Là où ils passent, les blessés se relèvent."
     ],
@@ -2553,9 +2553,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Circle of Claws",
-     "The druids of the Circle of Claws are the kin of the wild beasts. They hunt with the wolf packs of Chenariel, sleep among the bears of the northern forests, and speak for animals before the councils of mortals. Kernunnos, the great hunter, is their patron, and they believe that every creature, predator or prey, has its place in his endless hunt.",
+     "The druids of the Circle of Claws are the kin of the wild beasts. They hunt with the wolf packs of Chenariel, sleep among the bears of the northern forests, and speak for animals before the councils of mortals. Kernunnos, the great guardian of the wild, is their patron, and they believe that every creature, predator or prey, has its place in his endless cycle.",
      "Cercle des Griffes",
-     "Les druides du Cercle des Griffes sont les frères des bêtes sauvages. Ils chassent avec les meutes de loups de Chenariel, dorment parmi les ours des forêts du nord et parlent pour les animaux devant les conseils des mortels. Kernunnos, le grand chasseur, est leur patron, et ils croient que chaque créature, prédateur ou proie, a sa place dans sa chasse éternelle."
+     "Les druides du Cercle des Griffes sont les frères des bêtes sauvages. Ils chassent avec les meutes de loups de Chenariel, dorment parmi les ours des forêts du nord et parlent pour les animaux devant les conseils des mortels. Kernunnos, le grand gardien des terres sauvages, est leur patron, et ils croient que chaque créature, prédateur ou proie, a sa place dans son cycle éternel."
     ],
     [
      "Circle of Constellations",
@@ -2607,7 +2607,7 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Circle of Tides",
-     "The druids of the Circle of Tides follow the rhythm of the sea, now calm, now furious. They live on the coasts of the Drowned Cities, among the islands of Jalaray, and on the reefs where Nero, the Primordial Sea, shows both her generosity and her hunger. They draw strength from the creatures of the deep, and their magic rises and falls like the tide.",
+     "The druids of the Circle of Tides follow the rhythm of the sea, now calm, now furious. They live on the coasts of the Drowned Cities, among the islands of Jalaray, and on the reefs where Nero, the Primordial Sea, shows both his generosity and his hunger. They draw strength from the creatures of the deep, and their magic rises and falls like the tide.",
      "Cercle des Marées",
      "Les druides du Cercle des Marées suivent le rythme de la mer, tantôt calme, tantôt furieuse. Ils vivent sur les côtes des Cités Noyées, dans les îles de Jalaray et sur les récifs où Nero, la Mer Primordiale, montre sa générosité comme sa faim. Ils tirent leur force des créatures des profondeurs, et leur magie monte et descend comme la marée."
     ],
@@ -2838,7 +2838,7 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Oath of the Hospitaller",
-     "Paladins who swear the Oath of the Hospitaller are guardians of travelers, the sick, and the poor. Many belong to orders that keep hospices along the great roads of Terrae, where any weary traveler can find bread, a bed, and care. Malwynn, the Goddess of Household, is their most common patron. Their journeys always lead them where help is needed most: plague-ridden towns, war-torn valleys, and roads haunted by bandits.",
+     "Paladins who swear the Oath of the Hospitaller are guardians of travelers, the sick, and the poor. Many belong to orders that keep hospices along the great roads of Terrae, where any weary traveler can find bread, a bed, and care. Malwynn, the Goddess of the Household, is their most common patron. Their journeys always lead them where help is needed most: plague-ridden towns, war-torn valleys, and roads haunted by bandits.",
      "Serment de l'Hospitalier",
      "Les paladins qui prêtent le Serment de l'Hospitalier sont les gardiens des voyageurs, des malades et des pauvres. Beaucoup appartiennent à des ordres qui tiennent des hospices le long des grandes routes de Terrae, où tout voyageur las trouve du pain, un lit et des soins. Malwynn, déesse du Foyer, est leur patronne la plus commune. Leurs voyages les mènent toujours là où l'on a le plus besoin d'aide : villes frappées par la peste, vallées déchirées par la guerre et routes hantées par les bandits."
     ],
@@ -2959,9 +2959,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Night Vanguard Conclave",
-     "Rangers of the Night Vanguard Conclave hunt the undead. Since Necron's servants first rose from their graves, these grim warriors have kept watch over cemeteries, plague villages, and haunted ruins. Armed with blessed steel and unshakable discipline, they walk the night so that others may sleep, and many offer their prayers to Nepthys, who guards the passage of souls.",
+     "Rangers of the Night Vanguard Conclave hunt the undead. Since Nemokhar's servants first rose from their graves, these grim warriors have kept watch over cemeteries, plague villages, and haunted ruins. Armed with blessed steel and unshakable discipline, they walk the night so that others may sleep, and many offer their prayers to Nepthys, who guards the passage of souls.",
      "Conclave de l'Avant-garde nocturne",
-     "Les rôdeurs du conclave de l'Avant-garde nocturne chassent les morts-vivants. Depuis que les serviteurs de Necron se sont levés de leurs tombes, ces guerriers austères veillent sur les cimetières, les villages pestiférés et les ruines hantées. Armés d'acier béni et d'une discipline inébranlable, ils arpentent la nuit pour que d'autres puissent dormir, et beaucoup adressent leurs prières à Nepthys, qui garde le passage des âmes."
+     "Les rôdeurs du conclave de l'Avant-garde nocturne chassent les morts-vivants. Depuis que les serviteurs de Nemokhar se sont levés de leurs tombes, ces guerriers austères veillent sur les cimetières, les villages pestiférés et les ruines hantées. Armés d'acier béni et d'une discipline inébranlable, ils arpentent la nuit pour que d'autres puissent dormir, et beaucoup adressent leurs prières à Nepthys, qui garde le passage des âmes."
     ],
     [
      "Red Moon Conclave",
@@ -3014,9 +3014,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Lodge of the Gadgeteer",
-     "Rogues of the Lodge of the Gadgeteer are tinkerers and inventors. Many trained in the workshops of the gnomes or among the clockmakers who learned their craft from the Kasmen, and they carry pockets full of springs, gears, and powder charges. Their gadgets open locks, blind guards, and blow doors off their hinges, turning every fight into a showcase of ingenuity.",
+     "Rogues of the Lodge of the Gadgeteer are tinkerers and inventors. Some trained in the workshops of the goldfinger halflings, others in the manufactories of the dwarves, the makeshift laboratories of the goblins, or among the clockmakers who learned their craft from the Kasmen. All of them carry pockets full of springs, gears, and powder charges. Their gadgets open locks, blind guards, and blow doors off their hinges, turning every fight into a showcase of ingenuity.",
      "Loge du Bricoleur",
-     "Les roublards de la loge du Bricoleur sont des inventeurs. Beaucoup se sont formés dans les ateliers des gnomes ou chez les horlogers qui tiennent leur art des kasmen, et leurs poches débordent de ressorts, d'engrenages et de charges de poudre. Leurs gadgets ouvrent les serrures, aveuglent les gardes et font sauter les portes de leurs gonds, et chaque combat devient une vitrine d'ingéniosité."
+     "Les roublards de la loge du Bricoleur sont des inventeurs. Beaucoup se sont formés dans les ateliers des halfelins Goldfinger, les manufactures naines, les laboratoires gobelins ou chez les horlogers qui tiennent leur art des kasmen, et leurs poches débordent de ressorts, d'engrenages et de charges de poudre. Leurs gadgets ouvrent les serrures, aveuglent les gardes et font sauter les portes de leurs gonds, et chaque combat devient une vitrine d'ingéniosité."
     ],
     [
      "Lodge of the Masked Hero",
@@ -3038,9 +3038,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Lodge of the Soulblade",
-     "Rogues of the Lodge of the Soulblade are feared hunters who feed their blades with the souls of the fallen. Through forbidden rites, often whispered to come from the worshippers of Necron, they bind fragments of their victims' spirits to their weapons and their own bodies. The more they kill, the stronger and more ghostly they become.",
+     "Rogues of the Lodge of the Soulblade are feared hunters who feed their blades with the souls of the fallen. Through forbidden rites, often whispered to come from the worshippers of Nemokhar, they bind fragments of their victims' spirits to their weapons and their own bodies. The more they kill, the stronger and more ghostly they become.",
      "Loge de la Lame d'âme",
-     "Les roublards de la loge de la Lame d'âme sont des chasseurs redoutés qui nourrissent leurs lames des âmes de leurs victimes. Par des rites interdits, que l'on dit souvent venus des adorateurs de Necron, ils lient des fragments d'esprit à leurs armes et à leur propre corps. Plus ils tuent, plus ils deviennent forts et spectraux."
+     "Les roublards de la loge de la Lame d'âme sont des chasseurs redoutés qui nourrissent leurs lames des âmes de leurs victimes. Par des rites interdits, que l'on dit souvent venus des adorateurs de Nemokhar, ils lient des fragments d'esprit à leurs armes et à leur propre corps. Plus ils tuent, plus ils deviennent forts et spectraux."
     ],
     [
      "Lodge of the Spy",
@@ -3099,7 +3099,7 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Celestial Bloodline",
-     "Sorcerers of the Celestial Bloodline carry the light of the Upper Planes in their veins. An angel of Arcadia, a guardian of Nirvana, or the blessing of a god of light touched their family long ago, and the gift still shines through them. Their magic heals, protects, and burns away darkness, and many feel called to serve as beacons of hope.",
+     "Sorcerers of the Celestial Bloodline carry the light of the Outer Planes in their veins. An angel of Arcadia, a guardian of Nirvana, or the blessing of a god of light touched their family long ago, and the gift still shines through them. Their magic heals, protects, and burns away darkness, and many feel called to serve as beacons of hope.",
      "Lignée céleste",
      "Les ensorceleurs de la Lignée céleste portent dans leurs veines la lumière des Plans Supérieurs. Un ange d'Arcadia, un gardien de Nirvana ou la bénédiction d'un dieu de la lumière a touché leur famille il y a longtemps, et ce don brille encore en eux. Leur magie soigne, protège et dissipe les ténèbres, et beaucoup se sentent appelés à être des phares d'espoir."
     ],
@@ -3159,9 +3159,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Undead Bloodline",
-     "Sorcerers of the Undead Bloodline carry the touch of death. A lich, a vampire lord, or the dark essence of Morkoth, the plane of undeath, stained their family line, and now necrotic power runs through their veins. They sap the life of their enemies, cheat death, and wield the cold magic of the grave.",
+     "Sorcerers of the Undead Bloodline carry the touch of death. A lich, a vampire lord, or the dark essence of Sareth, the plane of undeath, stained their family line, and now necrotic power runs through their veins. They sap the life of their enemies, cheat death, and wield the cold magic of the grave.",
      "Lignée de la Non-mort",
-     "Les ensorceleurs de la Lignée de la Non-mort portent la marque de la mort. Une liche, un seigneur vampire ou la sombre essence de Morkoth, le plan de la non-mort, a souillé leur famille, et un pouvoir nécrotique coule désormais dans leurs veines. Ils sapent la vie de leurs ennemis, trompent la mort et manient la froide magie de la tombe."
+     "Les ensorceleurs de la Lignée de la Non-mort portent la marque de la mort. Une liche, un seigneur vampire ou la sombre essence de Sareth, le plan de la non-mort, a souillé leur famille, et un pouvoir nécrotique coule désormais dans leurs veines. Ils sapent la vie de leurs ennemis, trompent la mort et manient la froide magie de la tombe."
     ]
    ],
    "rest": []
@@ -3196,7 +3196,7 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Chronomancer Patron",
-     "Your patron is a Chronomancer, a master of time from Nirvana, the plane of perfect order. These beings guard the balance of the multiverse by keeping the flow of time in its proper course, and they created the Mankara, the constructs that keep order across the planes. By binding yourself to a Chronomancer, you learn to nudge time itself, rewriting fate in brief but decisive moments.",
+     "Your patron is a Chronomancer, a master of time from Nirvana, the plane of perfect order. These beings guard the balance of the multiverse by keeping the flow of time in its proper course, and they created the mankaras, the constructs that keep order across the planes. By binding yourself to a Chronomancer, you learn to nudge time itself, rewriting fate in brief but decisive moments.",
      "Patron : le Chronomancien",
      "Votre patron est un Chronomancien, un maître du temps venu de Nirvana, le plan de l'ordre parfait. Ces êtres gardent l'équilibre du multivers en maintenant le cours du temps, et ils ont créé les mankaras, créatures mécaniques qui veillent à l'ordre des plans. En vous liant à lui, vous apprenez à infléchir le temps lui-même et à réécrire le destin en de brefs instants décisifs."
     ],
@@ -3214,7 +3214,7 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Empyrean Patron",
-     "Your patron is an empyrean, a mighty celestial warrior who has sworn that Good will triumph, whatever the cost. This fierce champion of the Upper Planes has given you a fragment of its strength and charged you with a mission: fight evil wherever it hides in the mortal world. As its emissary, you fight with celestial strength and an unbending will.",
+     "Your patron is an empyrean, a mighty celestial warrior who has sworn that Good will triumph, whatever the cost. This fierce champion of the Outer Planes has given you a fragment of its strength and charged you with a mission: fight evil wherever it hides in the mortal world. As its emissary, you fight with celestial strength and an unbending will.",
      "Patron : l'Empyréen",
      "Votre patron est un empyréen, un puissant guerrier céleste qui a juré que le Bien triompherait, quel qu'en soit le prix. Ce farouche champion des Plans Supérieurs vous a donné un fragment de sa force et chargé d'une mission : combattre le mal partout où il se cache dans le monde mortel. Émissaire de sa volonté, vous vous battez avec une force céleste et une détermination inflexible."
     ],
@@ -3232,7 +3232,7 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Solarian Patron",
-     "Your patron is a Solarian, a crystalline being of living light filled with divine power. Shards of these radiant entities are scattered across the multiverse, but most dwell on Mount Solaar, high in the Upper Planes. In exchange for your soul, the Solarian has filled your body with its luminous essence, and holy fire now flows through your veins.",
+     "Your patron is a Solarian, a crystalline being of living light filled with divine power. Shards of these radiant entities are scattered across the multiverse, but most dwell on Mount Solaar, high in the Outer Planes. In exchange for your soul, the Solarian has filled your body with its luminous essence, and holy fire now flows through your veins.",
      "Patron : le Solarien",
      "Votre patron est un Solarien, un être cristallin de lumière vivante, empli de pouvoir divin. Des éclats de ces entités radieuses sont dispersés à travers le multivers, mais la plupart demeurent sur le mont Solaar, haut dans les Plans Supérieurs. En échange de votre âme, le Solarien a empli votre corps de son essence lumineuse, et un feu sacré coule désormais dans vos veines."
     ],
@@ -3335,9 +3335,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "School of Necromancy",
-     "Necromancers study the border between life and death, and they dare to cross it. Feared and shunned, they draw on forbidden knowledge to drain life, command the dead, and in the end, escape death itself. Some serve Necron, the God of Undeath; others simply refuse to accept that any knowledge should be forbidden.",
+     "Necromancers study the border between life and death, and they dare to cross it. Feared and shunned, they draw on forbidden knowledge to drain life, command the dead, and in the end, escape death itself. Some serve Nemokhar, the God of Undeath; others simply refuse to accept that any knowledge should be forbidden.",
      "École de Nécromancie",
-     "Les nécromanciens étudient la frontière entre la vie et la mort, et ils osent la franchir. Craints et rejetés, ils puisent dans un savoir interdit pour drainer la vie, commander aux morts et, à la fin, échapper eux-mêmes à la mort. Certains servent Necron, dieu de la Non-mort ; d'autres refusent simplement d'admettre qu'un savoir puisse être interdit."
+     "Les nécromanciens étudient la frontière entre la vie et la mort, et ils osent la franchir. Craints et rejetés, ils puisent dans un savoir interdit pour drainer la vie, commander aux morts et, à la fin, échapper eux-mêmes à la mort. Certains servent Nemokhar, dieu de la Non-mort ; d'autres refusent simplement d'admettre qu'un savoir puisse être interdit."
     ],
     [
      "School of Transmutation",

@@ -2214,7 +2214,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    ],
    [
     "Religions",
-    "Shirva, Necron, Laomin, Rasha, Nepthys (forbidden)"
+    "Shirva, Nemokhar, Laomin, Rasha, Nepthys (forbidden)"
    ],
    [
     "Alignments",

@@ -277,7 +277,7 @@ window.TERRAE = {
   ],
 
   planes: [
-    { g: "Mortal Planes", n: "Material Plane (Terrae)", s: "The most Earth-like plane, stage of the adventures of mortals." },
+    { g: "Mortal Planes", n: "Material Plane (Terrae)", s: "Born of the balance of the four elements, stage of the adventures of mortals." },
     { g: "Mortal Planes", n: "Faerie Plane", s: "A brighter echo of Terrae crafted by the Elemental Lords." },
     { g: "Mortal Planes", n: "Shadow Plane", s: "A dark reflection created by mistake; gloom and creatures of the night." },
     { g: "Mortal Planes", n: "Ethereal Plane", s: "Misty veil where Nepthys judges the souls of mortals." },
@@ -293,12 +293,12 @@ window.TERRAE = {
     { g: "Outer Planes", n: "Blessed Garden of Edden", s: "Bathed by Rah and Laomin." },
     { g: "Outer Planes", n: "Precious Glades of Gemelli", s: "Realm of Malwynn and Bacco." },
     { g: "Outer Planes", n: "Exalted Lands of Ysgard", s: "Floating islands linked by rainbows." },
-    { g: "Outer Planes", n: "Great Wilderness of Dromaar", s: "Colossal beasts and Akura, Mother of Dragons." },
+    { g: "Outer Planes", n: "Great Wilderness of Varund", s: "Colossal beasts and Akura, Mother of Dragons." },
     { g: "Outer Planes", n: "Ever-Changing Chaos of Limbo", s: "Reality in constant flux." },
     { g: "Outer Planes", n: "Dark Domain of T'Zehen", s: "Grey moon of the Hivemind, under Shirva's crimson moon." },
     { g: "Outer Planes", n: "Giant Asteroid of Urmissir", s: "Hollow asteroid of Celenos, God of Misfortune." },
     { g: "Outer Planes", n: "Infinite Layers of the Abyss", s: "Countless layers ruled by demon lords." },
-    { g: "Outer Planes", n: "Dead Waste of Morkoth", s: "Twilight domain of undeath, disease and insanity." },
+    { g: "Outer Planes", n: "Dead Waste of Sareth", s: "Twilight domain of undeath, disease and insanity." },
     { g: "Outer Planes", n: "Nine Circles of Hell", s: "Inverted pyramid ruled by archdevils." },
     { g: "Outer Planes", n: "Prison Plane of Tartarus", s: "Astaroth, God of Destruction, lies in its core." },
     { g: "Outer Planes", n: "Eternal Battlefield of Gimachi", s: "A cube where gods fight for the title of God of War." }

@@ -661,7 +661,7 @@ function rulebook(list, title, lede) {
 
 // ───── history: overview, then one page per age
 const ROMAN = ['I', 'II', 'III', 'IV', 'V'], ageName = a => a[LANG][0].split(/ ?: /)[1].replace(/^l/, 'L'), ageRank = a => a[LANG][0].split(/ ?: /)[0];
-const LEN = [['over 40,000 years', 'plus de 40\u202f000 ans'], ['about 6,000 years', 'environ 6\u202f000 ans'], ['nearly 1,000 years', 'près de 1\u202f000 ans'], ['nearly 800 years', 'près de 800 ans'], ['to the present day', 'jusqu\'à nos jours']];
+const LEN = [['nearly 50,000 years', 'près de 50\u202f000 ans'], ['about 6,000 years', 'environ 6\u202f000 ans'], ['nearly 1,000 years', 'près de 1\u202f000 ans'], ['nearly 800 years', 'près de 800 ans'], ['to the present day', 'jusqu\'à nos jours']];
 function chronicle() {
   app.innerHTML = `<div class="wrap"><div class="crumb"><a href="#world">Terrae</a> › ${tr('History', 'Histoire')}</div>
     <h1 style="font-size:clamp(34px,6vw,52px)">${tr('The Chronicle of Terrae', 'La Chronique de Terrae')}</h1>

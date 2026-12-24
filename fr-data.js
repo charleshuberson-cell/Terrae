@@ -676,7 +676,7 @@ window.TERRAE_FR = {
  "planes": [
   [
    "Plan Matériel (Terrae)",
-   "Le plan le plus proche de notre monde, théâtre des aventures des mortels."
+   "Né de l'équilibre des quatre éléments, théâtre des aventures des mortels."
   ],
   [
    "Plan Féerique",
@@ -739,7 +739,7 @@ window.TERRAE_FR = {
    "Des îles flottantes reliées par des arcs-en-ciel."
   ],
   [
-   "Grandes étendues sauvages de Dromaar",
+   "Grandes étendues sauvages de Varund",
    "Bêtes colossales et Akura, Mère des Dragons."
   ],
   [
@@ -759,7 +759,7 @@ window.TERRAE_FR = {
    "D'innombrables strates gouvernées par des seigneurs démons."
   ],
   [
-   "Désolation morte de Morkoth",
+   "Désolation morte de Sareth",
    "Domaine crépusculaire de la non-mort, de la maladie et de la folie."
   ],
   [

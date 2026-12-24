@@ -47,7 +47,7 @@ window.TERRAE_HISTORY = {
    "en": [
     "The First Age: The Age of Chaos",
     [
-     "Lasting more than 40,000 years, the Age of Chaos was the first era of Terrae. The newborn world remained deeply influenced by the primordial forces that had shaped its creation.",
+     "Lasting nearly 50,000 years, the Age of Chaos was the first era of Terrae. The newborn world remained deeply influenced by the primordial forces that had shaped its creation.",
      "Throughout this age, the Material Plane was a realm of constant upheaval. Continents drifted and fractured. Mountain ranges rose from the earth, while earthquakes split the land apart. Volcanoes blackened the skies with ash, cyclones swept across the seas, and vast regions were repeatedly reshaped by the unchecked power of the elements.",
      "The Age of Chaos began when the conflicts between the Four Elemental Lords created dimensional rifts linking Terrae to the Outer Planes and the Elemental Belt. Through these gateways came many extraplanar peoples, who gradually adapted to life on the Material Plane and became the ancestors of numerous races.",
      "The Four Elemental Lords, Vayuu the Primordial Breath, Gwenna the Primordial Land, Pyros the Primordial Flame, and Nero the Primordial Sea, were among the first deities worshipped on Terrae. They shared this reverence with Kernunnos, the God of Nature, as well as several creator gods associated with the races that settled the world.",
@@ -57,7 +57,7 @@ window.TERRAE_HISTORY = {
    "fr": [
     "Le Premier Âge : l'Âge du Chaos",
     [
-     "Long de plus de 40 000 ans, l'Âge du Chaos fut la première ère de Terrae. Le monde nouveau-né restait profondément marqué par les forces primordiales qui l'avaient façonné.",
+     "Long de près de 50 000 ans, l'Âge du Chaos fut la première ère de Terrae. Le monde nouveau-né restait profondément marqué par les forces primordiales qui l'avaient façonné.",
      "Tout au long de cet âge, le Plan Matériel connut des bouleversements constants. Les continents dérivaient et se fracturaient. Des chaînes de montagnes surgissaient du sol, tandis que les séismes déchiraient les terres. Les volcans noircissaient le ciel de cendres, les cyclones balayaient les mers, et de vastes régions étaient sans cesse remodelées par la puissance débridée des éléments.",
      "L'Âge du Chaos commença lorsque les conflits entre les Quatre Seigneurs Élémentaires ouvrirent des failles dimensionnelles reliant Terrae aux Plans Extérieurs et à la Ceinture Élémentaire. Par ces passages arrivèrent de nombreux peuples extraplanaires, qui s'adaptèrent peu à peu au Plan Matériel et devinrent les ancêtres de nombreuses races.",
      "Les Quatre Seigneurs Élémentaires, Vayuu le Souffle Primordial, Gwenna la Terre Primordiale, Pyros la Flamme Primordiale et Nero la Mer Primordiale, comptèrent parmi les premières divinités vénérées sur Terrae. Ils partageaient cette ferveur avec Kernunnos, dieu de la Nature, et avec plusieurs dieux créateurs liés aux races venues peupler le monde.",
@@ -70,7 +70,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Around Year 1",
       "The First Elemental Migrations",
-      "As dimensional rifts opened across Terrae, the first elemental peoples arrived on Terrae. Vulcans emerged from the Plane of Fire through volcanic rifts, sylphs descended from the Plane of Air amid great elemental storms, oreads crossed from the Plane of Earth through fissures opened by earthquakes, and nereids rose from the Plane of Water through rifts hidden in the ocean."
+      "As dimensional rifts opened across Terrae, the first elemental peoples arrived. Vulcans emerged from the Plane of Fire through volcanic rifts, sylphs descended from the Plane of Air amid great elemental storms, oreads crossed from the Plane of Earth through fissures opened by earthquakes, and nereids rose from the Plane of Water through rifts hidden in the ocean."
      ],
      "fr": [
       "Vers l'an 1",
@@ -161,7 +161,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Around Year 400",
       "The Arrival of the Humans",
-      "Humans arrive on Terrae through dimensional portals from an unknown plane. To this day, the origin of humanity remains one of the Terrae's greatest mysteries."
+      "Humans arrive on Terrae through dimensional portals from an unknown plane. To this day, the origin of humanity remains one of Terrae's greatest mysteries."
      ],
      "fr": [
       "Vers l'an 400",
@@ -282,7 +282,7 @@ window.TERRAE_HISTORY = {
      "Spanning a little over 6,000 years, the Age of Darkness was a time of tyranny and survival. Giants, nagas, zvarrix, and sahuagins established powerful kingdoms and empires across Terrae, forcing many other peoples to submit, hide, or seek protection from darker powers.",
      "The Age of Darkness began when cave dwarves, delving ever deeper beneath the earth, accidentally uncovered vast underground populations of orcs and goblins. Their emergence sparked centuries of warfare across the Material Plane.",
      "During this era, Skaar, Flegemon, and numerous demon lords counted among the most widely worshipped deities on Terrae. Many mortals turned to these powers in search of protection, strength, or survival in an increasingly hostile world.",
-     "The Age of Darkness ended when Akura, the Mother of Dragons, cast her eggs from the Outer Plane of Dromaar upon Terrae. Falling like great comets across the sky, these eggs hatched into the first dragons, whose descendants would help overthrow many of the tyrannical powers that ruled the age."
+     "The Age of Darkness ended when Akura, the Mother of Dragons, cast her eggs from the Outer Plane of Varund upon Terrae. Falling like great comets across the sky, these eggs hatched into the first dragons, whose descendants would help overthrow many of the tyrannical powers that ruled the age."
     ]
    ],
    "fr": [
@@ -291,7 +291,7 @@ window.TERRAE_HISTORY = {
      "Long d'un peu plus de 6 000 ans, l'Âge des Ténèbres fut un temps de tyrannie et de survie. Géants, nagas, zvarrix et sahuagins fondèrent de puissants royaumes et empires à travers Terrae, forçant bien d'autres peuples à se soumettre, à se cacher ou à chercher la protection de puissances plus sombres.",
      "L'Âge des Ténèbres commença lorsque les nains des cavernes, creusant toujours plus profond, découvrirent par accident de vastes populations souterraines d'orcs et de gobelins. Leur irruption déclencha des siècles de guerre à travers le Plan Matériel.",
      "Durant cette ère, Skaar, Flegemon et de nombreux seigneurs démons comptèrent parmi les divinités les plus vénérées de Terrae. Bien des mortels se tournèrent vers ces puissances en quête de protection, de force ou de survie dans un monde de plus en plus hostile.",
-     "L'Âge des Ténèbres s'acheva lorsqu'Akura, la Mère des Dragons, lança ses œufs sur Terrae depuis le Plan Extérieur de Dromaar. Tombés du ciel comme de grandes comètes, ces œufs donnèrent naissance aux premiers dragons, dont les descendants allaient aider à renverser nombre des tyrans qui dominaient cet âge."
+     "L'Âge des Ténèbres s'acheva lorsqu'Akura, la Mère des Dragons, lança ses œufs sur Terrae depuis le Plan Extérieur de Varund. Tombés du ciel comme de grandes comètes, ces œufs donnèrent naissance aux premiers dragons, dont les descendants allaient aider à renverser nombre des tyrans qui dominaient cet âge."
     ]
    ],
    "ev": [
@@ -430,7 +430,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "From Year 4,105 to Year 4,452",
       "The War of the North",
-      "The frost giants wage a brutal campaign of conquest in Nordheim, in the continent of Hyperios. The conflict ends with the subjugation and enslavement of many native peoples."
+      "The frost giants wage a brutal campaign of conquest in Nordheim, on the continent of Hyperios. The conflict ends with the subjugation and enslavement of many native peoples."
      ],
      "fr": [
       "De l'an 4 105 à l'an 4 452",
@@ -530,24 +530,11 @@ window.TERRAE_HISTORY = {
      ]
     },
     {
-     "n": 5400,
-     "en": [
-      "Around Year 5,400",
-      "The Foundation of Nakarath",
-      "The nagas establish the Empire of Nakarath in the name of Lilith across southern Awaska."
-     ],
-     "fr": [
-      "Vers l'an 5 400",
-      "La fondation de Nakarath",
-      "Les nagas établissent l'empire de Nakarath, au nom de Lilith, dans le sud d'Awaska."
-     ]
-    },
-    {
      "n": 5433,
      "en": [
       "From Year 5,433 to Year 5,461",
       "The War of the Scales",
-      "The naga offsprings of Lilith wage war against the peoples of Awaska, resulting in the enslavement of much of the continent."
+      "The naga offspring of Lilith wage war against the peoples of Awaska, resulting in the enslavement of much of the continent."
      ],
      "fr": [
       "De l'an 5 433 à l'an 5 461",
@@ -556,16 +543,29 @@ window.TERRAE_HISTORY = {
      ]
     },
     {
+     "n": 5461,
+     "en": [
+      "Year 5,461",
+      "The Foundation of Nakarath",
+      "The nagas establish the Empire of Nakarath in the name of Lilith across southern Awaska."
+     ],
+     "fr": [
+      "An 5 461",
+      "La fondation de Nakarath",
+      "Les nagas établissent l'empire de Nakarath, au nom de Lilith, dans le sud d'Awaska."
+     ]
+    },
+    {
      "n": 6073,
      "en": [
       "Year 6,073",
       "The Dragonfall",
-      "A storm of comet-like eggs from the Outer Plane of Dromaar strikes Terrae, heralding the arrival of the first dragons and the end of the Age of Darkness."
+      "A storm of comet-like eggs from the Outer Plane of Varund strikes Terrae, heralding the arrival of the first dragons and the end of the Age of Darkness."
      ],
      "fr": [
       "An 6 073",
       "La Chute des Dragons",
-      "Une pluie d'œufs semblables à des comètes, venue du Plan Extérieur de Dromaar, frappe Terrae. Elle annonce l'arrivée des premiers dragons et la fin de l'Âge des Ténèbres."
+      "Une pluie d'œufs semblables à des comètes, venue du Plan Extérieur de Varund, frappe Terrae. Elle annonce l'arrivée des premiers dragons et la fin de l'Âge des Ténèbres."
      ]
     }
    ]
@@ -575,7 +575,7 @@ window.TERRAE_HISTORY = {
     "The Third Age: The Age of Dragons",
     [
      "Lasting nearly 1,000 years, the Age of Dragons was a period of conquest, transformation, and the rise of the first great civilizations of Terrae.",
-     "The age began when a storm of celestial objects crossed the skies of the Material Plane. These were not comets, but the eggs of Akura, the Mother of Dragons, cast from the Outer Plane of Dromaar. From them emerged the first chromatic, metallic, and mineral dragons, mighty beings whose influence would reshape the course of history.",
+     "The age began when a storm of celestial objects crossed the skies of the Material Plane. These were not comets, but the eggs of Akura, the Mother of Dragons, cast from the Outer Plane of Varund. From them emerged the first chromatic, metallic, and mineral dragons, mighty beings whose influence would reshape the course of history.",
      "Among the first metallic dragons were Falkor the Silver Dragon, Qumrand the Gold Dragoness, Hekalos the Bronze Dragon, Pachama the Brass Dragoness, and Shalinda the Copper Dragoness. The first chromatic dragons were Darion the Black Dragon, Brokan the White Dragon, Tvorak the Red Dragon, Ormella the Blue Dragoness, and Visseria the Green Dragoness. The first mineral dragons were Aegon the Ruby Dragon, Jandar the Sapphire Dragon, Nagani the Jade Dragoness, and Xamariel the Amber Dragoness.",
      "Over the centuries, dragons grew in power and influence across Terrae. Metallic dragons became protectors, rulers, and patrons of emerging civilizations. Chromatic dragons carved out domains through conquest and fear, subjugating many peoples beneath their rule. The mineral dragons followed a different path, eventually departing for the Faerie Plane, where they established their own realms.",
      "The Age of Dragons ended with the rise of the high elves, whose mastery of arcane magic and imperial ambition would usher in a new age of history."
@@ -585,7 +585,7 @@ window.TERRAE_HISTORY = {
     "Le Troisième Âge : l'Âge des Dragons",
     [
      "Long de près de 1 000 ans, l'Âge des Dragons fut une période de conquêtes, de transformations et d'essor des premières grandes civilisations de Terrae.",
-     "L'âge commença lorsqu'une pluie d'objets célestes traversa le ciel du Plan Matériel. Ce n'étaient pas des comètes, mais les œufs d'Akura, la Mère des Dragons, lancés depuis le Plan Extérieur de Dromaar. Il en sortit les premiers dragons chromatiques, métalliques et minéraux, des êtres puissants dont l'influence allait changer le cours de l'histoire.",
+     "L'âge commença lorsqu'une pluie d'objets célestes traversa le ciel du Plan Matériel. Ce n'étaient pas des comètes, mais les œufs d'Akura, la Mère des Dragons, lancés depuis le Plan Extérieur de Varund. Il en sortit les premiers dragons chromatiques, métalliques et minéraux, des êtres puissants dont l'influence allait changer le cours de l'histoire.",
      "Parmi les premiers dragons métalliques figuraient Falkor le Dragon d'argent, Qumrand la Dragonne d'or, Hekalos le Dragon de bronze, Pachama la Dragonne d'airain et Shalinda la Dragonne de cuivre. Les premiers dragons chromatiques furent Darion le Dragon noir, Brokan le Dragon blanc, Tvorak le Dragon rouge, Ormella la Dragonne bleue et Visseria la Dragonne verte. Les premiers dragons minéraux furent Aegon le Dragon de rubis, Jandar le Dragon de saphir, Nagani la Dragonne de jade et Xamariel la Dragonne d'ambre.",
      "Au fil des siècles, la puissance et l'influence des dragons grandirent à travers Terrae. Les dragons métalliques devinrent les protecteurs, les souverains et les mécènes des civilisations naissantes. Les dragons chromatiques se taillèrent des domaines par la conquête et la peur, soumettant de nombreux peuples. Les dragons minéraux suivirent une autre voie et partirent finalement pour le Plan Féerique, où ils fondèrent leurs propres royaumes.",
      "L'Âge des Dragons s'acheva avec l'essor des hauts elfes, dont la maîtrise de la magie arcanique et l'ambition impériale allaient ouvrir un nouvel âge."
@@ -662,7 +662,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "From Year 157 to Year 413",
       "The War of the Mountains",
-      "Falkor wages war against the Kingdom of Jotunland, forcing the frost giants to retreat in Borea, in the northern reaches of Nordheim."
+      "Falkor wages war against the Kingdom of Jotunland, forcing the frost giants to retreat to Borea, in the northern reaches of Nordheim."
      ],
      "fr": [
       "De l'an 157 à l'an 413",
@@ -688,7 +688,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Around Year 200",
       "The Rise of Tvorak",
-      "Deep beneath the mountain peaks of Altavira, Tvorak begins forging endlessly an army of red dragonborn."
+      "Deep beneath the mountain peaks of Altavira, Tvorak begins endlessly forging an army of red dragonborn."
      ],
      "fr": [
       "Vers l'an 200",
@@ -701,12 +701,12 @@ window.TERRAE_HISTORY = {
      "en": [
       "Year 261",
       "The Fall of the T'Zehenian Colony",
-      "The T'Zehenian Colony of Terrae collapses following decades of rebellion and resistance."
+      "The T'Zehenian Colony of Terrae collapses following nearly two centuries of rebellion and resistance."
      ],
      "fr": [
       "An 261",
       "La chute de la Colonie T'Zehenienne",
-      "La Colonie T'Zehenienne de Terrae s'effondre après des décennies de rébellion et de résistance."
+      "La Colonie T'Zehenienne de Terrae s'effondre après près de deux siècles de rébellion et de résistance."
      ]
     },
     {
@@ -1206,7 +1206,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Around Year 575",
       "The Discovery of Golemcraft",
-      "Inspired by kemethian technology, arcane scholars create the first golems in Jaelung."
+      "Inspired by Kemethian technology, arcane scholars create the first golems in Jaelung."
      ],
      "fr": [
       "Vers l'an 575",
@@ -1323,7 +1323,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Year 712",
       "The Retreat of Darion",
-      "Darion withdraws into the Shadow Plane to escape silmenorian expansion in Kaleshi."
+      "Darion withdraws into the Shadow Plane to escape Silmenorian expansion in Kaleshi."
      ],
      "fr": [
       "An 712",
@@ -1349,7 +1349,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Year 750",
       "The Great Cataclysm",
-      "Magical explosions destroy Silmenopolis, unleashing tidal waves and firestorms across the region of Silmenor, which becomes known as the Shatterlands. In the chaos that follows, the Kingdom of Kemeth throws off silmenorian rule and regains its independence."
+      "Magical explosions destroy Silmenopolis, unleashing tidal waves and firestorms across the region of Silmenor, which becomes known as the Shatterlands. In the chaos that follows, the Kingdom of Kemeth throws off Silmenorian rule and regains its independence."
      ],
      "fr": [
       "An 750",
@@ -1410,7 +1410,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Year 6",
       "The Fall of Silmenor",
-      "Emperor Celerus is assassinated by rogue counselors, ending the rule of the silmenorian emperors."
+      "Emperor Celerus is assassinated by rogue counselors, ending the rule of the Silmenorian emperors."
      ],
      "fr": [
       "An 6",
@@ -1488,7 +1488,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Year 105",
       "The Voyage of Permili",
-      "The khalorian merchant Permili sails around Kaleshi and opens the first sea route between Hyperios and the western shores of Jaelung, landing on the peninsula of Kairon."
+      "The Khalorian merchant Permili sails around Kaleshi and opens the first sea route between Hyperios and the western shores of Jaelung, landing on the peninsula of Kairon."
      ],
      "fr": [
       "An 105",
@@ -1501,7 +1501,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "Year 130",
       "The Foundation of Tamiraj",
-      "The Kingdom of Tamiraj is founded on Kaleshi."
+      "The Kingdom of Tamiraj is founded in Kaleshi."
      ],
      "fr": [
       "An 130",
@@ -1696,7 +1696,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "From Year 479 to Year 502",
       "The Unification of Argos",
-      "The argosian armies of Gault conquer and annex the neighboring regions of Provent and Puy."
+      "The Argosian armies of Gault conquer and annex the neighboring regions of Provent and Puy."
      ],
      "fr": [
       "De l'an 479 à l'an 502",
@@ -1813,7 +1813,7 @@ window.TERRAE_HISTORY = {
      "en": [
       "From Year 752 to Year 862",
       "The Raids of Albion",
-      "Carelian tribes from Nordheim raid the coasts of Albion for more than a century. Many eventually settle in the the kingdoms of Alderwick, Dunmar and Erwyn."
+      "Carelian tribes from Nordheim raid the coasts of Albion for more than a century. Many eventually settle in the kingdoms of Alderwick, Dunmar and Erwyn."
      ],
      "fr": [
       "De l'an 752 à l'an 862",
