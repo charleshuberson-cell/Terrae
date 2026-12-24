@@ -2462,9 +2462,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Death Domain",
-     "Nemokhar, the God of Undeath, Valir, the God of Vengeance, and Shirva, the Goddess of Blood, all grant this domain to those who serve the darkest truths of mortality. Death Domain clerics wield necrotic magic, bend the undead to their will, and shrug off the chill of the grave. Some are guardians of the boundary between life and death, others seek to erase it altogether.",
+     "Nemokh, the God of Undeath, Valir, the God of Vengeance, and Shirva, the Goddess of Blood, all grant this domain to those who serve the darkest truths of mortality. Death Domain clerics wield necrotic magic, bend the undead to their will, and shrug off the chill of the grave. Some are guardians of the boundary between life and death, others seek to erase it altogether.",
      "Domaine de la Mort",
-     "Nemokhar, dieu de la Non-mort, Valir, dieu de la Vengeance, et Shirva, déesse du Sang, accordent ce domaine à ceux qui servent les plus sombres vérités de la condition mortelle. Ses clercs manient la magie nécrotique, plient les morts-vivants à leur volonté et ignorent le froid de la tombe. Certains gardent la frontière entre la vie et la mort, d'autres cherchent à l'effacer."
+     "Nemokh, dieu de la Non-mort, Valir, dieu de la Vengeance, et Shirva, déesse du Sang, accordent ce domaine à ceux qui servent les plus sombres vérités de la condition mortelle. Ses clercs manient la magie nécrotique, plient les morts-vivants à leur volonté et ignorent le froid de la tombe. Certains gardent la frontière entre la vie et la mort, d'autres cherchent à l'effacer."
     ],
     [
      "Dragon Domain",
@@ -2959,9 +2959,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Night Vanguard Conclave",
-     "Rangers of the Night Vanguard Conclave hunt the undead. Since Nemokhar's servants first rose from their graves, these grim warriors have kept watch over cemeteries, plague villages, and haunted ruins. Armed with blessed steel and unshakable discipline, they walk the night so that others may sleep, and many offer their prayers to Nepthys, who guards the passage of souls.",
+     "Rangers of the Night Vanguard Conclave hunt the undead. Since Nemokh's servants first rose from their graves, these grim warriors have kept watch over cemeteries, plague villages, and haunted ruins. Armed with blessed steel and unshakable discipline, they walk the night so that others may sleep, and many offer their prayers to Nepthys, who guards the passage of souls.",
      "Conclave de l'Avant-garde nocturne",
-     "Les rôdeurs du conclave de l'Avant-garde nocturne chassent les morts-vivants. Depuis que les serviteurs de Nemokhar se sont levés de leurs tombes, ces guerriers austères veillent sur les cimetières, les villages pestiférés et les ruines hantées. Armés d'acier béni et d'une discipline inébranlable, ils arpentent la nuit pour que d'autres puissent dormir, et beaucoup adressent leurs prières à Nepthys, qui garde le passage des âmes."
+     "Les rôdeurs du conclave de l'Avant-garde nocturne chassent les morts-vivants. Depuis que les serviteurs de Nemokh se sont levés de leurs tombes, ces guerriers austères veillent sur les cimetières, les villages pestiférés et les ruines hantées. Armés d'acier béni et d'une discipline inébranlable, ils arpentent la nuit pour que d'autres puissent dormir, et beaucoup adressent leurs prières à Nepthys, qui garde le passage des âmes."
     ],
     [
      "Red Moon Conclave",
@@ -3038,9 +3038,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Lodge of the Soulblade",
-     "Rogues of the Lodge of the Soulblade are feared hunters who feed their blades with the souls of the fallen. Through forbidden rites, often whispered to come from the worshippers of Nemokhar, they bind fragments of their victims' spirits to their weapons and their own bodies. The more they kill, the stronger and more ghostly they become.",
+     "Rogues of the Lodge of the Soulblade are feared hunters who feed their blades with the souls of the fallen. Through forbidden rites, often whispered to come from the worshippers of Nemokh, they bind fragments of their victims' spirits to their weapons and their own bodies. The more they kill, the stronger and more ghostly they become.",
      "Loge de la Lame d'âme",
-     "Les roublards de la loge de la Lame d'âme sont des chasseurs redoutés qui nourrissent leurs lames des âmes de leurs victimes. Par des rites interdits, que l'on dit souvent venus des adorateurs de Nemokhar, ils lient des fragments d'esprit à leurs armes et à leur propre corps. Plus ils tuent, plus ils deviennent forts et spectraux."
+     "Les roublards de la loge de la Lame d'âme sont des chasseurs redoutés qui nourrissent leurs lames des âmes de leurs victimes. Par des rites interdits, que l'on dit souvent venus des adorateurs de Nemokh, ils lient des fragments d'esprit à leurs armes et à leur propre corps. Plus ils tuent, plus ils deviennent forts et spectraux."
     ],
     [
      "Lodge of the Spy",
@@ -3335,9 +3335,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "School of Necromancy",
-     "Necromancers study the border between life and death, and they dare to cross it. Feared and shunned, they draw on forbidden knowledge to drain life, command the dead, and in the end, escape death itself. Some serve Nemokhar, the God of Undeath; others simply refuse to accept that any knowledge should be forbidden.",
+     "Necromancers study the border between life and death, and they dare to cross it. Feared and shunned, they draw on forbidden knowledge to drain life, command the dead, and in the end, escape death itself. Some serve Nemokh, the God of Undeath; others simply refuse to accept that any knowledge should be forbidden.",
      "École de Nécromancie",
-     "Les nécromanciens étudient la frontière entre la vie et la mort, et ils osent la franchir. Craints et rejetés, ils puisent dans un savoir interdit pour drainer la vie, commander aux morts et, à la fin, échapper eux-mêmes à la mort. Certains servent Nemokhar, dieu de la Non-mort ; d'autres refusent simplement d'admettre qu'un savoir puisse être interdit."
+     "Les nécromanciens étudient la frontière entre la vie et la mort, et ils osent la franchir. Craints et rejetés, ils puisent dans un savoir interdit pour drainer la vie, commander aux morts et, à la fin, échapper eux-mêmes à la mort. Certains servent Nemokh, dieu de la Non-mort ; d'autres refusent simplement d'admettre qu'un savoir puisse être interdit."
     ],
     [
      "School of Transmutation",
