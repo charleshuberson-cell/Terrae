@@ -1018,8 +1018,7 @@ window.TERRAE_PLAYERS = {
       "Leur malice joyeuse encourage la créativité : ils abordent les défis sous des angles inattendus et adoptent des solutions que d'autres écarteraient. Ils affrontent rarement un obstacle de face quand un détour habile suffit. Cette intuition vaut aussi pour l'apprentissage. Les seelies assimilent vite les langues, les symboles et les écritures oubliées, poussés par une curiosité sans bornes et par l'envie de comprendre les histoires tissées dans le monde. Le savoir est pour eux une autre forme de jeu, à explorer, à éprouver et à remodeler par l'imagination."
      ]
     ]
-   ],
-   "noart": 1
+   ]
   },
   {
    "id": "race-shroomie",
