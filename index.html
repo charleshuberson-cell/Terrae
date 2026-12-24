@@ -217,6 +217,29 @@ section.band{background:linear-gradient(180deg,#1b1528cc,#14101ccc);border-block
 .pick{box-shadow:0 0 0 1px #8a6a3a,0 0 0 5px #1a1422,0 0 0 6px #e3b04b55;border:0;background:#f1e2bf}
 footer{border-top:1px solid #e3b04b44}
 .btn{background:linear-gradient(180deg,var(--gold2),var(--acc));color:#1d1424;font-family:"Cinzel",serif}
+/* French meaning of a place name */
+.gl{display:block;font-size:15px;color:#6b3a10;margin:-1px 0 4px}
+/* subclasses: picture beside or above the text */
+.sub{scroll-margin-top:84px;margin:0 0 30px}.sub::after{content:"";display:block;clear:both}
+.page .sub h2{margin-top:0}
+.sub img{display:block;float:right;width:min(44%,270px);height:auto;margin:6px 0 10px 22px;border-radius:8px;box-shadow:0 0 0 1px #8a6a3a,0 6px 16px #0005}
+.sub:nth-child(even) img{float:left;margin:6px 22px 10px 0}
+.sub.wide img,.sub.wide:nth-child(even) img{float:none;width:100%;margin:10px 0 14px}
+@media(max-width:560px){.sub img,.sub:nth-child(even) img{float:none;width:100%;max-height:80vh;object-fit:cover;object-position:50% 15%;margin:10px 0 14px}}
+/* equipment */
+.eq table{width:100%}
+.eq tr.it th{font:600 16.5px Alegreya,Georgia,serif;color:#2b1d12;border-bottom:1px solid #8a6a3a44;min-width:130px}
+.eq tr.it button{border:0;background:none;padding:4px 0;font:inherit;color:#8a3b00;text-align:left;cursor:pointer;min-height:32px}
+.eq tr.it button::before{content:"›";display:inline-block;width:14px;font-weight:700;transition:transform .15s}
+.eq tr.it.on button::before{transform:rotate(90deg)}
+.eq tr[data-x]{cursor:pointer}.eq tr[data-x]:hover,.eq tr.on{background:#fff6e055}
+.eq td{padding-top:10px;white-space:nowrap}.eq tr.it td:last-child{white-space:normal;min-width:150px}.eq tr.ex td{white-space:normal}
+@media(max-width:700px){.eq tr.it td:last-child{min-width:230px}}
+.eq tr.ex td{padding:2px 0 14px;border-bottom:2px solid #8a6a3a66}
+.eq tr.ex div{position:sticky;left:0;max-width:min(100%,calc(100vw - 80px));padding-left:14px}
+.eq dl{margin:0}.eq dt{font:700 15px "Alegreya Sans",sans-serif;color:#5a2c0c}.eq dd{margin:0 0 8px;font-size:16px;line-height:1.55}
+.eq .pr{columns:2 340px;column-gap:34px}.eq .pr div{break-inside:avoid;margin-bottom:10px}
+.sp summary b em{font:italic 400 14px Alegreya,Georgia,serif;color:var(--mut);margin-left:6px}
 /* rules: spells, conditions, combat */
 .filters{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 8px}
 .filters input,.filters select{width:100%;height:44px;border-radius:10px;border:1px solid #e3b04b55;background:var(--bg2);color:var(--ink);padding:0 12px;font-size:16px}
@@ -249,9 +272,12 @@ footer{border-top:1px solid #e3b04b44}
 
 <script src="data.js"></script>
 <script src="fr-data.js"></script>
+<script src="fr-places.js"></script>
 <script src="history.js"></script>
 <script src="players.js"></script>
 <script src="rules.js"></script>
+<script src="fr-rules.js"></script>
+<script src="equipment.js"></script>
 <script src="world-map.js"></script>
 <script src="atlas-hyperios.js"></script>
 <script src="fr-atlas-hyperios.js"></script>
@@ -260,6 +286,8 @@ footer{border-top:1px solid #e3b04b44}
 const EN = window.TERRAE, FR = window.TERRAE_FR, HIST = window.TERRAE_HISTORY, $ = s => document.querySelector(s), app = $('#app');
 const BOOK_URL = 'https://itch.io'; // ← page where the Player Handbook is sold
 const PL = window.TERRAE_PLAYERS;
+const PFR = window.TERRAE_PLACES_FR, plain = n => n.replace(/ \([\d,  ]+\)$/, '');
+const gloss = n => LANG === 'fr' && PFR[plain(n)] ? `<i class="gl">${esc(PFR[plain(n)])}</i>` : ''; // French meaning, under the name printed on the map
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 // ───── language: ?lang=fr|en, then the visitor's last choice, then the browser language
@@ -494,11 +522,11 @@ function region(r) {
     body = A.sections.map(([h, ps], i) => { toc.push([sid(h), head(h).replace(/ (and|et) .*/, '')]); return `<h2 id="${sid(h)}">${esc(head(h))}</h2>${ps.map((p, j) => `<p${i === 0 && j === 0 ? ' class="drop"' : ''}>${linkify(p, r.id)}</p>`).join('')}`; }).join('');
     if (A.features.length) {
       toc.push(['s-features', tr('Places', 'Lieux')]);
-      body += `<h2 id="s-features">${tr('Geographical Features', 'Lieux et géographie')}</h2>` + A.features.map(([g, subs]) => subs.map(([sh, items]) => `<h3>${esc(head(sh))}</h3><ul class="feat">${items.map(([n, d]) => `<li><b>${esc(n)}</b>${linkify(d, r.id)}</li>`).join('')}</ul>`).join('')).join('');
+      body += `<h2 id="s-features">${tr('Geographical Features', 'Lieux et géographie')}</h2>` + A.features.map(([g, subs]) => subs.map(([sh, items]) => `<h3>${esc(head(sh))}</h3><ul class="feat">${items.map(([n, d]) => `<li><b>${esc(n)}</b>${gloss(n)}${linkify(d, r.id)}</li>`).join('')}</ul>`).join('')).join('');
     }
   } else {
     body = r.s.split('\n\n').map((p, j) => `<p${j === 0 ? ' class="drop"' : ''}>${linkify(p, r.id)}</p>`).join('') +
-      `<h2>${tr('Notable places', 'Lieux notables')}</h2><ul class="feat">${r.p.map(([n, s]) => `<li><b>${esc(n)}</b>${linkify(s, r.id)}</li>`).join('')}</ul>`;
+      `<h2>${tr('Notable places', 'Lieux notables')}</h2><ul class="feat">${r.p.map(([n, s]) => `<li><b>${esc(n)}</b>${gloss(n)}${linkify(s, r.id)}</li>`).join('')}</ul>`;
   }
   app.innerHTML = `<div class="wrap"><article>
     <div class="crumb"><a href="#world">Terrae</a> › <a href="#${c.id}">${c.n}</a> › ${esc(r.realm)}</div>
@@ -519,7 +547,7 @@ function region(r) {
     const T = LANG === 'fr' ? { capital: 'Capitale', town: 'Localité', fort: 'Donjon ou fort', temple: 'Temple', ruin: 'Ruine ou merveille', nature: 'Terre', water: 'Eaux' } : { capital: 'Capital', town: 'Settlement', fort: 'Keep or fort', temple: 'Temple', ruin: 'Ruin or wonder', nature: 'Land', water: 'Water' };
     const show = i => {
       const [n, t, , , d] = rm.pts[i];
-      $('#pk').innerHTML = `<small>${T[t] || t}</small><h3>${esc(n)}</h3><p>${linkify(d, r.id)}</p>`;
+      $('#pk').innerHTML = `<small>${T[t] || t}</small><h3>${esc(n)}</h3>${gloss(n)}<p>${linkify(d, r.id)}</p>`;
       document.querySelectorAll('.chips button').forEach(b => b.classList.toggle('on', +b.dataset.p === i));
       document.querySelectorAll('#rm .hs').forEach(b => b.classList.toggle('sel', +b.dataset.i === i));
     };
@@ -547,19 +575,22 @@ function players() {
   app.innerHTML = `<div class="wrap"><div class="crumb"><a href="#world">Terrae</a> › ${tr('Players', 'Joueurs')}</div>
     <h1 style="font-size:clamp(34px,6vw,52px)">${tr('Heroes of Terrae', 'Les héros de Terrae')}</h1>
     <p class="lede">${tr(`The ${PL.races.length} playable races, the ${PL.classes.length} classes and their ${subsTotal} subclasses. Choose one to read its story.`, `Les ${PL.races.length} races jouables, les ${PL.classes.length} classes et leurs ${subsTotal} sous-classes. Choisissez-en une pour lire son histoire.`)}</p>
-    <div class="agenav toc"><button data-t="p-races">${tr('Races', 'Races')}</button><button data-t="p-classes">${tr('Classes', 'Classes')}</button></div>
+    <div class="agenav toc"><button data-t="p-races">${tr('Races', 'Races')}</button><button data-t="p-classes">${tr('Classes', 'Classes')}</button><button data-t="p-equip">${tr('Equipment', 'Équipement')}</button></div>
     <h2 class="orn" id="p-races"><span>${tr('Races', 'Races')}</span></h2>
     ${PL.groups.map((g, i) => `<h3>${esc(g[LX()])}</h3><div class="pcards">${PL.races.filter(x => x.g === i && x.id).map(pcard).join('')}</div>${(l => l.length ? locked(l) : '')(PL.races.filter(x => x.g === i && !x.id).map(nm))}`).join('')}
     ${buy(tr('The features and traits you need to play these races are in the Player Handbook.', 'Les capacités et les traits qu\'il faut pour jouer ces races sont dans le Player Handbook.'))}
     <h2 class="orn" id="p-classes"><span>${tr('Classes', 'Classes')}</span></h2>
     <div class="pcards">${PL.classes.map(pcard).join('')}</div>
+    <h2 class="orn" id="p-equip"><span>${tr('Equipment', 'Équipement')}</span></h2>
+    <p class="lede">${tr('Every weapon, armor, tool, mount and vehicle of the Player Handbook, with its price and its properties.', 'Toutes les armes, armures, outils, montures et véhicules du Player Handbook, avec leur prix et leurs propriétés.')}</p>
+    <div class="grid">${EQ.sections.map(e => `<a class="card" href="#equip-${e.id}"><h3>${esc(nm(e))}</h3><p>${esc(e.l[LX()])}</p><small>${eqCount(e)} ${tr('items', 'objets')}</small></a>`).join('')}</div>
     ${buy(tr(`The full rules of the ${PL.classes.length} classes and their ${subsTotal} subclasses are in the Player Handbook.`, `Les règles complètes des ${PL.classes.length} classes et de leurs ${subsTotal} sous-classes sont dans le Player Handbook.`))}</div>`;
   tocClicks();
 }
 const tocClicks = () => app.querySelectorAll('.toc button').forEach(b => b.onclick = () => document.getElementById(b.dataset.t).scrollIntoView({ behavior: 'smooth' }));
 // "Path of the Skald" → "Skald"
 const short2 = n => { const t = n.replace(/^(Path|College|Circle|Way|Oath|Lodge|School) of (the )?/, '').replace(/ (Domain|Archetype|Conclave|Bloodline|Patron)$/, '').replace(/^(Voie|Collège|Domaine|Cercle|Serment|Conclave|Loge|École|Lignée) (de la |de l'|des |du |de |d')?/, '').replace(/^Patron : (le |la |l')?/, ''); return t[0].toUpperCase() + t.slice(1); };
-const around = (list, x) => { const i = list.indexOf(x), p = list[i - 1], n = list[i + 1]; return `<div class="pn">${p ? `<a class="btn" href="#${p.id}">← ${esc(nm(p))}</a>` : `<a class="btn" href="#players">← ${tr('Players', 'Joueurs')}</a>`}${n ? `<a class="btn" href="#${n.id}">${esc(nm(n))} →</a>` : ''}</div>`; };
+const around = (list, x) => { const i = list.findIndex(y => y === x || y.id === x), p = list[i - 1], n = list[i + 1]; return `<div class="pn">${p ? `<a class="btn" href="#${p.id}">← ${esc(nm(p))}</a>` : `<a class="btn" href="#players">← ${tr('Players', 'Joueurs')}</a>`}${n ? `<a class="btn" href="#${n.id}">${esc(nm(n))} →</a>` : ''}</div>`; };
 const pcrumb = x => `<div class="crumb"><a href="#world">Terrae</a> › <a href="#players">${tr('Players', 'Joueurs')}</a> › ${esc(x)}</div>`;
 function racePage(x) {
   app.innerHTML = `<div class="wrap">${pcrumb(PL.groups[x.g][LX()])}<h1 style="font-size:clamp(32px,6vw,52px)">${esc(nm(x))}</h1>
@@ -571,7 +602,7 @@ function racePage(x) {
 function classPage(x) {
   app.innerHTML = `<div class="wrap">${pcrumb('Classes')}<h1 style="font-size:clamp(32px,6vw,52px)">${esc(nm(x))}</h1><p class="lede">${esc(x.d[LX()])}</p>
     <div class="toc">${x.subs.map((b, i) => `<button data-t="sub-${i}">${esc(short2(tr(b[0], b[2])))}</button>`).join('')}</div>
-    <div class="sheet"><div><div class="page">${x.subs.map(([en, ed, fr, fd], i) => `<h2 id="sub-${i}">${esc(tr(en, fr))}</h2><p>${linkify(tr(ed, fd))}</p>`).join('')}</div></div>
+    <div class="sheet"><div><div class="page">${x.subs.map(([en, ed, fr, fd, [w, h]], i) => `<section class="sub${w > h * 1.15 ? ' wide' : ''}" id="sub-${i}"><h2>${esc(tr(en, fr))}</h2><img src="art/sub-${x.id.slice(6)}-${i}.webp" alt="${esc(tr(en, fr))}" loading="lazy" width="${w}" height="${h}"><p>${linkify(tr(ed, fd))}</p></section>`).join('')}</div></div>
     <aside><img src="art/${x.id}.webp" alt="${esc(nm(x))}">${CASTERS.includes(x) ? `<p style="margin:0 0 16px"><a class="btn" style="display:block;text-align:center" href="#spells~${x.id.slice(6)}">${tr('Spell list', 'Liste de sorts')}</a></p>` : ''}<div class="info"><h3>${esc(nm(x))}</h3><dl><dt>${tr('Hit die', 'Dé de vie')}</dt><dd>${x.hd}</dd><dt>${tr('Saving throws', 'Sauvegardes')}</dt><dd>${esc(x.sv[LX()])}</dd><dt>${tr('Subclasses', 'Sous-classes')}</dt><dd>${x.subs.length + x.rest.length}</dd></dl></div></aside></div>
     ${x.rest.length ? `<h2 class="orn"><span>${tr('In the Player Handbook', 'Dans le Player Handbook')}</span></h2>${locked(x.rest)}` : ''}
     ${buy(tr('The full rules of this class and its subclasses are in the Player Handbook.', 'Les règles complètes de cette classe et de ses sous-classes sont dans le Player Handbook.'))}
@@ -579,13 +610,43 @@ function classPage(x) {
   tocClicks();
 }
 
+// ───── equipment (Player Handbook, p. 294-306). A row opens to show its description and what its properties do
+const EQ = window.TERRAE_EQUIP, eqCount = e => e.b.reduce((n, b) => n + (b.rows || []).length, 0);
+const slug = t => t.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const both = v => Array.isArray(v) ? v[LX()] : v;
+const propName = ([k, a]) => EQ.props[k].n[LX()] + (a ? ` (${both(a)})` : '');
+function equip(e, item) {
+  const row = (r, cols) => {
+    const ps = (r.c.find(c => c && c.p) || {}).p || [], more = r.d || ps.length, id = slug(r.n[0]);
+    return `<tr class="it" id="it-${id}"${more ? ' data-x' : ''}><th scope="row">${more ? `<button type="button" aria-expanded="false">${esc(nm(r))}</button>` : esc(nm(r))}</th>${r.c.map(c => `<td>${esc(c && c.p ? c.p.map(propName).join(', ') : both(c))}</td>`).join('')}</tr>` +
+      (more ? `<tr class="ex" hidden><td colspan="${cols + 1}"><div>${r.d ? `<p>${esc(r.d[LX()])}</p>` : ''}${ps.length ? `<dl>${ps.map(p => `<dt>${esc(propName(p))}</dt><dd>${esc(EQ.props[p[0]].d[LX()])}</dd>`).join('')}</dl>` : ''}</div></td></tr>` : '');
+  };
+  app.innerHTML = `<div class="wrap">${pcrumb(tr('Equipment', 'Équipement'))}${H1(esc(nm(e)))}
+    <p class="lede">${esc(e.l[LX()])}</p>
+    <div class="agenav">${EQ.sections.map(x => `<a href="#equip-${x.id}"${x === e ? ' class="on" aria-current="page"' : ''}>${esc(nm(x))}</a>`).join('')}</div>
+    ${e.b.length > 2 ? `<div class="toc">${e.b.map((b, i) => `<button data-t="eq-${i}">${esc(b.h[LX()])}</button>`).join('')}</div>` : ''}
+    <div class="page eq">${e.b.map((b, i) => `<h2 id="eq-${i}">${esc(b.h[LX()])}</h2>` +
+      (b.t ? `<p>${esc(b.t[LX()])}</p>` : '') +
+      (b.rows ? `<div class="tw"><table><tr><th>${tr('Name', 'Nom')}</th>${b.cols.map(c => `<th>${esc(c[LX()])}</th>`).join('')}</tr>${b.rows.map(r => row(r, b.cols.length)).join('')}</table></div>` : '') +
+      (b.md ? md(b.md[LX()]) : '') +
+      (b.props ? `<dl class="pr">${Object.values(EQ.props).sort((x, y) => nm(x).localeCompare(nm(y), LANG)).map(p => `<div><dt>${esc(nm(p))}</dt><dd>${esc(p.d[LX()])}</dd></div>`).join('')}</dl>` : '')).join('')}</div>
+    ${around(EQ.sections.map(x => ({ id: 'equip-' + x.id, n: x.n })), 'equip-' + e.id)}</div>`;
+  tocClicks();
+  const open = (tr, on) => { tr.nextElementSibling.hidden = !on; tr.classList.toggle('on', on); tr.querySelector('button').setAttribute('aria-expanded', on); };
+  app.querySelector('.eq').addEventListener('click', ev => { const t = ev.target.closest('.it[data-x]'); if (t) open(t, t.nextElementSibling.hidden); });
+  const t = item && document.getElementById('it-' + item);
+  if (t && t.hasAttribute('data-x')) open(t, true);
+}
+
 // ───── rules: spells, conditions, combat, spellcasting (SRD 5.1)
-const RU = window.TERRAE_RULES, SPELL = Object.fromEntries(RU.spells.map(x => ['spell-' + x.id, x]));
+const RU = window.TERRAE_RULES, RF = window.TERRAE_RULES_FR, SPELL = Object.fromEntries(RU.spells.map(x => ['spell-' + x.id, x]));
+const SPFR = Object.fromEntries(Object.entries(RF.spells).map(([id, f]) => [f.n.toLowerCase(), 'spell-' + id]));
+const loc = x => LANG === 'fr' ? { ...x, ...RF.spells[x.id], en: x.n } : x; // a spell in the current language
 const CASTERS = PL.classes.filter(c => RU.spells.some(x => x.c.includes(c.id.slice(6))));
 const SCHOOLS = { Abjuration: 'Abjuration', Conjuration: 'Invocation', Divination: 'Divination', Enchantment: 'Enchantement', Evocation: 'Évocation', Illusion: 'Illusion', Necromancy: 'Nécromancie', Transmutation: 'Transmutation' };
 const school = s => tr(s, SCHOOLS[s]), clsName = k => nm(PL.classes.find(c => c.id === 'class-' + k));
-const lvl = (l, many) => l ? tr(`Level ${l}`, `Niveau ${l}`) : many ? tr('Cantrips', 'Tours de magie') : tr('Cantrip', 'Tour de magie');
-const inl = t => esc(t).replace(/\*\*\*(.+?)\*\*\*/g, '<b><i>$1</i></b>').replace(/\*\*_?(.+?)_?\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, (m, n) => { const k = 'spell-' + n.toLowerCase().replace(/&#39;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/-$/, ''); return SPELL[k] ? `<a href="#${k}"><i>${n}</i></a>` : `<i>${n}</i>`; });
+const lvl = (l, many) => l ? tr(`Level ${l}`, `Niveau ${l}`) : many ? tr('Cantrips', 'Sorts mineurs') : tr('Cantrip', 'Sort mineur');
+const inl = t => esc(t).replace(/\*\*\*(.+?)\*\*\*/g, '<b><i>$1</i></b>').replace(/\*\*_?(.+?)_?\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, (m, n) => { const k = LANG === 'fr' ? SPFR[n.toLowerCase().replace(/&#39;/g, "'")] : 'spell-' + n.toLowerCase().replace(/&#39;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/-$/, ''); return SPELL[k] ? `<a href="#${k}"><i>${n}</i></a>` : `<i>${n}</i>`; });
 // Small Markdown reader: headings, lists, tables, paragraphs
 function md(text) {
   return text.split(/\n\n+/).map(b => {
@@ -601,7 +662,6 @@ function md(text) {
   }).join('');
 }
 const srd = () => `<p class="srd">${tr('This section includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at', 'Cette section contient des textes tirés du System Reference Document 5.1 (« SRD 5.1 ») de Wizards of the Coast LLC, disponible sur')} <a href="https://dnd.wizards.com/resources/systems-reference-document" target="_blank" rel="noopener">dnd.wizards.com/resources/systems-reference-document</a>. ${tr('The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at', 'Le SRD 5.1 est publié sous licence Creative Commons Attribution 4.0 International, disponible sur')} <a href="https://creativecommons.org/licenses/by/4.0/legalcode" target="_blank" rel="noopener">creativecommons.org/licenses/by/4.0/legalcode</a>. ${tr('The material has been modified.', 'Les textes ont été modifiés.')}</p>`;
-const enOnly = () => LANG === 'fr' ? ' Les textes de règles sont en anglais, comme dans le Player Handbook.' : '';
 const rcrumb = x => `<div class="crumb"><a href="#world">Terrae</a> › <a href="#rules">${tr('Rules', 'Règles')}</a> › ${x}</div>`;
 const H1 = t => `<h1 style="font-size:clamp(32px,6vw,52px)">${t}</h1>`;
 function rules() {
@@ -609,30 +669,30 @@ function rules() {
   app.innerHTML = `<div class="wrap"><div class="crumb"><a href="#world">Terrae</a> › ${tr('Rules', 'Règles')}</div>${H1(tr('Rules Reference', 'Règles de référence'))}
     <p class="lede">${tr('The rules you look up at the table, free to read. When the Player Handbook of Terrae says something different, the Player Handbook wins.', 'Les règles que l\'on cherche pendant la partie, en lecture libre. Quand le Player Handbook de Terrae dit autre chose, c\'est lui qui a raison.')}</p>
     <div class="grid">${card('spells', tr('Spells', 'Sorts'), tr('Every spell, with the list of each class. Filter by class, level and school.', 'Tous les sorts, avec la liste de chaque classe. Filtres par classe, niveau et école.'), RU.spells.length + ' ' + tr('spells', 'sorts'))}
-    ${card('spellcasting', tr('Spellcasting', 'Lancer un sort'), tr('Spell slots, cantrips, rituals, components, concentration, areas of effect.', 'Emplacements, tours de magie, rituels, composantes, concentration, zones d\'effet.'), RU.casting.length + ' ' + tr('chapters', 'chapitres'))}
+    ${card('spellcasting', tr('Spellcasting', 'Lancer un sort'), tr('Spell slots, cantrips, rituals, components, concentration, areas of effect.', 'Emplacements, sorts mineurs, rituels, composantes, concentration, zones d\'effet.'), RU.casting.length + ' ' + tr('chapters', 'chapitres'))}
     ${card('combat', 'Combat', tr('Initiative, movement, actions, attacks, cover, damage, healing and death.', 'Initiative, déplacement, actions, attaques, abri, dégâts, soins et mort.'), RU.combat.length + ' ' + tr('chapters', 'chapitres'))}
     ${card('conditions', tr('Conditions', 'États'), tr('Blinded, Charmed, Grappled, Prone and the others, each in a few lines.', 'Aveuglé, Charmé, Agrippé, À terre et les autres, chacun en quelques lignes.'), RU.conditions.length + ' ' + tr('conditions', 'états'))}</div>
     <h2 class="orn"><span>${tr('Spell lists by class', 'Listes de sorts par classe')}</span></h2>
     <div class="agenav">${CASTERS.map(c => `<a href="#spells~${c.id.slice(6)}">${esc(nm(c))}</a>`).join('')}</div>${srd()}</div>`;
 }
-const spellBody = x => `<dl class="spm"><dt>${tr('Casting Time', 'Incantation')}</dt><dd>${esc(x.t)}</dd><dt>${tr('Range', 'Portée')}</dt><dd>${esc(x.r)}</dd><dt>${tr('Components', 'Composantes')}</dt><dd>${esc(x.v)}${x.m ? ` (${esc(x.m[0].toLowerCase() + x.m.slice(1))})` : ''}</dd><dt>${tr('Duration', 'Durée')}</dt><dd>${esc(x.d)}</dd><dt>${tr('Classes', 'Classes')}</dt><dd>${x.c.map(k => `<a href="#spells~${k}">${esc(clsName(k))}</a>`).join(', ')}</dd></dl>${md(x.x)}${x.h ? md('***At Higher Levels.*** ' + x.h) : ''}`;
+const spellBody = y => { const x = loc(y); return `<dl class="spm"><dt>${tr('Casting Time', 'Incantation')}</dt><dd>${esc(x.t)}</dd><dt>${tr('Range', 'Portée')}</dt><dd>${esc(x.r)}</dd><dt>${tr('Components', 'Composantes')}</dt><dd>${esc(x.v)}${x.m ? ` (${esc(x.m[0].toLowerCase() + x.m.slice(1))})` : ''}</dd><dt>${tr('Duration', 'Durée')}</dt><dd>${esc(x.d)}</dd><dt>${tr('Classes', 'Classes')}</dt><dd>${x.c.map(k => `<a href="#spells~${k}">${esc(clsName(k))}</a>`).join(', ')}</dd></dl>${md(x.x)}${x.h ? md(tr('***At Higher Levels.*** ', '***À plus haut niveau.*** ') + x.h) : ''}`; };
 const spellTag = x => `${lvl(x.l)} · ${school(x.s)}${x.q ? ' · ' + tr('ritual', 'rituel') : ''}${x.k ? ' · concentration' : ''}`;
 const SF = { q: '', l: '', s: '' };
 function spells(k) {
   const opt = (v, t, cur) => `<option value="${v}"${v === cur ? ' selected' : ''}>${t}</option>`;
   app.innerHTML = `<div class="wrap">${rcrumb(k ? `<a href="#spells">${tr('Spells', 'Sorts')}</a> › ${esc(clsName(k))}` : tr('Spells', 'Sorts'))}
     ${H1(k ? tr(`${esc(clsName(k))} Spells`, `Sorts : ${esc(clsName(k))}`) : tr('Spells', 'Sorts'))}
-    <p class="lede">${tr('Choose a class to see its spell list, then open a spell to read it.', 'Choisissez une classe pour voir sa liste, puis ouvrez un sort pour le lire.')}${enOnly()}</p>
+    <p class="lede">${tr('Choose a class to see its spell list, then open a spell to read it.', 'Choisissez une classe pour voir sa liste, puis ouvrez un sort pour le lire.')}</p>
     <div class="agenav" style="margin-bottom:0"><a href="#spells"${k ? '' : ' class="on" aria-current="page"'}>${tr('All', 'Toutes')}</a>${CASTERS.map(c => c.id.slice(6)).map(c => `<a href="#spells~${c}"${c === k ? ' class="on" aria-current="page"' : ''}>${esc(clsName(c))}</a>`).join('')}</div>
-    <div class="filters"><input id="sq" type="search" placeholder="${tr('Spell name…', 'Nom du sort (en anglais)…')}" aria-label="${tr('Spell name', 'Nom du sort')}" value="${esc(SF.q)}" autocomplete="off">
+    <div class="filters"><input id="sq" type="search" placeholder="${tr('Spell name…', 'Nom du sort…')}" aria-label="${tr('Spell name', 'Nom du sort')}" value="${esc(SF.q)}" autocomplete="off">
       <select id="sl" aria-label="${tr('Level', 'Niveau')}">${opt('', tr('All levels', 'Tous les niveaux'), SF.l)}${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(l => opt(String(l), lvl(l, 1), SF.l)).join('')}</select>
       <select id="ss" aria-label="${tr('School', 'École')}">${opt('', tr('All schools', 'Toutes les écoles'), SF.s)}${Object.keys(SCHOOLS).map(s => opt(s, school(s), SF.s)).join('')}</select></div>
     <p class="count" id="sc" role="status"></p><div id="sp"></div>
-    ${!k || k === 'warlock' ? `<h2 class="orn"><span>${tr('In the Player Handbook', 'Dans le Player Handbook')}</span></h2><p class="lede">${tr('Spells of Terrae, granted by a warlock patron:', 'Sorts propres à Terrae, accordés par un patron d\'occultiste :')}</p>${locked(RU.book.map(b => `${b[0]} · p. ${b[1]}`))}` : ''}${srd()}</div>`;
+    ${!k || k === 'warlock' ? `<h2 class="orn"><span>${tr('In the Player Handbook', 'Dans le Player Handbook')}</span></h2><p class="lede">${tr('Spells of Terrae, granted by a warlock patron:', 'Sorts propres à Terrae, accordés par un patron d\'occultiste :')}</p>${locked(RU.book.map((b, i) => `${tr(b[0], RF.book[i] + ' (' + b[0] + ')')} · p. ${b[1]}`))}` : ''}${srd()}</div>`;
   const draw = () => {
-    const v = norm(SF.q.trim()), l = RU.spells.filter(x => (!k || x.c.includes(k)) && (!SF.l || String(x.l) === SF.l) && (!SF.s || x.s === SF.s) && (!v || norm(x.n).includes(v)));
+    const v = norm(SF.q.trim()), l = RU.spells.map(loc).filter(x => (!k || x.c.includes(k)) && (!SF.l || String(x.l) === SF.l) && (!SF.s || x.s === SF.s) && (!v || norm(x.n + ' ' + (x.en || '')).includes(v))).sort((a, b) => a.n.localeCompare(b.n, LANG));
     $('#sc').textContent = l.length > 1 ? `${l.length} ${tr('spells', 'sorts')}` : l.length ? tr('1 spell', '1 sort') : tr('No spell matches these filters.', 'Aucun sort ne correspond à ces filtres.');
-    $('#sp').innerHTML = [...new Set(l.map(x => x.l))].sort().map(n => `<h2 class="lvl">${lvl(n, 1)}</h2>` + l.filter(x => x.l === n).map(x => `<details class="sp" data-s="spell-${x.id}"><summary><b>${esc(x.n)}</b><small>${school(x.s)}${x.q ? ' · ' + tr('ritual', 'rituel') : ''}${x.k ? ' · conc.' : ''}</small></summary></details>`).join('')).join('');
+    $('#sp').innerHTML = [...new Set(l.map(x => x.l))].sort().map(n => `<h2 class="lvl">${lvl(n, 1)}</h2>` + l.filter(x => x.l === n).map(x => `<details class="sp" data-s="spell-${x.id}"><summary><b>${esc(x.n)}${x.en && x.en !== x.n ? ` <em>${esc(x.en)}</em>` : ''}</b><small>${school(x.s)}${x.q ? ' · ' + tr('ritual', 'rituel') : ''}${x.k ? ' · conc.' : ''}</small></summary></details>`).join('')).join('');
   };
   $('#sp').addEventListener('toggle', e => { const d = e.target; if (d.open && !d.querySelector('.page')) d.insertAdjacentHTML('beforeend', `<div class="page">${spellBody(SPELL[d.dataset.s])}</div>`); }, true);
   $('#sq').oninput = e => { SF.q = e.target.value; draw(); };
@@ -641,7 +701,7 @@ function spells(k) {
   draw();
 }
 function spellPage(x) {
-  app.innerHTML = `<div class="wrap" style="max-width:936px">${rcrumb(`<a href="#spells">${tr('Spells', 'Sorts')}</a>`)}${H1(esc(x.n))}<p class="lede">${spellTag(x)}</p><div class="page">${spellBody(x)}</div>
+  app.innerHTML = `<div class="wrap" style="max-width:936px">${rcrumb(`<a href="#spells">${tr('Spells', 'Sorts')}</a>`)}${H1(esc(loc(x).n))}<p class="lede">${spellTag(x)}${LANG === 'fr' && loc(x).n !== x.n ? ` · ${esc(x.n)}` : ''}</p><div class="page">${spellBody(x)}</div>
     <div class="pn"><a class="btn" href="#spells">← ${tr('All spells', 'Tous les sorts')}</a></div>${srd()}</div>`;
 }
 function conditions() {
@@ -651,11 +711,11 @@ function conditions() {
     <div class="conds">${RU.conditions.map(c => `<div class="page" id="cond-${c.id}"><h2>${esc(nm(c))}${LANG === 'fr' && c.n[0] !== c.n[1] ? ` <small style="font-size:.7em">(${c.n[0]})</small>` : ''}</h2><ul>${c[LANG].map(t => `<li>${inl(t)}</li>`).join('')}</ul></div>`).join('')}</div>${srd()}</div>`;
   tocClicks();
 }
-const FRH = { 'The Order of Combat': 'Ordre du combat', 'Movement and Position': 'Déplacement et position', 'Actions in Combat': 'Actions en combat', 'Making an Attack': 'Faire une attaque', Cover: 'Abri', 'Damage and Healing': 'Dégâts et soins', 'Mounted Combat': 'Combat monté', 'Underwater Combat': 'Combat sous l\'eau', 'What Is a Spell?': 'Qu\'est-ce qu\'un sort ?', 'Casting a Spell': 'Lancer un sort' };
-function rulebook(list, title, lede) {
-  app.innerHTML = `<div class="wrap" style="max-width:936px">${rcrumb(title)}${H1(title)}<p class="lede">${lede}${enOnly()}</p>
-    <div class="toc">${list.map(([h], i) => `<button data-t="ru-${i}">${esc(tr(h, FRH[h]))}</button>`).join('')}</div>
-    <div class="page">${list.map(([h, t], i) => `<h2 id="ru-${i}">${esc(tr(h, FRH[h]))}</h2>${h === 'Mounted Combat' ? `<p><i>${tr('Mounts, riding and taming have their own rules in the Player Handbook, p. 304 to 306.', 'Les montures, l\'équitation et le dressage ont leurs propres règles dans le Player Handbook, p. 304 à 306.')}</i></p>` : ''}${md(t)}`).join('')}</div>${srd()}</div>`;
+function rulebook(key, title, lede) {
+  const list = (LANG === 'fr' ? RF : RU)[key];
+  app.innerHTML = `<div class="wrap" style="max-width:936px">${rcrumb(title)}${H1(title)}<p class="lede">${lede}</p>
+    <div class="toc">${list.map(([h], i) => `<button data-t="ru-${i}">${esc(h)}</button>`).join('')}</div>
+    <div class="page">${list.map(([h, t], i) => `<h2 id="ru-${i}">${esc(h)}</h2>${/^(Mounted Combat|Combat monté)$/.test(h) ? `<p><i>${tr('Mounts, riding and taming have their own rules in Terrae:', 'Les montures, l\'équitation et le dressage ont leurs propres règles dans Terrae :')} <a href="#equip-mounts">${tr('Mounts and Riding', 'Montures et équitation')}</a>.</i></p>` : ''}${md(t)}`).join('')}</div>${srd()}</div>`;
   tocClicks();
 }
 
@@ -684,8 +744,8 @@ function age(n, ev) {
 function route() {
   viewers.forEach(v => v.destroy()); viewers = [];
   const id = decodeURIComponent(location.hash.slice(1)) || 'world';
-  const race = PL.races.find(x => x.id === id), [cid, sub] = id.split('~'), cls = PL.classes.find(x => x.id === cid);
-  const tab = /^(history|age-)/.test(id) ? 'history' : id === 'players' || race || cls ? 'players' : id === 'planes' ? 'planes' : /^(rules|spells|spellcasting|combat|conditions|cond-.*)$/.test(id.split('~')[0]) || SPELL[id] ? 'rules' : 'world';
+  const race = PL.races.find(x => x.id === id), [cid, sub] = id.split('~'), cls = PL.classes.find(x => x.id === cid), eqs = EQ.sections.find(x => 'equip-' + x.id === cid);
+  const tab = /^(history|age-)/.test(id) ? 'history' : id === 'players' || race || cls || eqs ? 'players' : id === 'planes' ? 'planes' : /^(rules|spells|spellcasting|combat|conditions|cond-.*)$/.test(id.split('~')[0]) || SPELL[id] ? 'rules' : 'world';
   document.querySelectorAll('#nav a').forEach(a => { a.classList.toggle('on', a.dataset.id === tab); });
   const ag = id.match(/^age-([1-5])(?:-(\d+))?$/);
   if (C[id]) { continent(C[id]); document.title = C[id].n + ' · Terrae'; }
@@ -693,11 +753,12 @@ function route() {
   else if (id === 'planes') { planes(); document.title = tr('The Great Tapestry', 'La Grande Tapisserie') + ' · Terrae'; }
   else if (id === 'rules') { rules(); document.title = tr('Rules', 'Règles') + ' · Terrae'; }
   else if (id === 'spells' || cid === 'spells') { const k = CASTERS.some(c => c.id === 'class-' + sub) ? sub : ''; spells(k); document.title = (k ? clsName(k) + ' · ' : '') + tr('Spells', 'Sorts') + ' · Terrae'; }
-  else if (SPELL[id]) { spellPage(SPELL[id]); document.title = SPELL[id].n + ' · Terrae'; }
+  else if (SPELL[id]) { spellPage(SPELL[id]); document.title = loc(SPELL[id]).n + ' · Terrae'; }
   else if (id === 'conditions' || /^cond-/.test(id)) { conditions(); document.title = tr('Conditions', 'États') + ' · Terrae'; }
-  else if (id === 'combat') { rulebook(RU.combat, 'Combat', tr('How a fight runs, from the first Initiative roll to the last blow.', 'Le déroulement d\'un combat, du premier jet d\'initiative au dernier coup.')); document.title = 'Combat · Terrae'; }
-  else if (id === 'spellcasting') { rulebook(RU.casting, tr('Spellcasting', 'Lancer un sort'), tr('How magic works, whatever your class.', 'Le fonctionnement de la magie, quelle que soit votre classe.')); document.title = tr('Spellcasting', 'Lancer un sort') + ' · Terrae'; }
+  else if (id === 'combat') { rulebook('combat', 'Combat', tr('How a fight runs, from the first Initiative roll to the last blow.', 'Le déroulement d\'un combat, du premier jet d\'initiative au dernier coup.')); document.title = 'Combat · Terrae'; }
+  else if (id === 'spellcasting') { rulebook('casting', tr('Spellcasting', 'Lancer un sort'), tr('How magic works, whatever your class.', 'Le fonctionnement de la magie, quelle que soit votre classe.')); document.title = tr('Spellcasting', 'Lancer un sort') + ' · Terrae'; }
   else if (id === 'players') { players(); document.title = tr('Players', 'Joueurs') + ' · Terrae'; }
+  else if (eqs) { equip(eqs, sub); document.title = nm(eqs) + ' · Terrae'; }
   else if (race) { racePage(race); document.title = nm(race) + ' · Terrae'; }
   else if (cls) { classPage(cls); document.title = nm(cls) + ' · Terrae'; }
   else if (id === 'history') { chronicle(); document.title = tr('History', 'Histoire') + ' · Terrae'; }
@@ -705,6 +766,7 @@ function route() {
   else { world(); document.title = 'World of Terrae'; }
   window.scrollTo(0, 0); $('#res').style.display = 'none';
   if (cls && sub && $('#sub-' + (+sub))) $('#sub-' + (+sub)).scrollIntoView();
+  if (eqs && sub && document.getElementById('it-' + sub)) document.getElementById('it-' + sub).scrollIntoView({ block: 'center' });
   if (/^cond-/.test(id) && document.getElementById(id)) document.getElementById(id).scrollIntoView();
   const hit = $('.tl .hit'); if (hit) hit.scrollIntoView({ block: 'center' });
 }
@@ -717,15 +779,16 @@ function index() {
   D.regions.forEach(r => {
     const A = ATLAS[r.id], where = tr('Place in ', 'Lieu : ') + sn(r);
     idx.push({ t: r.n, s: C[r.c].n + ' · ' + r.realm, h: r.id, k: [r.n, ENR[r.id].n, r.rul, r.cap, r.al, r.s].join(' ') + (A ? ' ' + A.sections.map(x => x[1].join(' ')).join(' ') + ' ' + A.stats.map(x => x[1]).join(' ') : '') });
-    if (A) A.features.forEach(([, subs]) => subs.forEach(([, items]) => items.forEach(([n, d]) => idx.push({ t: n, s: where, h: r.id, k: n + ' ' + d }))));
-    else r.p.forEach(([n, s]) => idx.push({ t: n, s: where, h: r.id, k: n + ' ' + s }));
+    if (A) A.features.forEach(([, subs]) => subs.forEach(([, items]) => items.forEach(([n, d]) => idx.push({ t: n, s: (LANG === 'fr' && PFR[plain(n)] ? PFR[plain(n)] + ' · ' : '') + where, h: r.id, k: n + ' ' + (LANG === 'fr' && PFR[plain(n)] || '') + ' ' + d }))));
+    else r.p.forEach(([n, s]) => idx.push({ t: n, s: (LANG === 'fr' && PFR[plain(n)] ? PFR[plain(n)] + ' · ' : '') + where, h: r.id, k: n + ' ' + (LANG === 'fr' && PFR[plain(n)] || '') + ' ' + s }));
   });
   HIST.ages.forEach((a, i) => a.ev.forEach((e, j) => idx.push({ t: e[LANG][1], s: ageName(a) + ' · ' + e[LANG][0], h: `age-${i + 1}-${j}`, k: e[LANG].join(' ') })));
   PL.races.forEach(x => x.id && idx.push({ t: nm(x), s: tr('Race', 'Race'), h: x.id, k: x.n.join(' ') + ' ' + x[LANG].map(y => y[0] + ' ' + y[1].join(' ')).join(' ') }));
   PL.classes.forEach(x => { idx.push({ t: nm(x), s: tr('Class', 'Classe'), h: x.id, k: x.n.join(' ') + ' ' + x.d[LX()] }); x.subs.forEach((b, i) => idx.push({ t: tr(b[0], b[2]), s: tr('Subclass · ', 'Sous-classe · ') + nm(x), h: x.id + '~' + i, k: b.join(' ') })); });
   [['spells', 'Spells', 'Sorts'], ['spellcasting', 'Spellcasting', 'Lancer un sort'], ['combat', 'Combat', 'Combat'], ['conditions', 'Conditions', 'États']].forEach(([h, e, f]) => idx.push({ t: tr(e, f), s: tr('Rules', 'Règles'), h, k: e + ' ' + f }));
   RU.conditions.forEach(c => idx.push({ t: nm(c), s: tr('Condition', 'État'), h: 'cond-' + c.id, k: c.n.join(' ') }));
-  RU.spells.forEach(x => idx.push({ t: x.n, s: tr('Spell · ', 'Sort · ') + spellTag(x), h: 'spell-' + x.id, k: x.n }));
+  RU.spells.map(loc).forEach(x => idx.push({ t: x.n, s: tr('Spell · ', 'Sort · ') + spellTag(x), h: 'spell-' + x.id, k: x.n + ' ' + (x.en || '') }));
+  EQ.sections.forEach(e => { idx.push({ t: nm(e), s: tr('Equipment', 'Équipement'), h: 'equip-' + e.id, k: e.n.join(' ') }); e.b.forEach(b => (b.rows || []).forEach(r => idx.push({ t: nm(r), s: tr('Equipment · ', 'Équipement · ') + b.h[LX()], h: `equip-${e.id}~${slug(r.n[0])}`, k: r.n.join(' ') }))); });
   D.planes.forEach(p => idx.push({ t: p.n, s: p.g, h: 'planes', k: p.n + ' ' + p.s }));
 }
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');

@@ -2276,73 +2276,121 @@ window.TERRAE_PLAYERS = {
      "Path of the Berserker",
      "For some barbarians, rage is a means to an end, that end being violence. The Path of the Berserker is a path of untrammeled fury, with blood. As you enter the berserker’s rage, you thrill in the chaos of battle, heedless of your own health or well-being.",
      "Voie du Berserker",
-     "Pour certains barbares, la rage est un moyen, et la fin est la violence. La Voie du Berserker est une voie de fureur sans entraves, baignée de sang. Quand la rage du berserker vous prend, vous exultez dans le chaos de la bataille, sans souci de votre santé ni de votre vie."
+     "Pour certains barbares, la rage est un moyen, et la fin est la violence. La Voie du Berserker est une voie de fureur sans entraves, baignée de sang. Quand la rage du berserker vous prend, vous exultez dans le chaos de la bataille, sans souci de votre santé ni de votre vie.",
+     [
+      760,
+      507
+     ]
     ],
     [
      "Path of the Drunken Brawler",
      "In the mead halls of Nordheim and the dockside taverns of Galakos, some barbarians never learned to fight on a battlefield. They learned between overturned tables, broken stools, and shattered tankards. Many of them swear by Bacco, the God of Revelry, and claim that a good brawl is the purest form of worship. When their rage takes hold, anything within reach becomes a weapon, and nothing short of a knockout will keep them down.",
      "Voie du Bagarreur ivre",
-     "Dans les salles à hydromel de Nordheim et les tavernes portuaires de Galakos, certains barbares n'ont jamais appris à se battre sur un champ de bataille. Ils ont appris entre les tables renversées, les tabourets brisés et les chopes en éclats. Beaucoup ne jurent que par Bacco, dieu de la Fête, et affirment qu'une bonne bagarre est la forme la plus pure du culte. Quand la rage les prend, tout ce qui leur tombe sous la main devient une arme, et rien, sinon un K.-O., ne les garde à terre."
+     "Dans les salles à hydromel de Nordheim et les tavernes portuaires de Galakos, certains barbares n'ont jamais appris à se battre sur un champ de bataille. Ils ont appris entre les tables renversées, les tabourets brisés et les chopes en éclats. Beaucoup ne jurent que par Bacco, dieu de la Fête, et affirment qu'une bonne bagarre est la forme la plus pure du culte. Quand la rage les prend, tout ce qui leur tombe sous la main devient une arme, et rien, sinon un K.-O., ne les garde à terre.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Path of the Chosen Blade",
      "Some barbarians do not seek gold or conquest, only worthy opponents. They wander from one challenge to the next until a god takes notice. Marah, the God of War, Wakbar, the God of Courage, and Valir, the God of Vengeance are said to choose such warriors more often than any other deity. Once chosen, the barbarian is never alone in battle: a divine weapon answers their fury, and their patron watches every fight they wage.",
      "Voie de la Lame élue",
-     "Certains barbares ne cherchent ni l'or ni la conquête, seulement des adversaires à leur mesure. Ils vont de défi en défi jusqu'à ce qu'un dieu les remarque. Marah, dieu de la Guerre, Wakbar, dieu du Courage, et Valir, dieu de la Vengeance, choisiraient ces guerriers plus souvent que toute autre divinité. Une fois élu, le barbare n'est plus jamais vraiment seul au combat : une arme divine répond à sa fureur, et son patron observe chacune de ses batailles."
+     "Certains barbares ne cherchent ni l'or ni la conquête, seulement des adversaires à leur mesure. Ils vont de défi en défi jusqu'à ce qu'un dieu les remarque. Marah, dieu de la Guerre, Wakbar, dieu du Courage, et Valir, dieu de la Vengeance, choisiraient ces guerriers plus souvent que toute autre divinité. Une fois élu, le barbare n'est plus jamais vraiment seul au combat : une arme divine répond à sa fureur, et son patron observe chacune de ses batailles.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Path of the Cruel Rider",
      "Most barbarians charge into battle on foot. Cruel Riders bring a beast with them. Many learn their craft among the horse clans of Khojin or the warg packs of the Howling Steppes, and share their rage with their mount until both fight as one.",
      "Voie du Cavalier cruel",
-     "La plupart des barbares chargent à pied. Les Cavaliers cruels, eux, amènent une bête au combat. Beaucoup apprennent leur art parmi les clans de cavaliers de Khojin ou les meutes de wargs des Howling Steppes, et partagent leur rage avec leur monture jusqu'à ne plus faire qu'un avec elle."
+     "La plupart des barbares chargent à pied. Les Cavaliers cruels, eux, amènent une bête au combat. Beaucoup apprennent leur art parmi les clans de cavaliers de Khojin ou les meutes de wargs des Howling Steppes, et partagent leur rage avec leur monture jusqu'à ne plus faire qu'un avec elle.",
+     [
+      760,
+      666
+     ]
     ],
     [
      "Path of the Hellborn",
      "Hellborn barbarians carry a spark of the Outer Plane of Hell in their veins. Some descend from hellions or from mortals who bargained with an archdevil. Others were simply born under a burning sky, close to a rift where the fires of Asmodeus's domain seeped into the Material Plane. Whatever its origin, their rage is a furnace. Fighting beside one is a gamble: their fury may shield their companions, or it may burn everything around them.",
      "Voie de l'Enfant de l'Enfer",
-     "Ces barbares portent dans leurs veines une étincelle du Plan Extérieur de l'Enfer. Certains descendent de hellions ou de mortels qui marchandèrent avec un archidiable. D'autres sont simplement nés sous un ciel en feu, près d'une faille par où les flammes du domaine d'Asmodeus s'infiltraient dans le Plan Matériel. Quelle que soit son origine, leur rage est une fournaise. Se battre à leurs côtés est un pari : leur fureur peut protéger leurs compagnons, ou brûler tout ce qui les entoure."
+     "Ces barbares portent dans leurs veines une étincelle du Plan Extérieur de l'Enfer. Certains descendent de hellions ou de mortels qui marchandèrent avec un archidiable. D'autres sont simplement nés sous un ciel en feu, près d'une faille par où les flammes du domaine d'Asmodeus s'infiltraient dans le Plan Matériel. Quelle que soit son origine, leur rage est une fournaise. Se battre à leurs côtés est un pari : leur fureur peut protéger leurs compagnons, ou brûler tout ce qui les entoure.",
+     [
+      760,
+      392
+     ]
     ],
     [
      "Path of the Immortal",
      "Every soul of the Material Plane passes before Nepthys, the Goddess of the Deceased, to be judged on her gray throne in the Ethereal Plane. A rare few are turned away. Whether their spirit is bound by an ancient curse, an unfinished oath, or a debt owed to a forgotten power, these warriors return each time death claims them. They stop aging, their wounds close a little faster, and their rage grows heavier and more stubborn with every fall. Those who follow this path are known simply as the Immortals.",
      "Voie de l'Immortel",
-     "Toute âme du Plan Matériel passe devant Nepthys, déesse des Défunts, pour être jugée au pied de son trône gris, dans le Plan Éthéré. Quelques rares âmes sont refusées. Que leur esprit soit lié par une ancienne malédiction, un serment inachevé ou une dette envers une puissance oubliée, ces guerriers reviennent chaque fois que la mort les réclame. Ils cessent de vieillir, leurs blessures se referment un peu plus vite, et leur rage se fait plus lourde et plus obstinée à chaque chute. Ceux qui suivent cette voie sont simplement appelés les Immortels."
+     "Toute âme du Plan Matériel passe devant Nepthys, déesse des Défunts, pour être jugée au pied de son trône gris, dans le Plan Éthéré. Quelques rares âmes sont refusées. Que leur esprit soit lié par une ancienne malédiction, un serment inachevé ou une dette envers une puissance oubliée, ces guerriers reviennent chaque fois que la mort les réclame. Ils cessent de vieillir, leurs blessures se referment un peu plus vite, et leur rage se fait plus lourde et plus obstinée à chaque chute. Ceux qui suivent cette voie sont simplement appelés les Immortels.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Path of the Inner Beast",
      "The first Inner Beasts were made, not born. In the hidden laboratories of Velstrad, blood-alchemists serving the vampire lords of Druzia mixed vampiric blood with necromantic tinctures and injected the result into captive warriors. Most died. The survivors became living weapons that heal by feeding on their fallen enemies and can harden their own blood into claws and spikes. Some escaped their masters, and their gift, or curse, has since been passed on in secret.",
      "Voie de la Bête intérieure",
-     "Les premières Bêtes intérieures ne sont pas nées, on les a fabriquées. Dans les laboratoires cachés de Velstrad, des alchimistes du sang au service des seigneurs vampires de Druzia mêlèrent du sang de vampire à des teintures nécromantiques et l'injectèrent à des guerriers captifs. La plupart moururent. Les survivants devinrent des armes vivantes, qui guérissent en se nourrissant de leurs ennemis tombés et durcissent leur propre sang en griffes et en pointes. Certains échappèrent à leurs maîtres, et leur don, ou leur malédiction, se transmet depuis en secret."
+     "Les premières Bêtes intérieures ne sont pas nées, on les a fabriquées. Dans les laboratoires cachés de Velstrad, des alchimistes du sang au service des seigneurs vampires de Druzia mêlèrent du sang de vampire à des teintures nécromantiques et l'injectèrent à des guerriers captifs. La plupart moururent. Les survivants devinrent des armes vivantes, qui guérissent en se nourrissant de leurs ennemis tombés et durcissent leur propre sang en griffes et en pointes. Certains échappèrent à leurs maîtres, et leur don, ou leur malédiction, se transmet depuis en secret.",
+     [
+      760,
+      501
+     ]
     ],
     [
      "Path of the Primal Warrior",
      "Beyond the last villages of Chenariel and across the Howling Steppes of Turmin, nature offers no mercy. Those who survive there learn to be cunning, patient, and above all hard to kill. The Primal Warriors embody that struggle. Their rage is not mere anger but a raw refusal to die, a will to cling to one more breath and turn the fight around. Many of them honor Kernunnos, the God of Nature, as the great guardian of the wild who tests the strong.",
      "Voie du Guerrier primitif",
-     "Au-delà des derniers villages de Chenariel et à travers les Howling Steppes de Turmin, la nature n'offre aucune pitié. Ceux qui y survivent apprennent à être rusés, patients et surtout difficiles à tuer. Les Guerriers primitifs incarnent cette lutte. Leur rage n'est pas une simple colère, mais un refus brut de mourir, la volonté de s'accrocher à un souffle de plus et de renverser le combat. Beaucoup honorent Kernunnos, dieu de la Nature, comme le grand gardien des terres sauvages qui met les forts à l'épreuve."
+     "Au-delà des derniers villages de Chenariel et à travers les Howling Steppes de Turmin, la nature n'offre aucune pitié. Ceux qui y survivent apprennent à être rusés, patients et surtout difficiles à tuer. Les Guerriers primitifs incarnent cette lutte. Leur rage n'est pas une simple colère, mais un refus brut de mourir, la volonté de s'accrocher à un souffle de plus et de renverser le combat. Beaucoup honorent Kernunnos, dieu de la Nature, comme le grand gardien des terres sauvages qui met les forts à l'épreuve.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Path of the Shaman",
      "In the old forests of Chenariel, the spirits of the land sometimes call upon a warrior instead of a druid. Those who answer become shamans: fighters who carry the voice of the wild into battle and weave its magic through their rage. Their people may honor them as healers and seers, or fear them for the power they wield, but none can deny that the spirits walk beside them.",
      "Voie du Chaman",
-     "Dans les vieilles forêts de Chenariel, les esprits de la terre appellent parfois un guerrier plutôt qu'un druide. Ceux qui répondent deviennent chamans : des combattants qui portent la voix du monde sauvage dans la bataille et tissent sa magie dans leur rage. Les leurs les honorent comme guérisseurs et voyants, ou les craignent pour leur pouvoir, mais nul ne peut nier que les esprits marchent à leurs côtés."
+     "Dans les vieilles forêts de Chenariel, les esprits de la terre appellent parfois un guerrier plutôt qu'un druide. Ceux qui répondent deviennent chamans : des combattants qui portent la voix du monde sauvage dans la bataille et tissent sa magie dans leur rage. Les leurs les honorent comme guérisseurs et voyants, ou les craignent pour leur pouvoir, mais nul ne peut nier que les esprits marchent à leurs côtés.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Path of the Skald",
      "In the longhouses of Carelia and Borea, the skalds keep the memory of the clans alive. They are warrior-poets who sing the sagas of past heroes and compose new ones from the battles they fight themselves. They honor Wodan, the Prophet God, who is said to have given the first song to mortals. Unlike bards, skalds shun spellcasting. Their power comes from the rhythm of their chants and the strength of their arms, and a single skald can lift a warband's spirits or break an enemy's nerve.",
      "Voie du Scalde",
-     "Dans les longues maisons de Carelia et de Borea, les scaldes gardent vivante la mémoire des clans. Ces poètes guerriers chantent les sagas des héros passés et en composent de nouvelles sur les batailles qu'ils livrent eux-mêmes. Ils honorent Wodan, le Dieu Prophète, qui aurait donné le premier chant aux mortels. Contrairement aux bardes, les scaldes fuient les sorts. Leur pouvoir vient du rythme de leurs chants et de la force de leurs bras, et un seul scalde peut relever le moral d'une bande de guerre ou briser celui de l'ennemi."
+     "Dans les longues maisons de Carelia et de Borea, les scaldes gardent vivante la mémoire des clans. Ces poètes guerriers chantent les sagas des héros passés et en composent de nouvelles sur les batailles qu'ils livrent eux-mêmes. Ils honorent Wodan, le Dieu Prophète, qui aurait donné le premier chant aux mortels. Contrairement aux bardes, les scaldes fuient les sorts. Leur pouvoir vient du rythme de leurs chants et de la force de leurs bras, et un seul scalde peut relever le moral d'une bande de guerre ou briser celui de l'ennemi.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Path of the Titan Slayer",
      "Giants, dragons, and great monstrosities roam the world, crushing all that stands in their path. Most warriors flee at the sight of them. Titan slayers run toward them. Ever since the War of the North, when the jotuns of Teclos swept across the lands of men and dwarves, some clans have trained their warriors for one purpose: to bring down the colossi. Some take this path out of pride, others to protect their villages, and others still because it is the oldest tradition of their people.",
      "Voie du Tueur de titans",
-     "Géants, dragons et grands monstres parcourent le monde et écrasent tout sur leur passage. La plupart des guerriers fuient à leur vue. Les Tueurs de titans courent vers eux. Depuis la Guerre du Nord, quand les jotuns de Teclos déferlèrent sur les terres des hommes et des nains, certains clans forment leurs guerriers dans un seul but : abattre les colosses. Certains choisissent cette voie par orgueil, d'autres pour protéger leur village, d'autres encore parce que c'est la plus vieille tradition de leur peuple."
+     "Géants, dragons et grands monstres parcourent le monde et écrasent tout sur leur passage. La plupart des guerriers fuient à leur vue. Les Tueurs de titans courent vers eux. Depuis la Guerre du Nord, quand les jotuns de Teclos déferlèrent sur les terres des hommes et des nains, certains clans forment leurs guerriers dans un seul but : abattre les colosses. Certains choisissent cette voie par orgueil, d'autres pour protéger leur village, d'autres encore parce que c'est la plus vieille tradition de leur peuple.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Path of the Warlord",
      "Among the orc warbands of Grom'dol and the clans of the north, some barbarians are followed not because they are the strongest, but because others would die for them. These warlords carry the weight of their companions on their shoulders. Their roar turns fear into courage, and their recklessness becomes contagious. Many orcs say that Krom himself speaks through the voice of a true warlord.",
      "Voie du Seigneur de guerre",
-     "Parmi les bandes orques de Grom'dol et les clans du nord, on suit certains barbares non parce qu'ils sont les plus forts, mais parce que d'autres mourraient pour eux. Ces seigneurs de guerre portent sur leurs épaules le poids de leurs compagnons. Leur rugissement change la peur en courage, et leur témérité devient contagieuse. Beaucoup d'orcs disent que Krom lui-même parle par la voix d'un vrai seigneur de guerre."
+     "Parmi les bandes orques de Grom'dol et les clans du nord, on suit certains barbares non parce qu'ils sont les plus forts, mais parce que d'autres mourraient pour eux. Ces seigneurs de guerre portent sur leurs épaules le poids de leurs compagnons. Leur rugissement change la peur en courage, et leur témérité devient contagieuse. Beaucoup d'orcs disent que Krom lui-même parle par la voix d'un vrai seigneur de guerre.",
+     [
+      760,
+      760
+     ]
     ]
    ],
    "rest": []
@@ -2367,73 +2415,121 @@ window.TERRAE_PLAYERS = {
      "College of the Acrobat",
      "In the great arenas of Argos and the traveling circuses of Provent, the College of the Acrobat trains performers who speak through their bodies. Their art is the leap, the spin, and the impossible landing. They believe that a perfectly executed movement carries as much magic as any song, and their spells flow from dance and tumbling rather than from words.",
      "Collège de l'Acrobate",
-     "Dans les grandes arènes d'Argos et les cirques itinérants de Provent, le collège de l'Acrobate forme des artistes qui parlent avec leur corps. Leur art est le saut, la vrille et la réception impossible. Ils croient qu'un geste parfait porte autant de magie qu'une chanson, et leurs sorts naissent de la danse et de la voltige plutôt que des mots."
+     "Dans les grandes arènes d'Argos et les cirques itinérants de Provent, le collège de l'Acrobate forme des artistes qui parlent avec leur corps. Leur art est le saut, la vrille et la réception impossible. Ils croient qu'un geste parfait porte autant de magie qu'une chanson, et leurs sorts naissent de la danse et de la voltige plutôt que des mots.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "College of the Beast Tamer",
      "Bards of the College of the Beast Tamer learned their craft from the herders of the Howling Steppes and the druids of Chenariel. They know that the wild has its own music, and that a well-chosen melody can calm a bear or call a pack to battle. Many of them honor Dassus, the God of the Hunt, whose roar is said to be the first song beasts ever answered.",
      "Collège du Dompteur",
-     "Les bardes du collège du Dompteur ont appris leur art auprès des éleveurs des Howling Steppes et des druides de Chenariel. Ils savent que le monde sauvage a sa propre musique, et qu'une mélodie bien choisie peut calmer un ours ou appeler une meute au combat. Beaucoup honorent Dassus, dieu de la Chasse, dont le rugissement serait le premier chant auquel les bêtes aient répondu."
+     "Les bardes du collège du Dompteur ont appris leur art auprès des éleveurs des Howling Steppes et des druides de Chenariel. Ils savent que le monde sauvage a sa propre musique, et qu'une mélodie bien choisie peut calmer un ours ou appeler une meute au combat. Beaucoup honorent Dassus, dieu de la Chasse, dont le rugissement serait le premier chant auquel les bêtes aient répondu.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "College of the Courtesan",
      "In the glittering courts of Khalor and the salons of Salom, courtesans are far more than companions. The College of the Courtesan teaches charm as a weapon and conversation as a duel. Its members study desire, ambition, and fear, and learn to read a room as easily as a page of music. Sheya, the Goddess of Arts, is their patron, and they say she smiles on every secret traded over a glass of wine.",
      "Collège de la Courtisane",
-     "Dans les cours étincelantes de Khalor et les salons de Salom, les courtisanes sont bien plus que des compagnes. Leur collège enseigne le charme comme une arme et la conversation comme un duel. Ses membres étudient le désir, l'ambition et la peur, et apprennent à lire une salle aussi aisément qu'une partition. Sheya, déesse des Arts, est leur patronne, et l'on dit qu'elle sourit à chaque secret échangé autour d'un verre de vin."
+     "Dans les cours étincelantes de Khalor et les salons de Salom, les courtisanes sont bien plus que des compagnes. Leur collège enseigne le charme comme une arme et la conversation comme un duel. Ses membres étudient le désir, l'ambition et la peur, et apprennent à lire une salle aussi aisément qu'une partition. Sheya, déesse des Arts, est leur patronne, et l'on dit qu'elle sourit à chaque secret échangé autour d'un verre de vin.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "College of the Cursed Artist",
      "Some artists create from joy. The bards of the College of the Cursed Artist create from pain. They channel grief, madness, and loss into haunting works, and many believe their gift is a curse laid upon them by Yeccan, the God of Insanity. Their performances are beautiful and terrible, and those who witness them are rarely the same afterward.",
      "Collège de l'Artiste maudit",
-     "Certains artistes créent dans la joie. Les bardes du collège de l'Artiste maudit créent dans la douleur. Ils changent le deuil, la folie et la perte en œuvres obsédantes, et beaucoup croient que leur don est une malédiction de Yeccan, dieu de la Folie. Leurs représentations sont belles et terribles, et ceux qui y assistent en ressortent rarement inchangés."
+     "Certains artistes créent dans la joie. Les bardes du collège de l'Artiste maudit créent dans la douleur. Ils changent le deuil, la folie et la perte en œuvres obsédantes, et beaucoup croient que leur don est une malédiction de Yeccan, dieu de la Folie. Leurs représentations sont belles et terribles, et ceux qui y assistent en ressortent rarement inchangés.",
+     [
+      512,
+      860
+     ]
     ],
     [
      "College of the Dervish",
      "In the burning sands of Nasria, the dervishes of the desert turn their dances into deadly blade work. Their performances are spinning storms of silk and steel that mesmerize crowds and enemies alike. A dervish fights without armor, trusting grace and rhythm to turn aside every blow.",
      "Collège du Derviche",
-     "Dans les sables brûlants de Nasria, les derviches du désert changent leurs danses en jeux de lames mortels. Leurs représentations sont des tempêtes tournoyantes de soie et d'acier, qui hypnotisent la foule autant que l'ennemi. Un derviche combat sans armure et se fie à la grâce et au rythme pour détourner chaque coup."
+     "Dans les sables brûlants de Nasria, les derviches du désert changent leurs danses en jeux de lames mortels. Leurs représentations sont des tempêtes tournoyantes de soie et d'acier, qui hypnotisent la foule autant que l'ennemi. Un derviche combat sans armure et se fie à la grâce et au rythme pour détourner chaque coup.",
+     [
+      760,
+      492
+     ]
     ],
     [
      "College of the Diplomat",
      "The College of the Diplomat was founded in Salom, where the League of Galakos has always preferred a well-written treaty to a costly war. Its bards are envoys and negotiators who travel between courts, carrying letters, bargains, and the words that can end a conflict before the first arrow flies. Wherever they go, they speak for a realm, a guild, or a temple, and they know exactly how far that protection reaches.",
      "Collège du Diplomate",
-     "Le collège du Diplomate fut fondé à Salom, où la Ligue de Galakos a toujours préféré un traité bien écrit à une guerre coûteuse. Ses bardes sont des envoyés et des négociateurs qui voyagent de cour en cour, porteurs de lettres, de marchés et des mots qui peuvent mettre fin à un conflit avant la première flèche. Où qu'ils aillent, ils parlent au nom d'un royaume, d'une guilde ou d'un temple, et savent exactement jusqu'où s'étend cette protection."
+     "Le collège du Diplomate fut fondé à Salom, où la Ligue de Galakos a toujours préféré un traité bien écrit à une guerre coûteuse. Ses bardes sont des envoyés et des négociateurs qui voyagent de cour en cour, porteurs de lettres, de marchés et des mots qui peuvent mettre fin à un conflit avant la première flèche. Où qu'ils aillent, ils parlent au nom d'un royaume, d'une guilde ou d'un temple, et savent exactement jusqu'où s'étend cette protection.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "College of the Hedonist",
      "Followers of Yeshar, the God of Love, founded the College of the Hedonist to celebrate joy as a sacred gift. To them, music is freedom, laughter is prayer, and a feast shared with strangers is the surest path to peace. Their gatherings are joyful festivals, but beneath the wine and dancing lies true wisdom: these bards know how to soothe anger, ease grief, and heal wounds no blade can see.",
      "Collège de l'Hédoniste",
-     "Des fidèles de Yeshar, dieu de l'Amour, fondèrent le collège de l'Hédoniste pour célébrer la joie comme un don sacré. Pour eux, la musique est liberté, le rire est prière, et un festin partagé avec des inconnus est le plus sûr chemin vers la paix. Leurs réunions sont de joyeuses fêtes, mais sous le vin et la danse se cache une vraie sagesse : ces bardes savent apaiser la colère, adoucir le deuil et guérir des blessures qu'aucune lame ne laisse voir."
+     "Des fidèles de Yeshar, dieu de l'Amour, fondèrent le collège de l'Hédoniste pour célébrer la joie comme un don sacré. Pour eux, la musique est liberté, le rire est prière, et un festin partagé avec des inconnus est le plus sûr chemin vers la paix. Leurs réunions sont de joyeuses fêtes, mais sous le vin et la danse se cache une vraie sagesse : ces bardes savent apaiser la colère, adoucir le deuil et guérir des blessures qu'aucune lame ne laisse voir.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "College of the Jester",
      "Every court has its fool, and every fool knows more than the king believes. The College of the Jester trains wits, tumblers, and satirists whose laughter hides sharp minds. They mock the proud, expose the wicked, and turn battles into farces. Many of them pray to Kissah, the God of Luck, before every performance, for a joke, like a dice roll, can always go wrong.",
      "Collège du Bouffon",
-     "Chaque cour a son fou, et chaque fou en sait plus que le roi ne le croit. Le collège du Bouffon forme des beaux esprits, des acrobates et des satiristes dont le rire cache une intelligence vive. Ils se moquent des orgueilleux, démasquent les méchants et changent les batailles en farces. Beaucoup prient Kissah, dieu de la Chance, avant chaque représentation, car une plaisanterie, comme un coup de dés, peut toujours mal tourner."
+     "Chaque cour a son fou, et chaque fou en sait plus que le roi ne le croit. Le collège du Bouffon forme des beaux esprits, des acrobates et des satiristes dont le rire cache une intelligence vive. Ils se moquent des orgueilleux, démasquent les méchants et changent les batailles en farces. Beaucoup prient Kissah, dieu de la Chance, avant chaque représentation, car une plaisanterie, comme un coup de dés, peut toujours mal tourner.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "College of the Lore Keeper",
      "The College of the Lore Keeper gathers scholars and storytellers devoted to preserving the history of Terrae, from the Age of Chaos to the present day. Its bards collect forgotten songs, decipher ancient tablets, and retell the deeds of the dragons, the elves, and the first kings of men. To them, a story forgotten is a world lost, and every tale they tell keeps the past alive.",
      "Collège du Gardien du savoir",
-     "Le collège du Gardien du savoir réunit érudits et conteurs voués à préserver l'histoire de Terrae, de l'Âge du Chaos à nos jours. Ses bardes recueillent les chants oubliés, déchiffrent les tablettes anciennes et racontent les exploits des dragons, des elfes et des premiers rois des hommes. Pour eux, une histoire oubliée est un monde perdu, et chaque récit garde le passé vivant."
+     "Le collège du Gardien du savoir réunit érudits et conteurs voués à préserver l'histoire de Terrae, de l'Âge du Chaos à nos jours. Ses bardes recueillent les chants oubliés, déchiffrent les tablettes anciennes et racontent les exploits des dragons, des elfes et des premiers rois des hommes. Pour eux, une histoire oubliée est un monde perdu, et chaque récit garde le passé vivant.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "College of the Maestro",
      "In the opera houses of Argos and the grand theaters of the Hyperian Games, the maestros conduct orchestras of a hundred players with a single gesture. Bards of the College of the Maestro bring that same command to the battlefield. They read the flow of a fight like a score, and with a wave of the hand, they set their allies moving in perfect harmony. Sheya, the Goddess of Arts, is their muse.",
      "Collège du Maestro",
-     "Dans les opéras d'Argos et les grands théâtres des Jeux hypériens, les maestros dirigent d'un seul geste des orchestres de cent musiciens. Les bardes du collège du Maestro apportent la même maîtrise sur le champ de bataille. Ils lisent le cours d'un combat comme une partition et, d'un mouvement de la main, mettent leurs alliés en marche dans une harmonie parfaite. Sheya, déesse des Arts, est leur muse."
+     "Dans les opéras d'Argos et les grands théâtres des Jeux hypériens, les maestros dirigent d'un seul geste des orchestres de cent musiciens. Les bardes du collège du Maestro apportent la même maîtrise sur le champ de bataille. Ils lisent le cours d'un combat comme une partition et, d'un mouvement de la main, mettent leurs alliés en marche dans une harmonie parfaite. Sheya, déesse des Arts, est leur muse.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "College of the Puppeteer",
      "The College of the Puppeteer was born in the clockwork workshops of Kemeth, where artisans first gave life to wooden figures with strings of magic. Today, its bards are masters of control, both over their marionettes and over the minds of their audience. Many of them honor Skaar, the God of Illusions, and say that every creature dances on a string it cannot see.",
      "Collège du Marionnettiste",
-     "Le collège du Marionnettiste est né dans les ateliers d'horlogerie de Kemeth, où des artisans donnèrent les premiers la vie à des figures de bois grâce à des fils de magie. Ses bardes sont aujourd'hui des maîtres du contrôle, sur leurs marionnettes comme sur l'esprit de leur public. Beaucoup honorent Skaar, dieu des Illusions, et disent que toute créature danse au bout d'un fil qu'elle ne voit pas."
+     "Le collège du Marionnettiste est né dans les ateliers d'horlogerie de Kemeth, où des artisans donnèrent les premiers la vie à des figures de bois grâce à des fils de magie. Ses bardes sont aujourd'hui des maîtres du contrôle, sur leurs marionnettes comme sur l'esprit de leur public. Beaucoup honorent Skaar, dieu des Illusions, et disent que toute créature danse au bout d'un fil qu'elle ne voit pas.",
+     [
+      760,
+      585
+     ]
     ],
     [
      "College of the Vocalist",
      "For the College of the Vocalist, the voice is the purest instrument ever made. Founded by the singers of Sheya's temples, the college teaches that lutes, drums, and horns are only shadows of what a trained throat can do. Some vocalists refuse to carry an instrument at all, and look down on bards who cannot perform without one.",
      "Collège du Vocaliste",
-     "Pour le collège du Vocaliste, la voix est l'instrument le plus pur qui soit. Fondé par les chanteurs des temples de Sheya, il enseigne que luths, tambours et cors ne sont que l'ombre de ce que peut une gorge exercée. Certains vocalistes refusent tout instrument et regardent de haut les bardes qui ne savent pas s'en passer."
+     "Pour le collège du Vocaliste, la voix est l'instrument le plus pur qui soit. Fondé par les chanteurs des temples de Sheya, il enseigne que luths, tambours et cors ne sont que l'ombre de ce que peut une gorge exercée. Certains vocalistes refusent tout instrument et regardent de haut les bardes qui ne savent pas s'en passer.",
+     [
+      760,
+      760
+     ]
     ]
    ],
    "rest": []
@@ -2458,73 +2554,121 @@ window.TERRAE_PLAYERS = {
      "Chaos Domain",
      "Gods such as Celenos, Kissah, and Lafira reward those who shake the world out of its routines. Their clerics are gamblers, rebels, and wanderers who see fate as a game to be played rather than a path to be followed. They break habits, topple rigid traditions, and take risks that more cautious priests would never dare. To them, every roll of the dice is a prayer.",
      "Domaine du Chaos",
-     "Des dieux comme Celenos, Kissah et Lafira récompensent ceux qui arrachent le monde à ses habitudes. Leurs clercs sont des joueurs, des rebelles et des vagabonds, qui voient le destin comme un jeu à jouer plutôt qu'un chemin à suivre. Ils brisent les habitudes, renversent les traditions figées et prennent des risques que des prêtres plus prudents n'oseraient jamais. Pour eux, chaque lancer de dés est une prière."
+     "Des dieux comme Celenos, Kissah et Lafira récompensent ceux qui arrachent le monde à ses habitudes. Leurs clercs sont des joueurs, des rebelles et des vagabonds, qui voient le destin comme un jeu à jouer plutôt qu'un chemin à suivre. Ils brisent les habitudes, renversent les traditions figées et prennent des risques que des prêtres plus prudents n'oseraient jamais. Pour eux, chaque lancer de dés est une prière.",
+     [
+      697,
+      860
+     ]
     ],
     [
      "Death Domain",
      "Nemokh, the God of Undeath, Valir, the God of Vengeance, and Shirva, the Goddess of Blood, all grant this domain to those who serve the darkest truths of mortality. Death Domain clerics wield necrotic magic, bend the undead to their will, and shrug off the chill of the grave. Some are guardians of the boundary between life and death, others seek to erase it altogether.",
      "Domaine de la Mort",
-     "Nemokh, dieu de la Non-mort, Valir, dieu de la Vengeance, et Shirva, déesse du Sang, accordent ce domaine à ceux qui servent les plus sombres vérités de la condition mortelle. Ses clercs manient la magie nécrotique, plient les morts-vivants à leur volonté et ignorent le froid de la tombe. Certains gardent la frontière entre la vie et la mort, d'autres cherchent à l'effacer."
+     "Nemokh, dieu de la Non-mort, Valir, dieu de la Vengeance, et Shirva, déesse du Sang, accordent ce domaine à ceux qui servent les plus sombres vérités de la condition mortelle. Ses clercs manient la magie nécrotique, plient les morts-vivants à leur volonté et ignorent le froid de la tombe. Certains gardent la frontière entre la vie et la mort, d'autres cherchent à l'effacer.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Dragon Domain",
      "Clerics of the Dragon Domain revere Akura, the Mother of Dragons, or one of her fourteen offspring, the Draconic Guardians. They act as envoys between dragons and mortals, keepers of draconic lore, and champions of the great wyrms' will. Over time, their faith reshapes them: their skin hardens, their breath turns to fire or frost, and in the end, wings unfold from their backs.",
      "Domaine du Dragon",
-     "Les clercs du Domaine du Dragon révèrent Akura, la Mère des Dragons, ou l'un de ses quatorze enfants, les Gardiens Draconiques. Émissaires entre dragons et mortels, ils gardent le savoir draconique et défendent la volonté des grands dragons. Avec le temps, leur foi les transforme : leur peau durcit, leur souffle devient feu ou givre et, à la fin, des ailes se déploient dans leur dos."
+     "Les clercs du Domaine du Dragon révèrent Akura, la Mère des Dragons, ou l'un de ses quatorze enfants, les Gardiens Draconiques. Émissaires entre dragons et mortels, ils gardent le savoir draconique et défendent la volonté des grands dragons. Avec le temps, leur foi les transforme : leur peau durcit, leur souffle devient feu ou givre et, à la fin, des ailes se déploient dans leur dos.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Evil Domain",
      "The archdevils of Hell, the demonlords of the Abyss, and dark gods such as Chamad, Skaar, and Yeccan all grant this domain. Its clerics are cult leaders, inquisitors, and advisers to tyrants. They spread fear and corruption, and their magic withers what it touches. Few admit their allegiance openly, but where an Evil Domain cleric passes, rot and dread follow.",
      "Domaine du Mal",
-     "Les archidiables de l'Enfer, les seigneurs démons des Abysses et de sombres dieux comme Chamad, Skaar et Yeccan accordent tous ce domaine. Ses clercs sont des chefs de culte, des inquisiteurs et des conseillers de tyrans. Ils répandent la peur et la corruption, et leur magie flétrit ce qu'elle touche. Peu avouent ouvertement leur allégeance, mais là où passe un clerc du Mal, la pourriture et l'effroi suivent."
+     "Les archidiables de l'Enfer, les seigneurs démons des Abysses et de sombres dieux comme Chamad, Skaar et Yeccan accordent tous ce domaine. Ses clercs sont des chefs de culte, des inquisiteurs et des conseillers de tyrans. Ils répandent la peur et la corruption, et leur magie flétrit ce qu'elle touche. Peu avouent ouvertement leur allégeance, mais là où passe un clerc du Mal, la pourriture et l'effroi suivent.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Good Domain",
      "Malwynn, Tyrus, Herculion, Eona, and Wakbar are among the gods who grant this domain to those who stand for compassion and justice. Good Domain clerics heal the sick, protect the weak, and stand against fiends and the undead wherever they appear. They believe that no one fights alone, and their magic binds allies together so that each draws strength from the others.",
      "Domaine du Bien",
-     "Malwynn, Tyrus, Herculion, Eona et Wakbar comptent parmi les dieux qui accordent ce domaine à ceux qui défendent la compassion et la justice. Les clercs du Bien soignent les malades, protègent les faibles et se dressent contre les fiélons et les morts-vivants partout où ils apparaissent. Ils croient que nul ne se bat seul, et leur magie lie les alliés pour que chacun puise sa force dans les autres."
+     "Malwynn, Tyrus, Herculion, Eona et Wakbar comptent parmi les dieux qui accordent ce domaine à ceux qui défendent la compassion et la justice. Les clercs du Bien soignent les malades, protègent les faibles et se dressent contre les fiélons et les morts-vivants partout où ils apparaissent. Ils croient que nul ne se bat seul, et leur magie lie les alliés pour que chacun puise sa force dans les autres.",
+     [
+      512,
+      860
+     ]
     ],
     [
      "Knowledge Domain",
      "Garamasilah, Theleros, Molnir, Asteria, and Nepthys all value understanding above every other virtue. Some of them want knowledge shared in great libraries, others guard secrets jealously and reward only those who uncover them. Knowledge Domain clerics are scholars, archivists, and explorers of forbidden lore, who believe that a sharp and disciplined mind is the strongest shield against the dangers of the multiverse.",
      "Domaine du Savoir",
-     "Garamasilah, Theleros, Molnir, Asteria et Nepthys placent la compréhension au-dessus de toute autre vertu. Certains veulent partager le savoir dans de grandes bibliothèques, d'autres gardent jalousement leurs secrets et ne récompensent que ceux qui les découvrent. Les clercs du Savoir sont des érudits, des archivistes et des explorateurs de connaissances interdites, convaincus qu'un esprit vif et discipliné est le meilleur bouclier contre les dangers du multivers."
+     "Garamasilah, Theleros, Molnir, Asteria et Nepthys placent la compréhension au-dessus de toute autre vertu. Certains veulent partager le savoir dans de grandes bibliothèques, d'autres gardent jalousement leurs secrets et ne récompensent que ceux qui les découvrent. Les clercs du Savoir sont des érudits, des archivistes et des explorateurs de connaissances interdites, convaincus qu'un esprit vif et discipliné est le meilleur bouclier contre les dangers du multivers.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Law Domain",
      "Tyrus, the God of Justice, Molnir, Rogvar, and the archdevils of Hell all grant this domain, for law can be merciful or merciless. Law Domain clerics are judges, wardens, and enforcers who believe that order must prevail over chaos. They see themselves as the instruments of their god's will, and when they speak a decree, even the boldest criminals feel compelled to obey.",
      "Domaine de la Loi",
-     "Tyrus, dieu de la Justice, Molnir, Rogvar et les archidiables de l'Enfer accordent tous ce domaine, car la loi peut être clémente ou sans pitié. Les clercs de la Loi sont des juges, des gardiens et des exécuteurs, qui croient que l'ordre doit l'emporter sur le chaos. Ils se voient comme les instruments de la volonté de leur dieu, et quand ils prononcent un décret, même les criminels les plus hardis se sentent forcés d'obéir."
+     "Tyrus, dieu de la Justice, Molnir, Rogvar et les archidiables de l'Enfer accordent tous ce domaine, car la loi peut être clémente ou sans pitié. Les clercs de la Loi sont des juges, des gardiens et des exécuteurs, qui croient que l'ordre doit l'emporter sur le chaos. Ils se voient comme les instruments de la volonté de leur dieu, et quand ils prononcent un décret, même les criminels les plus hardis se sentent forcés d'obéir.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Life Domain",
      "Malwynn, the Goddess of the Household, Kernunnos, Proddos, Rah, Teclos, and even Akura grant this domain to those who protect and nurture life. Life Domain clerics are healers first and foremost. They mend wounds in temples and on battlefields alike, and their presence alone gives hope to the dying. Where they walk, the wounded rise again.",
      "Domaine de la Vie",
-     "Malwynn, déesse du Foyer, Kernunnos, Proddos, Rah, Teclos et même Akura accordent ce domaine à ceux qui protègent et nourrissent la vie. Ses clercs sont avant tout des guérisseurs. Ils pansent les blessures dans les temples comme sur les champs de bataille, et leur seule présence donne espoir aux mourants. Là où ils passent, les blessés se relèvent."
+     "Malwynn, déesse du Foyer, Kernunnos, Proddos, Rah, Teclos et même Akura accordent ce domaine à ceux qui protègent et nourrissent la vie. Ses clercs sont avant tout des guérisseurs. Ils pansent les blessures dans les temples comme sur les champs de bataille, et leur seule présence donne espoir aux mourants. Là où ils passent, les blessés se relèvent.",
+     [
+      760,
+      507
+     ]
     ],
     [
      "Protection Domain",
      "Molnir, Theleros, Garamasilah, Wodan, and many other gods grant this domain to those who stand between the innocent and harm. Protection Domain clerics are the shield of their temples and their companions. They raise divine barriers, harden the resolve of those around them, and willingly take the blows meant for others.",
      "Domaine de la Protection",
-     "Molnir, Theleros, Garamasilah, Wodan et bien d'autres dieux accordent ce domaine à ceux qui se tiennent entre l'innocent et le danger. Les clercs de la Protection sont le bouclier de leurs temples et de leurs compagnons. Ils dressent des barrières divines, affermissent la résolution de ceux qui les entourent et reçoivent volontiers les coups destinés à d'autres."
+     "Molnir, Theleros, Garamasilah, Wodan et bien d'autres dieux accordent ce domaine à ceux qui se tiennent entre l'innocent et le danger. Les clercs de la Protection sont le bouclier de leurs temples et de leurs compagnons. Ils dressent des barrières divines, affermissent la résolution de ceux qui les entourent et reçoivent volontiers les coups destinés à d'autres.",
+     [
+      760,
+      568
+     ]
     ],
     [
      "Nature Domain",
      "Kernunnos, the God of Nature, the Primordials Gwenna, Nero, Pyros, and Vayuu, and the gods of the hunt and the harvest all grant this domain. Nature Domain clerics stand between the cities and the wild. They protect forests and fields, speak for the beasts, and call on the raw power of the elements when the balance of the world is threatened.",
      "Domaine de la Nature",
-     "Kernunnos, dieu de la Nature, les Primordiaux Gwenna, Nero, Pyros et Vayuu, et les dieux de la chasse et des moissons accordent tous ce domaine. Les clercs de la Nature se tiennent entre les cités et le monde sauvage. Ils protègent forêts et champs, parlent pour les bêtes et en appellent à la puissance brute des éléments quand l'équilibre du monde est menacé."
+     "Kernunnos, dieu de la Nature, les Primordiaux Gwenna, Nero, Pyros et Vayuu, et les dieux de la chasse et des moissons accordent tous ce domaine. Les clercs de la Nature se tiennent entre les cités et le monde sauvage. Ils protègent forêts et champs, parlent pour les bêtes et en appellent à la puissance brute des éléments quand l'équilibre du monde est menacé.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Trickery Domain",
      "Kissah, Rasha, Skaar, Zinik, and the archdevils of temptation all smile on deceit. Their clerics are spies, swindlers, and mischief-makers who prefer an illusion to a blade and a lie to a fight. Some topple tyrants with clever schemes, others simply enjoy the chaos they leave behind. All of them know that the truth is only one story among many.",
      "Domaine de la Ruse",
-     "Kissah, Rasha, Skaar, Zinik et les archidiables de la tentation sourient à la tromperie. Leurs clercs sont des espions, des escrocs et des farceurs, qui préfèrent une illusion à une lame et un mensonge à un combat. Certains renversent des tyrans par d'habiles machinations, d'autres savourent simplement le chaos qu'ils laissent derrière eux. Tous savent que la vérité n'est qu'une histoire parmi d'autres."
+     "Kissah, Rasha, Skaar, Zinik et les archidiables de la tentation sourient à la tromperie. Leurs clercs sont des espions, des escrocs et des farceurs, qui préfèrent une illusion à une lame et un mensonge à un combat. Certains renversent des tyrans par d'habiles machinations, d'autres savourent simplement le chaos qu'ils laissent derrière eux. Tous savent que la vérité n'est qu'une histoire parmi d'autres.",
+     [
+      662,
+      860
+     ]
     ],
     [
      "War Domain",
      "Marah, the God of War, Krom, Wakbar, Herculion, and Donnar grant this domain to those who carry their faith onto the battlefield. War Domain clerics wear heavy armor, wield blessed weapons, and lead the charge in their god's name. To them, battle is a sacred rite, and every victory is an offering.",
      "Domaine de la Guerre",
-     "Marah, dieu de la Guerre, Krom, Wakbar, Herculion et Donnar accordent ce domaine à ceux qui portent leur foi sur le champ de bataille. Ses clercs revêtent de lourdes armures, manient des armes bénies et mènent la charge au nom de leur dieu. Pour eux, la bataille est un rite sacré, et chaque victoire une offrande."
+     "Marah, dieu de la Guerre, Krom, Wakbar, Herculion et Donnar accordent ce domaine à ceux qui portent leur foi sur le champ de bataille. Ses clercs revêtent de lourdes armures, manient des armes bénies et mènent la charge au nom de leur dieu. Pour eux, la bataille est un rite sacré, et chaque victoire une offrande.",
+     [
+      760,
+      760
+     ]
     ]
    ],
    "rest": []
@@ -2549,73 +2693,121 @@ window.TERRAE_PLAYERS = {
      "Circle of Ashes",
      "The druids of the Circle of Ashes gather where the world burns: on the slopes of living volcanoes, beside boiling springs, in caverns lit by rivers of magma, and in forests freshly blackened by wildfire. They honor Pyros, the Primordial Flame, who ignited the heart of Terrae, and they teach that fire is not the enemy of nature but one of its seasons. What burns today feeds the seedlings of tomorrow.",
      "Cercle des Cendres",
-     "Les druides du Cercle des Cendres se réunissent là où le monde brûle : sur les pentes des volcans, au bord des sources bouillantes, dans les cavernes éclairées par des rivières de magma et dans les forêts noircies par l'incendie. Ils honorent Pyros, la Flamme Primordiale, qui alluma le cœur de Terrae, et enseignent que le feu n'est pas l'ennemi de la nature, mais l'une de ses saisons. Ce qui brûle aujourd'hui nourrit les pousses de demain."
+     "Les druides du Cercle des Cendres se réunissent là où le monde brûle : sur les pentes des volcans, au bord des sources bouillantes, dans les cavernes éclairées par des rivières de magma et dans les forêts noircies par l'incendie. Ils honorent Pyros, la Flamme Primordiale, qui alluma le cœur de Terrae, et enseignent que le feu n'est pas l'ennemi de la nature, mais l'une de ses saisons. Ce qui brûle aujourd'hui nourrit les pousses de demain.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Circle of Claws",
      "The druids of the Circle of Claws are the kin of the wild beasts. They hunt with the wolf packs of Chenariel, sleep among the bears of the northern forests, and speak for animals before the councils of mortals. Kernunnos, the great guardian of the wild, is their patron, and they believe that every creature, predator or prey, has its place in his endless cycle.",
      "Cercle des Griffes",
-     "Les druides du Cercle des Griffes sont les frères des bêtes sauvages. Ils chassent avec les meutes de loups de Chenariel, dorment parmi les ours des forêts du nord et parlent pour les animaux devant les conseils des mortels. Kernunnos, le grand gardien des terres sauvages, est leur patron, et ils croient que chaque créature, prédateur ou proie, a sa place dans son cycle éternel."
+     "Les druides du Cercle des Griffes sont les frères des bêtes sauvages. Ils chassent avec les meutes de loups de Chenariel, dorment parmi les ours des forêts du nord et parlent pour les animaux devant les conseils des mortels. Kernunnos, le grand gardien des terres sauvages, est leur patron, et ils croient que chaque créature, prédateur ou proie, a sa place dans son cycle éternel.",
+     [
+      702,
+      860
+     ]
     ],
     [
      "Circle of Constellations",
      "The druids of the Circle of Constellations read the will of nature in the night sky. They believe that the stars are knots in the Great Tapestry, the weave of energy that runs through the Astral Plane and binds all things, and that each constellation holds a fragment of ancient magic. Seers and astronomers, they guide travelers, predict the seasons, and call down starlight against those who would harm the world.",
      "Cercle des Constellations",
-     "Les druides du Cercle des Constellations lisent la volonté de la nature dans le ciel nocturne. Pour eux, les étoiles sont les nœuds de la Grande Tapisserie, cette trame d'énergie qui parcourt le Plan Astral et relie toute chose, et chaque constellation renferme un fragment de magie ancienne. Voyants et astronomes, ils guident les voyageurs, prédisent les saisons et abattent la lumière des étoiles sur ceux qui voudraient nuire au monde."
+     "Les druides du Cercle des Constellations lisent la volonté de la nature dans le ciel nocturne. Pour eux, les étoiles sont les nœuds de la Grande Tapisserie, cette trame d'énergie qui parcourt le Plan Astral et relie toute chose, et chaque constellation renferme un fragment de magie ancienne. Voyants et astronomes, ils guident les voyageurs, prédisent les saisons et abattent la lumière des étoiles sur ceux qui voudraient nuire au monde.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Circle of the Dreamwalker",
      "The druids of the Circle of the Dreamwalker are bound to the Faerie Plane, the realm of Kernunnos where emotions run wild and the boundary between dream and reality is thin. They watch over the sleep of mortals, chase nightmares away, and walk the paths that only dreamers can see. Their magic soothes, beguiles, and bends the world as if it were a dream.",
      "Cercle du Marcheur de rêves",
-     "Les druides du Cercle du Marcheur de rêves sont liés au Plan Féerique, le royaume de Kernunnos, où les émotions s'emballent et où la frontière entre le rêve et la réalité est mince. Ils veillent sur le sommeil des mortels, chassent les cauchemars et suivent les chemins que seuls les rêveurs peuvent voir. Leur magie apaise, ensorcelle et plie le monde comme s'il n'était qu'un songe."
+     "Les druides du Cercle du Marcheur de rêves sont liés au Plan Féerique, le royaume de Kernunnos, où les émotions s'emballent et où la frontière entre le rêve et la réalité est mince. Ils veillent sur le sommeil des mortels, chassent les cauchemars et suivent les chemins que seuls les rêveurs peuvent voir. Leur magie apaise, ensorcelle et plie le monde comme s'il n'était qu'un songe.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Circle of Feathers",
      "The druids of the Circle of Feathers belong to the sky. They nest in the cliffs and the tallest trees, read the winds like a book, and listen to the gossip of birds. Vayuu, the Primordial Breath, is their teacher, and like her they cherish freedom, change, and the courage to leap into the void.",
      "Cercle des Plumes",
-     "Les druides du Cercle des Plumes appartiennent au ciel. Ils nichent dans les falaises et les plus hauts arbres, lisent les vents comme un livre et écoutent les commérages des oiseaux. Vayuu, le Souffle Primordial, est leur maître, et comme lui ils chérissent la liberté, le changement et le courage de se jeter dans le vide."
+     "Les druides du Cercle des Plumes appartiennent au ciel. Ils nichent dans les falaises et les plus hauts arbres, lisent les vents comme un livre et écoutent les commérages des oiseaux. Vayuu, le Souffle Primordial, est leur maître, et comme lui ils chérissent la liberté, le changement et le courage de se jeter dans le vide.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Circle of Mushrooms",
      "The druids of the Circle of Mushrooms tend the hidden kingdom of fungi, the silent gardeners that turn the dead into food for the living. In the damp caves beneath Terrae and on the forest floor, they nurture molds, spores, and pale caps. Where others see rot, they see transformation, and they wield necrotic magic not as a corruption but as a natural part of the great cycle.",
      "Cercle des Champignons",
-     "Les druides du Cercle des Champignons soignent le royaume caché des moisissures et des mycéliums, ces jardiniers silencieux qui changent les morts en nourriture pour les vivants. Dans les grottes humides sous Terrae et sur le sol des forêts, ils cultivent moisissures, spores et chapeaux pâles. Là où d'autres voient la pourriture, ils voient la transformation, et manient la magie nécrotique non comme une corruption, mais comme une part naturelle du grand cycle."
+     "Les druides du Cercle des Champignons soignent le royaume caché des moisissures et des mycéliums, ces jardiniers silencieux qui changent les morts en nourriture pour les vivants. Dans les grottes humides sous Terrae et sur le sol des forêts, ils cultivent moisissures, spores et chapeaux pâles. Là où d'autres voient la pourriture, ils voient la transformation, et manient la magie nécrotique non comme une corruption, mais comme une part naturelle du grand cycle.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Circle of Plants",
      "The druids of the Circle of Plants are herbalists, gardeners, and healers. They know every root and petal of the meadows, every vine and bark of the jungles, and they turn this knowledge into brews, balms, and poisons. In villages across Terrae, they are often the first ones called when sickness strikes, and the last ones a wise enemy would want to anger.",
      "Cercle des Plantes",
-     "Les druides du Cercle des Plantes sont des herboristes, des jardiniers et des guérisseurs. Ils connaissent chaque racine et chaque pétale des prairies, chaque liane et chaque écorce des jungles, et en tirent breuvages, baumes et poisons. Dans les villages de Terrae, ils sont souvent les premiers qu'on appelle quand frappe la maladie, et les derniers qu'un ennemi avisé voudrait mettre en colère."
+     "Les druides du Cercle des Plantes sont des herboristes, des jardiniers et des guérisseurs. Ils connaissent chaque racine et chaque pétale des prairies, chaque liane et chaque écorce des jungles, et en tirent breuvages, baumes et poisons. Dans les villages de Terrae, ils sont souvent les premiers qu'on appelle quand frappe la maladie, et les derniers qu'un ennemi avisé voudrait mettre en colère.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Circle of Scales",
      "The druids of the Circle of Scales revere the cold-blooded creatures of Terrae: serpents, lizards, crocodiles, and the great reptiles of the jungles of Jalaray. They learn patience from the coiled snake and ruthlessness from the crocodile. As they grow in power, scales spread across their skin and venom gathers in their blood.",
      "Cercle des Écailles",
-     "Les druides du Cercle des Écailles révèrent les créatures à sang froid de Terrae : serpents, lézards, crocodiles et grands reptiles des jungles de Jalaray. Ils apprennent la patience du serpent lové et la dureté du crocodile. À mesure que leur pouvoir grandit, des écailles couvrent leur peau et le venin s'amasse dans leur sang."
+     "Les druides du Cercle des Écailles révèrent les créatures à sang froid de Terrae : serpents, lézards, crocodiles et grands reptiles des jungles de Jalaray. Ils apprennent la patience du serpent lové et la dureté du crocodile. À mesure que leur pouvoir grandit, des écailles couvrent leur peau et le venin s'amasse dans leur sang.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Circle of Stones",
      "The druids of the Circle of Stones guard the standing stones, dolmens, and monoliths raised by peoples long forgotten. They honor Gwenna, the Primordial Land, and believe that the old stones hold elemental power and the memory of vanished civilizations. Patient and unyielding, they listen to the rock and learn its secrets.",
      "Cercle des Pierres",
-     "Les druides du Cercle des Pierres gardent les pierres dressées, les dolmens et les monolithes élevés par des peuples oubliés depuis longtemps. Ils honorent Gwenna, la Terre Primordiale, et croient que les vieilles pierres renferment un pouvoir élémentaire et la mémoire de civilisations disparues. Patients et inflexibles, ils écoutent la roche et apprennent ses secrets."
+     "Les druides du Cercle des Pierres gardent les pierres dressées, les dolmens et les monolithes élevés par des peuples oubliés depuis longtemps. Ils honorent Gwenna, la Terre Primordiale, et croient que les vieilles pierres renferment un pouvoir élémentaire et la mémoire de civilisations disparues. Patients et inflexibles, ils écoutent la roche et apprennent ses secrets.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Circle of Storms",
      "The druids of the Circle of Storms ride the thunder and command the winds. They see the storm as both destroyer and giver of life, the force that tears down the old forest and waters the new one. Some of them honor Vayuu, the Primordial Breath, others the fierce gods of the sky, but all of them carry a tempest in their hearts.",
      "Cercle des Tempêtes",
-     "Les druides du Cercle des Tempêtes chevauchent le tonnerre et commandent aux vents. Ils voient dans la tempête à la fois la destructrice et la donneuse de vie, la force qui abat la vieille forêt et arrose la nouvelle. Certains honorent Vayuu, le Souffle Primordial, d'autres les dieux farouches du ciel, mais tous portent une tempête dans le cœur."
+     "Les druides du Cercle des Tempêtes chevauchent le tonnerre et commandent aux vents. Ils voient dans la tempête à la fois la destructrice et la donneuse de vie, la force qui abat la vieille forêt et arrose la nouvelle. Certains honorent Vayuu, le Souffle Primordial, d'autres les dieux farouches du ciel, mais tous portent une tempête dans le cœur.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Circle of Tides",
      "The druids of the Circle of Tides follow the rhythm of the sea, now calm, now furious. They live on the coasts of the Drowned Cities, among the islands of Jalaray, and on the reefs where Nero, the Primordial Sea, shows both his generosity and his hunger. They draw strength from the creatures of the deep, and their magic rises and falls like the tide.",
      "Cercle des Marées",
-     "Les druides du Cercle des Marées suivent le rythme de la mer, tantôt calme, tantôt furieuse. Ils vivent sur les côtes des Cités Noyées, dans les îles de Jalaray et sur les récifs où Nero, la Mer Primordiale, montre sa générosité comme sa faim. Ils tirent leur force des créatures des profondeurs, et leur magie monte et descend comme la marée."
+     "Les druides du Cercle des Marées suivent le rythme de la mer, tantôt calme, tantôt furieuse. Ils vivent sur les côtes des Cités Noyées, dans les îles de Jalaray et sur les récifs où Nero, la Mer Primordiale, montre sa générosité comme sa faim. Ils tirent leur force des créatures des profondeurs, et leur magie monte et descend comme la marée.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Circle of Webs",
      "Few people trust the druids of the Circle of Webs. They live in dark forests and caves among spiders, and they see in the web the perfect image of nature: patient, interconnected, and deadly to the careless. Shunned by most communities, they find comfort only in their circle and among their eight-legged companions. The longer they follow this path, the more they come to resemble the creatures they revere.",
      "Cercle des Toiles",
-     "Peu de gens font confiance aux druides du Cercle des Toiles. Ils vivent dans des forêts sombres et des grottes, parmi les araignées, et voient dans la toile l'image parfaite de la nature : patiente, reliée et mortelle pour l'imprudent. Fuis par la plupart des communautés, ils ne trouvent de réconfort que dans leur cercle et auprès de leurs compagnes à huit pattes. Plus ils avancent sur cette voie, plus ils ressemblent aux créatures qu'ils révèrent."
+     "Peu de gens font confiance aux druides du Cercle des Toiles. Ils vivent dans des forêts sombres et des grottes, parmi les araignées, et voient dans la toile l'image parfaite de la nature : patiente, reliée et mortelle pour l'imprudent. Fuis par la plupart des communautés, ils ne trouvent de réconfort que dans leur cercle et auprès de leurs compagnes à huit pattes. Plus ils avancent sur cette voie, plus ils ressemblent aux créatures qu'ils révèrent.",
+     [
+      760,
+      760
+     ]
     ]
    ],
    "rest": []
@@ -2640,73 +2832,121 @@ window.TERRAE_PLAYERS = {
      "Arcane Blade Archetype",
      "Arcane Blades fight with steel in one hand and sorcery in the other. The tradition was born in the war academies of the Empire of Silmenor, where elven officers learned to channel arcane power through their swords, and it survives today among mercenaries, duelists, and self-taught swordmages across Terrae. An Arcane Blade's weapon is both a blade and a focus, and every strike carries a spark of magic.",
      "Lame arcanique",
-     "Les Lames arcaniques se battent avec l'acier dans une main et la sorcellerie dans l'autre. La tradition est née dans les académies militaires de l'empire de Silmenor, où les officiers elfes apprirent à canaliser les arcanes à travers leur épée, et elle survit aujourd'hui chez les mercenaires, les duellistes et les mages d'épée autodidactes de tout Terrae. Leur arme est à la fois une lame et un focaliseur, et chaque coup porte une étincelle de magie."
+     "Les Lames arcaniques se battent avec l'acier dans une main et la sorcellerie dans l'autre. La tradition est née dans les académies militaires de l'empire de Silmenor, où les officiers elfes apprirent à canaliser les arcanes à travers leur épée, et elle survit aujourd'hui chez les mercenaires, les duellistes et les mages d'épée autodidactes de tout Terrae. Leur arme est à la fois une lame et un focaliseur, et chaque coup porte une étincelle de magie.",
+     [
+      760,
+      666
+     ]
     ],
     [
      "Cavalier Archetype",
      "Cavaliers are the knights of the saddle: lancers, outriders, and mounted guards who live and fight on horseback. In the steppes, the great plains, and the tournament fields of Terrae's kingdoms, they are trained from childhood to treat their mount as an extension of their own body. A cavalier's charge can break a shield wall, and a cavalier's discipline can hold a line when everyone else flees.",
      "Cavalier",
-     "Les cavaliers sont les chevaliers de la selle : lanciers, éclaireurs et gardes montés qui vivent et se battent à cheval. Dans les steppes, les grandes plaines et les lices des royaumes de Terrae, on leur apprend dès l'enfance à faire de leur monture un prolongement de leur corps. La charge d'un cavalier peut briser un mur de boucliers, et sa discipline tenir une ligne quand tous les autres fuient."
+     "Les cavaliers sont les chevaliers de la selle : lanciers, éclaireurs et gardes montés qui vivent et se battent à cheval. Dans les steppes, les grandes plaines et les lices des royaumes de Terrae, on leur apprend dès l'enfance à faire de leur monture un prolongement de leur corps. La charge d'un cavalier peut briser un mur de boucliers, et sa discipline tenir une ligne quand tous les autres fuient.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Champion Archetype",
      "Champions are masters of martial excellence, pushing their physical limits beyond the peak of ordinary warriors. They rely not on magic, but on precision, discipline, and overwhelming force. Whether in the arena, on the battlefield, or facing down monsters, Champions stand at the front lines: unyielding, tireless, and deadly with every strike.",
      "Champion",
-     "Les champions sont maîtres de l'excellence martiale et poussent leurs limites physiques bien au-delà de celles des guerriers ordinaires. Ils ne comptent pas sur la magie, mais sur la précision, la discipline et une force écrasante. Dans l'arène, sur le champ de bataille ou face aux monstres, les champions se tiennent en première ligne : inflexibles, infatigables et mortels à chaque coup."
+     "Les champions sont maîtres de l'excellence martiale et poussent leurs limites physiques bien au-delà de celles des guerriers ordinaires. Ils ne comptent pas sur la magie, mais sur la précision, la discipline et une force écrasante. Dans l'arène, sur le champ de bataille ou face aux monstres, les champions se tiennent en première ligne : inflexibles, infatigables et mortels à chaque coup.",
+     [
+      754,
+      860
+     ]
     ],
     [
      "Commander Archetype",
      "Commanders win battles before the first blade is drawn. Officers of the great armies of Terrae, mercenary captains, and veterans of countless wars, they read the battlefield like a map and turn a group of individuals into a disciplined unit. Their voice cuts through the din of battle, and their allies move as one at their command.",
      "Commandant",
-     "Les commandants gagnent les batailles avant que la première lame ne soit tirée. Officiers des grandes armées de Terrae, capitaines de mercenaires et vétérans d'innombrables guerres, ils lisent le champ de bataille comme une carte et changent un groupe d'individus en unité disciplinée. Leur voix perce le vacarme, et leurs alliés se meuvent comme un seul homme à leur ordre."
+     "Les commandants gagnent les batailles avant que la première lame ne soit tirée. Officiers des grandes armées de Terrae, capitaines de mercenaires et vétérans d'innombrables guerres, ils lisent le champ de bataille comme une carte et changent un groupe d'individus en unité disciplinée. Leur voix perce le vacarme, et leurs alliés se meuvent comme un seul homme à leur ordre.",
+     [
+      722,
+      860
+     ]
     ],
     [
      "Duelist Archetype",
      "Duelists are masters of single combat. Trained in the fencing halls of the great cities, in the honor duels of noble houses, or in the back alleys where a quick blade means survival, they rely on speed, footwork, and cold calculation. To a duelist, every fight is a conversation of steel, and they always intend to have the last word.",
      "Duelliste",
-     "Les duellistes sont les maîtres du combat singulier. Formés dans les salles d'armes des grandes cités, dans les duels d'honneur des maisons nobles ou dans les ruelles où une lame rapide sauve la vie, ils comptent sur la vitesse, le jeu de jambes et le sang-froid. Pour un duelliste, chaque combat est une conversation d'acier, et il entend bien avoir le dernier mot."
+     "Les duellistes sont les maîtres du combat singulier. Formés dans les salles d'armes des grandes cités, dans les duels d'honneur des maisons nobles ou dans les ruelles où une lame rapide sauve la vie, ils comptent sur la vitesse, le jeu de jambes et le sang-froid. Pour un duelliste, chaque combat est une conversation d'acier, et il entend bien avoir le dernier mot.",
+     [
+      760,
+      572
+     ]
     ],
     [
      "Forge Master Archetype",
      "Forge Masters are warrior-smiths who carry the heat of the forge onto the battlefield. Many are trained in the dwarven halls under the light of Molnir, others in the war camps where armor must be mended between two assaults. They fight with weapons they forged themselves, and they know exactly where an enemy's blade or armor will break.",
      "Maître de forge",
-     "Les Maîtres de forge sont des guerriers forgerons qui portent la chaleur de la forge sur le champ de bataille. Beaucoup sont formés dans les salles naines, sous la lumière de Molnir, d'autres dans les camps de guerre où il faut réparer les armures entre deux assauts. Ils se battent avec les armes qu'ils ont forgées et savent exactement où se brisera la lame ou l'armure d'un ennemi."
+     "Les Maîtres de forge sont des guerriers forgerons qui portent la chaleur de la forge sur le champ de bataille. Beaucoup sont formés dans les salles naines, sous la lumière de Molnir, d'autres dans les camps de guerre où il faut réparer les armures entre deux assauts. Ils se battent avec les armes qu'ils ont forgées et savent exactement où se brisera la lame ou l'armure d'un ennemi.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Gladiator Archetype",
      "Gladiators are born on the sand of the arenas, where blood buys glory and the roar of the crowd decides who lives. From the fighting pits of the great cities to the slave arenas of cruel kingdoms, they learn to fight with flair and ferocity. Whether they fight for freedom, fame, or simply because it is all they know, gladiators turn every battle into a show.",
      "Gladiateur",
-     "Les gladiateurs naissent sur le sable des arènes, où le sang achète la gloire et où le rugissement de la foule décide de qui vivra. Des fosses des grandes cités aux arènes d'esclaves des royaumes cruels, ils apprennent à se battre avec panache et férocité. Pour la liberté, pour la renommée ou simplement parce qu'ils ne connaissent rien d'autre, ils font de chaque bataille un spectacle."
+     "Les gladiateurs naissent sur le sable des arènes, où le sang achète la gloire et où le rugissement de la foule décide de qui vivra. Des fosses des grandes cités aux arènes d'esclaves des royaumes cruels, ils apprennent à se battre avec panache et férocité. Pour la liberté, pour la renommée ou simplement parce qu'ils ne connaissent rien d'autre, ils font de chaque bataille un spectacle.",
+     [
+      760,
+      577
+     ]
     ],
     [
      "Mage Slayer Archetype",
      "Mage Slayers are hunters of spellcasters. Some serve kings who fear rogue sorcerers, others are survivors of the tyranny of wizards, and some simply sell their skills to the highest bidder. Through years of training, they learn to sense magic, resist it, and strike down casters before the last word of a spell is spoken.",
      "Tueur de mages",
-     "Les Tueurs de mages chassent les lanceurs de sorts. Certains servent des rois qui craignent les sorciers renégats, d'autres ont survécu à la tyrannie de magiciens, et d'autres encore vendent simplement leurs talents au plus offrant. Par des années d'entraînement, ils apprennent à sentir la magie, à lui résister et à abattre un mage avant le dernier mot de son sort."
+     "Les Tueurs de mages chassent les lanceurs de sorts. Certains servent des rois qui craignent les sorciers renégats, d'autres ont survécu à la tyrannie de magiciens, et d'autres encore vendent simplement leurs talents au plus offrant. Par des années d'entraînement, ils apprennent à sentir la magie, à lui résister et à abattre un mage avant le dernier mot de son sort.",
+     [
+      760,
+      507
+     ]
     ],
     [
      "Protector Archetype",
      "Protectors are guardians first and warriors second. Temple wardens, royal bodyguards, and caravan escorts, they measure their worth not by the foes they kill but by the lives they save. Whether facing a charging troll or a rain of arrows, a protector stands in the way so that others can fight, heal, or flee.",
      "Protecteur",
-     "Les protecteurs sont des gardiens d'abord et des guerriers ensuite. Gardes de temple, gardes du corps royaux et escortes de caravanes, ils ne mesurent pas leur valeur aux ennemis qu'ils tuent, mais aux vies qu'ils sauvent. Face à un troll qui charge ou à une pluie de flèches, un protecteur se met en travers du chemin pour que d'autres puissent se battre, soigner ou fuir."
+     "Les protecteurs sont des gardiens d'abord et des guerriers ensuite. Gardes de temple, gardes du corps royaux et escortes de caravanes, ils ne mesurent pas leur valeur aux ennemis qu'ils tuent, mais aux vies qu'ils sauvent. Face à un troll qui charge ou à une pluie de flèches, un protecteur se met en travers du chemin pour que d'autres puissent se battre, soigner ou fuir.",
+     [
+      760,
+      594
+     ]
     ],
     [
      "Samurai Archetype",
-     "Samurai are warriors of discipline and resolve, bound by a code of honor that guides every strike. They train for years to master their weapon and their mind alike, until calm becomes their armor and focus their sharpest blade. Whether they serve a lord, a cause, or only their own code, they face death without flinching.",
+     "Samurai are warriors of discipline and resolve, bound by a code of honor that guides every strike. They train for years to master their weapon and their mind alike. Whether they serve a lord, a cause, or only their own code, they face death without flinching.",
      "Samouraï",
-     "Les samouraïs sont des guerriers de discipline et de résolution, liés par un code d'honneur qui guide chacun de leurs coups. Ils s'entraînent des années pour maîtriser leur arme autant que leur esprit, jusqu'à ce que le calme devienne leur armure et la concentration leur lame la plus tranchante. Qu'ils servent un seigneur, une cause ou leur seul code, ils affrontent la mort sans ciller."
+     "Les samouraïs sont des guerriers de discipline et de résolution, liés par un code d'honneur qui guide chacun de leurs coups. Ils s'entraînent pendant des années pour maîtriser leur arme autant que leur esprit. Qu'ils servent un seigneur, une cause ou leur seul code, ils affrontent la mort sans ciller.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Shooter Archetype",
      "Shooters are masters of the bow, the crossbow, and the firearm. Hunters of the deep forests, siege marksmen, and scouts of the border guards, they know the wind, the distance, and the exact moment to release. For them, a fight is often won before the enemy even knows where the shot came from.",
      "Tireur",
-     "Les tireurs sont maîtres de l'arc, de l'arbalète et de l'arme à feu. Chasseurs des forêts profondes, tireurs de siège et éclaireurs des gardes-frontières, ils connaissent le vent, la distance et l'instant exact où lâcher leur trait. Pour eux, un combat est souvent gagné avant même que l'ennemi ne sache d'où est venu le tir."
+     "Les tireurs sont maîtres de l'arc, de l'arbalète et de l'arme à feu. Chasseurs des forêts profondes, tireurs de siège et éclaireurs des gardes-frontières, ils connaissent le vent, la distance et l'instant exact où lâcher leur trait. Pour eux, un combat est souvent gagné avant même que l'ennemi ne sache d'où est venu le tir.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Wrestler Archetype",
      "Wrestlers fight with their bare hands and their entire body. Champions of village festivals and arena pits, bouncers, and monster hunters who prefer a solid grip to a sword, they rely on leverage, balance, and raw strength. To a wrestler, the strongest enemy is simply a heavier weapon to throw, and every battlefield is a ring.",
      "Lutteur",
-     "Les lutteurs se battent à mains nues et de tout leur corps. Champions des fêtes de village et des fosses d'arène, videurs et chasseurs de monstres qui préfèrent une prise solide à une épée, ils comptent sur le levier, l'équilibre et la force brute. Pour un lutteur, l'ennemi le plus fort n'est qu'une arme plus lourde à lancer, et chaque champ de bataille est un ring."
+     "Les lutteurs se battent à mains nues et de tout leur corps. Champions des fêtes de village et des fosses d'arène, videurs et chasseurs de monstres qui préfèrent une prise solide à une épée, ils comptent sur le levier, l'équilibre et la force brute. Pour un lutteur, l'ennemi le plus fort n'est qu'une arme plus lourde à lancer, et chaque champ de bataille est un ring.",
+     [
+      760,
+      544
+     ]
     ]
    ],
    "rest": []
@@ -2731,73 +2971,121 @@ window.TERRAE_PLAYERS = {
      "Way of the Bull",
      "Monks of the Way of the Bull don't dance around their enemies; they go through them. Their training hardens the body until it becomes a battering ram, and their ki flows in a single direction: forward. In the arenas and on the battlefields, a Bull monk's charge is a force few can stop.",
      "Voie du Taureau",
-     "Les moines de la Voie du Taureau ne dansent pas autour de leurs ennemis : ils leur passent au travers. Leur entraînement durcit le corps jusqu'à en faire un bélier, et leur ki coule dans une seule direction, droit devant. Dans les arènes comme sur les champs de bataille, peu de choses arrêtent la charge d'un moine du Taureau."
+     "Les moines de la Voie du Taureau ne dansent pas autour de leurs ennemis : ils leur passent au travers. Leur entraînement durcit le corps jusqu'à en faire un bélier, et leur ki coule dans une seule direction, droit devant. Dans les arènes comme sur les champs de bataille, peu de choses arrêtent la charge d'un moine du Taureau.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Way of the Crane",
      "Monks of the Way of the Crane move like the great white birds of the marshes: patient, graceful, and sudden. They value preservation over destruction, and their art is one of protection. A Crane monk weaves through battle to shield allies, turn harm aside, and restore balance where violence has broken it.",
      "Voie de la Grue",
-     "Les moines de la Voie de la Grue se meuvent comme les grands oiseaux blancs des marais : patients, gracieux et soudains. Ils préfèrent préserver plutôt que détruire, et leur art est un art de protection. Un moine de la Grue se faufile dans la bataille pour couvrir ses alliés, détourner les coups et rétablir l'équilibre là où la violence l'a rompu."
+     "Les moines de la Voie de la Grue se meuvent comme les grands oiseaux blancs des marais : patients, gracieux et soudains. Ils préfèrent préserver plutôt que détruire, et leur art est un art de protection. Un moine de la Grue se faufile dans la bataille pour couvrir ses alliés, détourner les coups et rétablir l'équilibre là où la violence l'a rompu.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Way of the Dragon",
      "Monks of the Way of the Dragon honor Akura, the Mother of Dragons, and her fourteen offspring, the Draconic Guardians. Through meditation and relentless discipline, they awaken a draconic spark within themselves. Their skin hardens into scales, their breath carries the elements, and their strikes land with the weight of a wyrm's wrath. Yet their training teaches control above all: the fury of a dragon, held in a calm mind.",
      "Voie du Dragon",
-     "Les moines de la Voie du Dragon honorent Akura, la Mère des Dragons, et ses quatorze enfants, les Gardiens Draconiques. Par la méditation et une discipline implacable, ils éveillent en eux une étincelle draconique. Leur peau durcit en écailles, leur souffle porte les éléments et leurs coups ont le poids de la colère d'un dragon. Mais leur formation enseigne avant tout la maîtrise : la fureur d'un dragon, tenue dans un esprit calme."
+     "Les moines de la Voie du Dragon honorent Akura, la Mère des Dragons, et ses quatorze enfants, les Gardiens Draconiques. Par la méditation et une discipline implacable, ils éveillent en eux une étincelle draconique. Leur peau durcit en écailles, leur souffle porte les éléments et leurs coups ont le poids de la colère d'un dragon. Mais leur formation enseigne avant tout la maîtrise : la fureur d'un dragon, tenue dans un esprit calme.",
+     [
+      760,
+      507
+     ]
     ],
     [
      "Way of the Panda",
      "Monks of the Way of the Panda are gentle souls with iron bellies. They love good food, long naps, and quiet company, and many travelers mistake them for harmless hermits. But under their round, calm exterior lies remarkable endurance, and when a friend falls, their peaceful heart turns into an avalanche of fury.",
      "Voie du Panda",
-     "Les moines de la Voie du Panda sont des âmes douces au ventre de fer. Ils aiment la bonne chère, les longues siestes et la compagnie tranquille, et bien des voyageurs les prennent pour d'inoffensifs ermites. Mais sous cette rondeur paisible se cache une endurance remarquable, et quand un ami tombe, leur cœur pacifique devient une avalanche de fureur."
+     "Les moines de la Voie du Panda sont des âmes douces au ventre de fer. Ils aiment la bonne chère, les longues siestes et la compagnie tranquille, et bien des voyageurs les prennent pour d'inoffensifs ermites. Mais sous cette rondeur paisible se cache une endurance remarquable, et quand un ami tombe, leur cœur pacifique devient une avalanche de fureur.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Way of the Phoenix",
      "Monks of the Way of the Phoenix revere the firebird that dies in flames and rises from its own ashes. Their ki burns hot, consuming weakness, sickness, and enemies alike. Through fire, they believe, everything can be renewed, and a Phoenix monk who falls always rises again stronger.",
      "Voie du Phénix",
-     "Les moines de la Voie du Phénix révèrent l'oiseau de feu qui meurt dans les flammes et renaît de ses cendres. Leur ki est brûlant et consume la faiblesse, la maladie comme l'ennemi. Ils croient que tout peut se renouveler par le feu, et un moine du Phénix qui tombe se relève toujours plus fort."
+     "Les moines de la Voie du Phénix révèrent l'oiseau de feu qui meurt dans les flammes et renaît de ses cendres. Leur ki est brûlant et consume la faiblesse, la maladie comme l'ennemi. Ils croient que tout peut se renouveler par le feu, et un moine du Phénix qui tombe se relève toujours plus fort.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Way of the Mantis",
      "Monks of the Way of the Mantis imitate the stillness and sudden violence of the praying mantis. They climb walls as easily as they walk, wait motionless for the perfect moment, and strike through any opening in a heartbeat. At the peak of their art, they can even shed their wounded body like an old husk.",
      "Voie de la Mante",
-     "Les moines de la Voie de la Mante imitent l'immobilité et la violence soudaine de la mante religieuse. Ils grimpent aux murs aussi aisément qu'ils marchent, attendent sans bouger l'instant parfait et frappent dans la moindre ouverture en un battement de cœur. Au sommet de leur art, ils peuvent même abandonner leur corps blessé comme une vieille mue."
+     "Les moines de la Voie de la Mante imitent l'immobilité et la violence soudaine de la mante religieuse. Ils grimpent aux murs aussi aisément qu'ils marchent, attendent sans bouger l'instant parfait et frappent dans la moindre ouverture en un battement de cœur. Au sommet de leur art, ils peuvent même abandonner leur corps blessé comme une vieille mue.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Way of the Mongoose",
      "Monks of the Way of the Mongoose are fearless and impossibly quick. Like the small creature that hunts cobras, they dart around much larger foes, strike from unexpected angles, and vanish before the counterattack lands. Their reflexes are so sharp that they can even catch a spell in flight and send it back.",
      "Voie de la Mangouste",
-     "Les moines de la Voie de la Mangouste sont sans peur et d'une rapidité incroyable. Comme la petite créature qui chasse les cobras, ils tournent autour d'ennemis bien plus grands, frappent sous des angles inattendus et disparaissent avant la riposte. Leurs réflexes sont si vifs qu'ils peuvent même attraper un sort en plein vol et le renvoyer."
+     "Les moines de la Voie de la Mangouste sont sans peur et d'une rapidité incroyable. Comme la petite créature qui chasse les cobras, ils tournent autour d'ennemis bien plus grands, frappent sous des angles inattendus et disparaissent avant la riposte. Leurs réflexes sont si vifs qu'ils peuvent même attraper un sort en plein vol et le renvoyer.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Way of the Monkey",
      "Monks of the Way of the Monkey are acrobats, jesters, and tricksters. They leap from wall to rooftop, tumble between their enemies' legs, and laugh while they do it. Where others rely on rigid discipline, they rely on creativity, and their unpredictable style turns every battlefield into a playground.",
      "Voie du Singe",
-     "Les moines de la Voie du Singe sont acrobates, bouffons et farceurs. Ils bondissent du mur au toit, roulent entre les jambes de leurs ennemis et en rient. Là où d'autres comptent sur une discipline rigide, ils comptent sur la créativité, et leur style imprévisible fait de chaque champ de bataille un terrain de jeu."
+     "Les moines de la Voie du Singe sont acrobates, bouffons et farceurs. Ils bondissent du mur au toit, roulent entre les jambes de leurs ennemis et en rient. Là où d'autres comptent sur une discipline rigide, ils comptent sur la créativité, et leur style imprévisible fait de chaque champ de bataille un terrain de jeu.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Way of the Snake",
      "Monks of the Way of the Snake are patient, precise, and venomous. They study the vital points of the body and strike them with fingers like fangs, letting their ki flow into the wound like poison. Their unblinking gaze unsettles their enemies, and their flexible bodies slip through any hold.",
      "Voie du Serpent",
-     "Les moines de la Voie du Serpent sont patients, précis et venimeux. Ils étudient les points vitaux du corps et les frappent de doigts pareils à des crocs, laissant leur ki couler dans la plaie comme un poison. Leur regard fixe déstabilise l'ennemi, et leur corps souple glisse hors de toute prise."
+     "Les moines de la Voie du Serpent sont patients, précis et venimeux. Ils étudient les points vitaux du corps et les frappent de doigts pareils à des crocs, laissant leur ki couler dans la plaie comme un poison. Leur regard fixe déstabilise l'ennemi, et leur corps souple glisse hors de toute prise.",
+     [
+      760,
+      535
+     ]
     ],
     [
      "Way of the Tiger",
      "Monks of the Way of the Tiger combine discipline with savagery. Their hands are claws, their senses those of a hunting cat, and their attacks fall with the sudden weight of a pounce. They train in the jungles of Jalaray and the mountain monasteries of Pardesh, learning to channel primal instinct without losing their focus.",
      "Voie du Tigre",
-     "Les moines de la Voie du Tigre allient la discipline à la sauvagerie. Leurs mains sont des griffes, leurs sens ceux d'un félin en chasse, et leurs attaques tombent avec le poids soudain d'un bond. Ils s'entraînent dans les jungles de Jalaray et les monastères de montagne de Pardesh, où ils apprennent à canaliser l'instinct primitif sans perdre leur concentration."
+     "Les moines de la Voie du Tigre allient la discipline à la sauvagerie. Leurs mains sont des griffes, leurs sens ceux d'un félin en chasse, et leurs attaques tombent avec le poids soudain d'un bond. Ils s'entraînent dans les jungles de Jalaray et les monastères de montagne de Pardesh, où ils apprennent à canaliser l'instinct primitif sans perdre leur concentration.",
+     [
+      760,
+      748
+     ]
     ],
     [
      "Way of the Turtle",
      "Monks of the Way of the Turtle are patient and unyielding. They learn that survival is not weakness but wisdom, and that a slow, steady hand can turn aside the swiftest strike. Through breathing exercises and rooted stances, they make their bodies into living shells, guarding their allies and outlasting every enemy.",
      "Voie de la Tortue",
-     "Les moines de la Voie de la Tortue sont patients et inflexibles. Ils apprennent que survivre n'est pas une faiblesse, mais une sagesse, et qu'une main lente et sûre peut détourner le coup le plus rapide. Par des exercices de souffle et des postures enracinées, ils font de leur corps une carapace vivante, protègent leurs alliés et tiennent plus longtemps que tout ennemi."
+     "Les moines de la Voie de la Tortue sont patients et inflexibles. Ils apprennent que survivre n'est pas une faiblesse, mais une sagesse, et qu'une main lente et sûre peut détourner le coup le plus rapide. Par des exercices de souffle et des postures enracinées, ils font de leur corps une carapace vivante, protègent leurs alliés et tiennent plus longtemps que tout ennemi.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Way of the Wolf",
      "The wolf never hunts alone. Monks of the Way of the Wolf weave their ki into a shared spirit, moving and striking in harmony with their companions. Their presence sharpens their allies' reflexes, gives courage in moments of doubt, and opens their enemies to coordinated assaults. To walk the Way of the Wolf is to fight as one with the pack: fierce, loyal, and unstoppable together.",
      "Voie du Loup",
-     "Le loup ne chasse jamais seul. Les moines de la Voie du Loup tissent leur ki en un esprit partagé et se meuvent et frappent en harmonie avec leurs compagnons. Leur présence aiguise les réflexes de leurs alliés, donne du courage dans le doute et ouvre l'ennemi à des assauts coordonnés. Suivre la Voie du Loup, c'est ne faire qu'un avec la meute : farouche, loyale et ensemble irrésistible."
+     "Le loup ne chasse jamais seul. Les moines de la Voie du Loup tissent leur ki en un esprit partagé et se meuvent et frappent en harmonie avec leurs compagnons. Leur présence aiguise les réflexes de leurs alliés, donne du courage dans le doute et ouvre l'ennemi à des assauts coordonnés. Suivre la Voie du Loup, c'est ne faire qu'un avec la meute : farouche, loyale et ensemble irrésistible.",
+     [
+      760,
+      760
+     ]
     ]
    ],
    "rest": []
@@ -2822,73 +3110,121 @@ window.TERRAE_PLAYERS = {
      "Oathbreaker",
      "An Oathbreaker is a paladin who has betrayed the sacred vows that once gave them power. Some fell slowly, one compromise after another; others turned their back on their god in a single moment of rage, ambition, or despair. Their divine magic did not vanish: it soured into something dark and cruel. Scorned by the gods they once served, Oathbreakers usually walk alone, or serve masters far worse than themselves.",
      "Parjure",
-     "Un Parjure est un paladin qui a trahi les vœux sacrés dont il tirait son pouvoir. Certains sont tombés lentement, de compromis en compromis ; d'autres ont tourné le dos à leur dieu en un instant de rage, d'ambition ou de désespoir. Leur magie divine n'a pas disparu : elle s'est aigrie en quelque chose de sombre et de cruel. Méprisés par les dieux qu'ils servaient, les Parjures marchent le plus souvent seuls, ou servent des maîtres bien pires qu'eux."
+     "Un Parjure est un paladin qui a trahi les vœux sacrés dont il tirait son pouvoir. Certains sont tombés lentement, de compromis en compromis ; d'autres ont tourné le dos à leur dieu en un instant de rage, d'ambition ou de désespoir. Leur magie divine n'a pas disparu : elle s'est aigrie en quelque chose de sombre et de cruel. Méprisés par les dieux qu'ils servaient, les Parjures marchent le plus souvent seuls, ou servent des maîtres bien pires qu'eux.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Oath of the Evangelist",
      "Paladins who swear the Oath of the Evangelist carry their god's word to every corner of Terrae. They are warriors, but above all they are orators, preachers, and missionaries, who win hearts with fiery sermons and sway crowds with the conviction in their voice. Where other paladins conquer with the sword, the Evangelist conquers with faith.",
      "Serment de l'Évangéliste",
-     "Les paladins qui prêtent le Serment de l'Évangéliste portent la parole de leur dieu aux quatre coins de Terrae. Ce sont des guerriers, mais avant tout des orateurs, des prédicateurs et des missionnaires, qui gagnent les cœurs par des sermons enflammés et entraînent les foules par la conviction de leur voix. Là où d'autres paladins conquièrent par l'épée, l'Évangéliste conquiert par la foi."
+     "Les paladins qui prêtent le Serment de l'Évangéliste portent la parole de leur dieu aux quatre coins de Terrae. Ce sont des guerriers, mais avant tout des orateurs, des prédicateurs et des missionnaires, qui gagnent les cœurs par des sermons enflammés et entraînent les foules par la conviction de leur voix. Là où d'autres paladins conquièrent par l'épée, l'Évangéliste conquiert par la foi.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Oath of the Flagellant",
      "Paladins who swear the Oath of the Flagellant believe that pain purifies. They whip their own backs in penance, fast until they collapse, and march barefoot over sharp stones, convinced that every wound brings them closer to their god. In battle, their suffering becomes a weapon: the more they bleed, the brighter their faith burns.",
      "Serment du Flagellant",
-     "Les paladins qui prêtent le Serment du Flagellant croient que la douleur purifie. Ils se fouettent le dos en pénitence, jeûnent jusqu'à l'effondrement et marchent pieds nus sur des pierres tranchantes, convaincus que chaque blessure les rapproche de leur dieu. Au combat, leur souffrance devient une arme : plus ils saignent, plus leur foi brûle."
+     "Les paladins qui prêtent le Serment du Flagellant croient que la douleur purifie. Ils se fouettent le dos en pénitence, jeûnent jusqu'à l'effondrement et marchent pieds nus sur des pierres tranchantes, convaincus que chaque blessure les rapproche de leur dieu. Au combat, leur souffrance devient une arme : plus ils saignent, plus leur foi brûle.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Oath of the Hospitaller",
      "Paladins who swear the Oath of the Hospitaller are guardians of travelers, the sick, and the poor. Many belong to orders that keep hospices along the great roads of Terrae, where any weary traveler can find bread, a bed, and care. Malwynn, the Goddess of the Household, is their most common patron. Their journeys always lead them where help is needed most: plague-ridden towns, war-torn valleys, and roads haunted by bandits.",
      "Serment de l'Hospitalier",
-     "Les paladins qui prêtent le Serment de l'Hospitalier sont les gardiens des voyageurs, des malades et des pauvres. Beaucoup appartiennent à des ordres qui tiennent des hospices le long des grandes routes de Terrae, où tout voyageur las trouve du pain, un lit et des soins. Malwynn, déesse du Foyer, est leur patronne la plus commune. Leurs voyages les mènent toujours là où l'on a le plus besoin d'aide : villes frappées par la peste, vallées déchirées par la guerre et routes hantées par les bandits."
+     "Les paladins qui prêtent le Serment de l'Hospitalier sont les gardiens des voyageurs, des malades et des pauvres. Beaucoup appartiennent à des ordres qui tiennent des hospices le long des grandes routes de Terrae, où tout voyageur las trouve du pain, un lit et des soins. Malwynn, déesse du Foyer, est leur patronne la plus commune. Leurs voyages les mènent toujours là où l'on a le plus besoin d'aide : villes frappées par la peste, vallées déchirées par la guerre et routes hantées par les bandits.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Oath of the Knight",
      "Paladins who swear the Oath of the Knight embody honor, loyalty, and chivalry. Some are born into noble houses and trained from childhood to bear the title; others earn their spurs through acts of courage. All of them stand as defenders of the innocent and keepers of their word, and many serve Tyrus, the God of Justice, or the lord who knighted them.",
      "Serment du Chevalier",
-     "Les paladins qui prêtent le Serment du Chevalier incarnent l'honneur, la loyauté et la chevalerie. Certains naissent dans des maisons nobles et sont formés dès l'enfance à porter ce titre ; d'autres gagnent leurs éperons par des actes de courage. Tous défendent les innocents et tiennent parole, et beaucoup servent Tyrus, dieu de la Justice, ou le seigneur qui les a adoubés."
+     "Les paladins qui prêtent le Serment du Chevalier incarnent l'honneur, la loyauté et la chevalerie. Certains naissent dans des maisons nobles et sont formés dès l'enfance à porter ce titre ; d'autres gagnent leurs éperons par des actes de courage. Tous défendent les innocents et tiennent parole, et beaucoup servent Tyrus, dieu de la Justice, ou le seigneur qui les a adoubés.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Oath of the Lightbringer",
      "Paladins who swear the Oath of the Lightbringer carry the sun into the darkest places of the world. They are students of radiant magic as much as warriors, blending their swordplay with holy light that burns undead, reveals hidden evil, and gives hope to the lost. Many serve Rah or other gods of the sun and the dawn.",
      "Serment du Porteur de lumière",
-     "Les paladins qui prêtent le Serment du Porteur de lumière portent le soleil dans les lieux les plus sombres du monde. Étudiants de la magie radieuse autant que guerriers, ils mêlent à leur escrime une lumière sainte qui brûle les morts-vivants, révèle le mal caché et rend espoir aux égarés. Beaucoup servent Rah ou d'autres dieux du soleil et de l'aube."
+     "Les paladins qui prêtent le Serment du Porteur de lumière portent le soleil dans les lieux les plus sombres du monde. Étudiants de la magie radieuse autant que guerriers, ils mêlent à leur escrime une lumière sainte qui brûle les morts-vivants, révèle le mal caché et rend espoir aux égarés. Beaucoup servent Rah ou d'autres dieux du soleil et de l'aube.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Oath of the Martyr",
      "Paladins who swear the Oath of the Martyr have already accepted their death. They don't seek it, but they will not hesitate to give their life if it means saving others, certain that Nepthys will judge their soul kindly when the time comes. Bold to the point of recklessness, they always stand in the front rank, between evil and those who cannot defend themselves.",
      "Serment du Martyr",
-     "Les paladins qui prêtent le Serment du Martyr ont déjà accepté leur mort. Ils ne la cherchent pas, mais n'hésiteront pas à donner leur vie pour en sauver d'autres, certains que Nepthys jugera leur âme avec bonté le moment venu. Hardis jusqu'à la témérité, ils se tiennent toujours au premier rang, entre le mal et ceux qui ne peuvent se défendre."
+     "Les paladins qui prêtent le Serment du Martyr ont déjà accepté leur mort. Ils ne la cherchent pas, mais n'hésiteront pas à donner leur vie pour en sauver d'autres, certains que Nepthys jugera leur âme avec bonté le moment venu. Hardis jusqu'à la témérité, ils se tiennent toujours au premier rang, entre le mal et ceux qui ne peuvent se défendre.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Oath of the Shepherd",
      "Paladins who swear the Oath of the Shepherd watch over their companions as a shepherd watches over a flock. They place the safety of others above their own, rally the weary with a word, and stand firm so that their allies can fight as one. A Shepherd is more than a warrior: they are a leader whose faith steadies every heart around them.",
      "Serment du Berger",
-     "Les paladins qui prêtent le Serment du Berger veillent sur leurs compagnons comme un berger sur son troupeau. Ils placent la sécurité des autres avant la leur, rallient les plus las d'un mot et tiennent bon pour que leurs alliés se battent comme un seul. Un Berger est plus qu'un guerrier : c'est un meneur dont la foi affermit tous les cœurs autour de lui."
+     "Les paladins qui prêtent le Serment du Berger veillent sur leurs compagnons comme un berger sur son troupeau. Ils placent la sécurité des autres avant la leur, rallient les plus las d'un mot et tiennent bon pour que leurs alliés se battent comme un seul. Un Berger est plus qu'un guerrier : c'est un meneur dont la foi affermit tous les cœurs autour de lui.",
+     [
+      573,
+      860
+     ]
     ],
     [
      "Oath of the Templar",
      "Paladins who swear the Oath of the Templar guard what is holy: temples, relics, pilgrims, and the chosen of the gods. They see themselves as living walls between the sacred and those who would defile it, and their vigilance never sleeps. Many temple orders of Terrae keep a company of Templars, and their oaths are sworn on the very relics they protect.",
      "Serment du Templier",
-     "Les paladins qui prêtent le Serment du Templier gardent ce qui est saint : temples, reliques, pèlerins et élus des dieux. Ils se voient comme des murs vivants entre le sacré et ceux qui voudraient le profaner, et leur vigilance ne dort jamais. De nombreux ordres religieux de Terrae entretiennent une compagnie de Templiers, qui jurent sur les reliques mêmes qu'ils protègent."
+     "Les paladins qui prêtent le Serment du Templier gardent ce qui est saint : temples, reliques, pèlerins et élus des dieux. Ils se voient comme des murs vivants entre le sacré et ceux qui voudraient le profaner, et leur vigilance ne dort jamais. De nombreux ordres religieux de Terrae entretiennent une compagnie de Templiers, qui jurent sur les reliques mêmes qu'ils protègent.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Oath of the Tyrant",
      "Paladins who swear the Oath of the Tyrant are not champions of justice, but enforcers of domination. Warlords, despots, and iron-fisted governors, they believe that strength alone gives the right to rule. Mercy is weakness, fear is a tool, and obedience is the natural order of the world. Dark gods such as Chamad and Skaar reward them generously.",
      "Serment du Tyran",
-     "Les paladins qui prêtent le Serment du Tyran ne sont pas des champions de la justice, mais des exécuteurs de la domination. Seigneurs de guerre, despotes et gouverneurs à la poigne de fer, ils croient que seule la force donne le droit de régner. La pitié est une faiblesse, la peur un outil, et l'obéissance l'ordre naturel du monde. De sombres dieux comme Chamad et Skaar les récompensent généreusement."
+     "Les paladins qui prêtent le Serment du Tyran ne sont pas des champions de la justice, mais des exécuteurs de la domination. Seigneurs de guerre, despotes et gouverneurs à la poigne de fer, ils croient que seule la force donne le droit de régner. La pitié est une faiblesse, la peur un outil, et l'obéissance l'ordre naturel du monde. De sombres dieux comme Chamad et Skaar les récompensent généreusement.",
+     [
+      760,
+      444
+     ]
     ],
     [
      "Oath of the Watcher",
      "Paladins who swear the Oath of the Watcher keep guard on the borders of the mortal world. The planes of Terrae touch one another in countless places, and through the cracks come fiends from Hell and the Abyss, wild spirits of the Faerie Plane, and stranger horrors from beyond the Astral Sea. Watchers train body and mind to resist these intruders and send them back where they came from.",
      "Serment du Veilleur",
-     "Les paladins qui prêtent le Serment du Veilleur montent la garde aux frontières du monde mortel. Les plans de Terrae se touchent en d'innombrables lieux, et par les fissures arrivent des fiélons de l'Enfer et des Abysses, des esprits sauvages du Plan Féerique et des horreurs plus étranges venues d'au-delà de la Mer Astrale. Les Veilleurs entraînent leur corps et leur esprit à résister à ces intrus et à les renvoyer d'où ils viennent."
+     "Les paladins qui prêtent le Serment du Veilleur montent la garde aux frontières du monde mortel. Les plans de Terrae se touchent en d'innombrables lieux, et par les fissures arrivent des fiélons de l'Enfer et des Abysses, des esprits sauvages du Plan Féerique et des horreurs plus étranges venues d'au-delà de la Mer Astrale. Les Veilleurs entraînent leur corps et leur esprit à résister à ces intrus et à les renvoyer d'où ils viennent.",
+     [
+      760,
+      392
+     ]
     ],
     [
      "Oath of the Zealot",
      "Paladins who swear the Oath of the Zealot believe that only one god deserves worship: their own. Relentless crusaders and inquisitors, they convert the faithless and punish the heretic, and they see their god's will as the only truth. In the holy wars that have scarred the history of Terrae, Zealots have always marched in the first ranks.",
      "Serment du Zélote",
-     "Les paladins qui prêtent le Serment du Zélote croient qu'un seul dieu mérite d'être vénéré : le leur. Croisés et inquisiteurs implacables, ils convertissent les incroyants, punissent les hérétiques et voient dans la volonté de leur dieu la seule vérité. Dans les guerres saintes qui ont marqué l'histoire de Terrae, les Zélotes ont toujours marché aux premiers rangs."
+     "Les paladins qui prêtent le Serment du Zélote croient qu'un seul dieu mérite d'être vénéré : le leur. Croisés et inquisiteurs implacables, ils convertissent les incroyants, punissent les hérétiques et voient dans la volonté de leur dieu la seule vérité. Dans les guerres saintes qui ont marqué l'histoire de Terrae, les Zélotes ont toujours marché aux premiers rangs.",
+     [
+      546,
+      860
+     ]
     ]
    ],
    "rest": []
@@ -2913,73 +3249,121 @@ window.TERRAE_PLAYERS = {
      "Beastlord Conclave",
      "Rangers of the Beastlord Conclave share their life with a single animal companion, bound to them by a pact older than words. The beast is not a pet or a mount, but an equal: a partner in the hunt, a guardian in the night, and a second soul walking beside the ranger. Many Beastlords say that Kernunnos himself chose their companion for them.",
      "Conclave du Maître des bêtes",
-     "Les rôdeurs de ce conclave partagent leur vie avec un unique compagnon animal, auquel les lie un pacte plus ancien que les mots. La bête n'est ni un familier ni une monture, mais une égale : une partenaire de chasse, une gardienne dans la nuit et une seconde âme qui marche à leurs côtés. Beaucoup disent que Kernunnos lui-même a choisi leur compagnon."
+     "Les rôdeurs de ce conclave partagent leur vie avec un unique compagnon animal, auquel les lie un pacte plus ancien que les mots. La bête n'est ni un familier ni une monture, mais une égale : une partenaire de chasse, une gardienne dans la nuit et une seconde âme qui marche à leurs côtés. Beaucoup disent que Kernunnos lui-même a choisi leur compagnon.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Bounty Hunter Conclave",
      "Rangers who join the Bounty Hunter Conclave are relentless trackers and expert hunters, adept at capturing or neutralizing their targets in any environment. With skills finely tuned to the pursuit of justice, or profit, they are feared by those they hunt and respected by those who hire them.",
      "Conclave du Chasseur de primes",
-     "Les rôdeurs qui rejoignent le conclave du Chasseur de primes sont des pisteurs implacables et des chasseurs experts, habiles à capturer ou à neutraliser leur cible en tout lieu. Leurs talents sont affûtés pour la quête de la justice, ou du profit ; ils sont craints de ceux qu'ils traquent et respectés de ceux qui les engagent."
+     "Les rôdeurs qui rejoignent le conclave du Chasseur de primes sont des pisteurs implacables et des chasseurs experts, habiles à capturer ou à neutraliser leur cible en tout lieu. Leurs talents sont affûtés pour la quête de la justice, ou du profit ; ils sont craints de ceux qu'ils traquent et respectés de ceux qui les engagent.",
+     [
+      702,
+      860
+     ]
     ],
     [
      "Eldritch Archer Conclave",
      "Rangers of the Eldritch Archer Conclave learned their art from the elven wardens of the old forests, who wove spells into their bowstrings long before the first human kingdoms rose. Their arrows burn, freeze, thunder, and bend in flight, and an Eldritch Archer can turn a single shot into a small storm of magic.",
      "Conclave de l'Archer occulte",
-     "Les rôdeurs du conclave de l'Archer occulte ont appris leur art des gardiens elfes des vieilles forêts, qui tissaient des sorts dans la corde de leurs arcs bien avant les premiers royaumes humains. Leurs flèches brûlent, gèlent, tonnent et s'infléchissent en vol, et un Archer occulte peut changer un seul tir en une petite tempête de magie."
+     "Les rôdeurs du conclave de l'Archer occulte ont appris leur art des gardiens elfes des vieilles forêts, qui tissaient des sorts dans la corde de leurs arcs bien avant les premiers royaumes humains. Leurs flèches brûlent, gèlent, tonnent et s'infléchissent en vol, et un Archer occulte peut changer un seul tir en une petite tempête de magie.",
+     [
+      760,
+      784
+     ]
     ],
     [
      "Explorer Conclave",
      "Rangers of the Explorer Conclave chart unknown lands, rediscover forgotten ruins, and open roads where none existed. They don't travel with a beast, but with a loyal companion: a squire, a guide, a porter, or an old friend who shares their thirst for the horizon. Together, they map the blank spaces of Terrae.",
      "Conclave de l'Explorateur",
-     "Les rôdeurs du conclave de l'Explorateur cartographient des terres inconnues, redécouvrent des ruines oubliées et ouvrent des routes là où il n'y en avait pas. Ils ne voyagent pas avec une bête, mais avec un compagnon loyal : un écuyer, un guide, un porteur ou un vieil ami qui partage leur soif d'horizon. Ensemble, ils remplissent les espaces blancs de la carte de Terrae."
+     "Les rôdeurs du conclave de l'Explorateur cartographient des terres inconnues, redécouvrent des ruines oubliées et ouvrent des routes là où il n'y en avait pas. Ils ne voyagent pas avec une bête, mais avec un compagnon loyal : un écuyer, un guide, un porteur ou un vieil ami qui partage leur soif d'horizon. Ensemble, ils remplissent les espaces blancs de la carte de Terrae.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Grove Keeper Conclave",
      "Rangers of the Grove Keeper Conclave guard the sacred groves and ancient woods of Terrae, often alongside the druidic circles of Chenariel. They are the sword arm of the forest: where druids heal and preserve, Grove Keepers patrol, hunt poachers, and strike down those who would burn or defile the trees. The spirits of the wild answer their call in return.",
      "Conclave du Gardien des bosquets",
-     "Les rôdeurs du conclave du Gardien des bosquets protègent les bosquets sacrés et les bois anciens de Terrae, souvent aux côtés des cercles druidiques de Chenariel. Ils sont le bras armé de la forêt : là où les druides soignent et préservent, eux patrouillent, chassent les braconniers et abattent ceux qui voudraient brûler ou profaner les arbres. En retour, les esprits du monde sauvage répondent à leur appel."
+     "Les rôdeurs du conclave du Gardien des bosquets protègent les bosquets sacrés et les bois anciens de Terrae, souvent aux côtés des cercles druidiques de Chenariel. Ils sont le bras armé de la forêt : là où les druides soignent et préservent, eux patrouillent, chassent les braconniers et abattent ceux qui voudraient brûler ou profaner les arbres. En retour, les esprits du monde sauvage répondent à leur appel.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Gunslinger Conclave",
      "Gunpowder is rare and feared in Terrae, the secret of a few workshops and military academies. Rangers of the Gunslinger Conclave have mastered these thundering weapons. Scouts, duelists, and marksmen, they combine a ranger's patience with the brutal power of black powder, and their shots echo across the battlefield like thunder.",
      "Conclave du Pistolier",
-     "La poudre à canon est rare et crainte sur Terrae, secret de quelques ateliers et académies militaires. Les rôdeurs de ce conclave ont maîtrisé ces armes tonnantes. Éclaireurs, duellistes et tireurs d'élite, ils allient la patience du rôdeur à la puissance brutale de la poudre noire, et leurs tirs résonnent sur le champ de bataille comme le tonnerre."
+     "La poudre à canon est rare et crainte sur Terrae, secret de quelques ateliers et académies militaires. Les rôdeurs de ce conclave ont maîtrisé ces armes tonnantes. Éclaireurs, duellistes et tireurs d'élite, ils allient la patience du rôdeur à la puissance brutale de la poudre noire, et leurs tirs résonnent sur le champ de bataille comme le tonnerre.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Pirate Conclave",
      "Rangers of the Pirate Conclave hunt on the open sea. They know the currents of the Scardeep Sea and the hidden coves of Jalaray, and they fight as easily on a pitching deck as on solid ground. Raiders, privateers, and smugglers, they are masters of the ambush, the boarding action, and the dirty trick.",
      "Conclave du Pirate",
-     "Les rôdeurs du conclave du Pirate chassent en haute mer. Ils connaissent les courants de la Scardeep Sea et les criques cachées de Jalaray, et se battent aussi bien sur un pont qui tangue que sur la terre ferme. Pillards, corsaires et contrebandiers, ils sont maîtres de l'embuscade, de l'abordage et du mauvais coup."
+     "Les rôdeurs du conclave du Pirate chassent en haute mer. Ils connaissent les courants de la Scardeep Sea et les criques cachées de Jalaray, et se battent aussi bien sur un pont qui tangue que sur la terre ferme. Pillards, corsaires et contrebandiers, ils sont maîtres de l'embuscade, de l'abordage et du mauvais coup.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Planewalker Conclave",
      "The planes of Terrae are layered like the pages of a book, and here and there the pages tear. Rangers of the Planewalker Conclave track what slips through those tears: fiends from Hell and the Abyss, lost spirits of the Ethereal Plane, and stranger things from beyond the Astral Sea. They know the hidden gates, the drifting rifts, and the paths between worlds, and they walk them when the hunt demands it.",
      "Conclave du Marcheur des plans",
-     "Les plans de Terrae se superposent comme les pages d'un livre, et çà et là, les pages se déchirent. Les rôdeurs du conclave du Marcheur des plans traquent ce qui se glisse par ces déchirures : fiélons de l'Enfer et des Abysses, esprits égarés du Plan Éthéré et choses plus étranges venues d'au-delà de la Mer Astrale. Ils connaissent les portes cachées, les failles errantes et les chemins entre les mondes, et les empruntent quand la chasse l'exige."
+     "Les plans de Terrae se superposent comme les pages d'un livre, et çà et là, les pages se déchirent. Les rôdeurs du conclave du Marcheur des plans traquent ce qui se glisse par ces déchirures : fiélons de l'Enfer et des Abysses, esprits égarés du Plan Éthéré et choses plus étranges venues d'au-delà de la Mer Astrale. Ils connaissent les portes cachées, les failles errantes et les chemins entre les mondes, et les empruntent quand la chasse l'exige.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Night Vanguard Conclave",
      "Rangers of the Night Vanguard Conclave hunt the undead. Since Nemokh's servants first rose from their graves, these grim warriors have kept watch over cemeteries, plague villages, and haunted ruins. Armed with blessed steel and unshakable discipline, they walk the night so that others may sleep, and many offer their prayers to Nepthys, who guards the passage of souls.",
      "Conclave de l'Avant-garde nocturne",
-     "Les rôdeurs du conclave de l'Avant-garde nocturne chassent les morts-vivants. Depuis que les serviteurs de Nemokh se sont levés de leurs tombes, ces guerriers austères veillent sur les cimetières, les villages pestiférés et les ruines hantées. Armés d'acier béni et d'une discipline inébranlable, ils arpentent la nuit pour que d'autres puissent dormir, et beaucoup adressent leurs prières à Nepthys, qui garde le passage des âmes."
+     "Les rôdeurs du conclave de l'Avant-garde nocturne chassent les morts-vivants. Depuis que les serviteurs de Nemokh se sont levés de leurs tombes, ces guerriers austères veillent sur les cimetières, les villages pestiférés et les ruines hantées. Armés d'acier béni et d'une discipline inébranlable, ils arpentent la nuit pour que d'autres puissent dormir, et beaucoup adressent leurs prières à Nepthys, qui garde le passage des âmes.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Red Moon Conclave",
      "The Red Moon Conclave is a cursed order of monster hunters. Each of its members carries the blood of the werewolf, and each has learned to cage the beast instead of becoming its slave. Under the red moon, they hunt the creatures of the night with the very claws the curse gave them, but the beast within always waits for its chance to break free.",
      "Conclave de la Lune rouge",
-     "Le conclave de la Lune rouge est un ordre maudit de chasseurs de monstres. Chacun de ses membres porte le sang du loup-garou, et chacun a appris à mettre la bête en cage au lieu d'en devenir l'esclave. Sous la lune rouge, ils traquent les créatures de la nuit avec les griffes mêmes que la malédiction leur a données, mais la bête en eux attend toujours l'occasion de se libérer."
+     "Le conclave de la Lune rouge est un ordre maudit de chasseurs de monstres. Chacun de ses membres porte le sang du loup-garou, et chacun a appris à mettre la bête en cage au lieu d'en devenir l'esclave. Sous la lune rouge, ils traquent les créatures de la nuit avec les griffes mêmes que la malédiction leur a données, mais la bête en eux attend toujours l'occasion de se libérer.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Urban Stalker Conclave",
      "Rangers of the Urban Stalker Conclave hunt in a different wilderness: the maze of alleys, rooftops, and sewers of Terrae's great cities. They know every shortcut and every hiding place, track their quarry through bustling markets, and vanish into the crowd as easily as a forest ranger vanishes into the trees.",
      "Conclave du Traqueur urbain",
-     "Les rôdeurs du conclave du Traqueur urbain chassent dans une autre nature sauvage : le dédale de ruelles, de toits et d'égouts des grandes cités de Terrae. Ils connaissent chaque raccourci et chaque cachette, pistent leur proie à travers les marchés animés et disparaissent dans la foule aussi aisément qu'un rôdeur des bois entre les arbres."
+     "Les rôdeurs du conclave du Traqueur urbain chassent dans une autre nature sauvage : le dédale de ruelles, de toits et d'égouts des grandes cités de Terrae. Ils connaissent chaque raccourci et chaque cachette, pistent leur proie à travers les marchés animés et disparaissent dans la foule aussi aisément qu'un rôdeur des bois entre les arbres.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Vigilante Conclave",
      "Rangers of the Vigilante Conclave bring law to the places where no law reaches: frontier villages, mining camps, and lonely roads far from any lord's court. Part sheriff, part bounty hunter, they are known for their fairness, but also for the speed with which they draw their weapons when justice demands it.",
      "Conclave du Justicier",
-     "Les rôdeurs du conclave du Justicier apportent la loi là où aucune loi n'arrive : villages de frontière, camps de mineurs et routes solitaires, loin de la cour de tout seigneur. À la fois shérifs et chasseurs de primes, ils sont connus pour leur équité, mais aussi pour la vitesse à laquelle ils dégainent quand la justice l'exige."
+     "Les rôdeurs du conclave du Justicier apportent la loi là où aucune loi n'arrive : villages de frontière, camps de mineurs et routes solitaires, loin de la cour de tout seigneur. À la fois shérifs et chasseurs de primes, ils sont connus pour leur équité, mais aussi pour la vitesse à laquelle ils dégainent quand la justice l'exige.",
+     [
+      524,
+      860
+     ]
     ]
    ],
    "rest": []
@@ -3004,73 +3388,121 @@ window.TERRAE_PLAYERS = {
      "Lodge of the Assassin",
      "Rogues of the Lodge of the Assassin are professional killers. Some serve guilds of shadow that sell death to the highest bidder, others are agents of kings or cults who need certain people to disappear. They study their targets for days, strike once, and vanish before the body hits the ground.",
      "Loge de l'Assassin",
-     "Les roublards de la loge de l'Assassin sont des tueurs professionnels. Certains servent des guildes de l'ombre qui vendent la mort au plus offrant, d'autres sont les agents de rois ou de cultes qui ont besoin de voir disparaître certaines personnes. Ils étudient leur cible pendant des jours, frappent une seule fois et s'évanouissent avant que le corps ne touche le sol."
+     "Les roublards de la loge de l'Assassin sont des tueurs professionnels. Certains servent des guildes de l'ombre qui vendent la mort au plus offrant, d'autres sont les agents de rois ou de cultes qui ont besoin de voir disparaître certaines personnes. Ils étudient leur cible pendant des jours, frappent une seule fois et s'évanouissent avant que le corps ne touche le sol.",
+     [
+      681,
+      860
+     ]
     ],
     [
      "Lodge of the Blade Thrower",
      "Rogues of the Lodge of the Blade Thrower never run out of knives. Circus performers, duelists, and silent killers, they can split a candle wick at forty paces, curve a dagger around a pillar, or pin a fleeing thief's cloak to a door. For them, a blade in the hand is good, but a blade in the air is better.",
      "Loge du Lanceur de lames",
-     "Les roublards de la loge du Lanceur de lames ne sont jamais à court de couteaux. Artistes de cirque, duellistes et tueurs silencieux, ils fendent la mèche d'une bougie à quarante pas, courbent la trajectoire d'une dague autour d'un pilier ou clouent à une porte la cape d'un voleur en fuite. Pour eux, une lame en main est une bonne chose, mais une lame en l'air vaut mieux."
+     "Les roublards de la loge du Lanceur de lames ne sont jamais à court de couteaux. Artistes de cirque, duellistes et tueurs silencieux, ils fendent la mèche d'une bougie à quarante pas, courbent la trajectoire d'une dague autour d'un pilier ou clouent à une porte la cape d'un voleur en fuite. Pour eux, une lame en main est une bonne chose, mais une lame en l'air vaut mieux.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Lodge of the Gadgeteer",
      "Rogues of the Lodge of the Gadgeteer are tinkerers and inventors. Some trained in the workshops of the goldfinger halflings, others in the manufactories of the dwarves, the makeshift laboratories of the goblins, or among the clockmakers who learned their craft from the Kasmen. All of them carry pockets full of springs, gears, and powder charges. Their gadgets open locks, blind guards, and blow doors off their hinges, turning every fight into a showcase of ingenuity.",
      "Loge du Bricoleur",
-     "Les roublards de la loge du Bricoleur sont des inventeurs. Beaucoup se sont formés dans les ateliers des halfelins Goldfinger, les manufactures naines, les laboratoires gobelins ou chez les horlogers qui tiennent leur art des kasmen, et leurs poches débordent de ressorts, d'engrenages et de charges de poudre. Leurs gadgets ouvrent les serrures, aveuglent les gardes et font sauter les portes de leurs gonds, et chaque combat devient une vitrine d'ingéniosité."
+     "Les roublards de la loge du Bricoleur sont des inventeurs. Beaucoup se sont formés dans les ateliers des halfelins Goldfinger, les manufactures naines, les laboratoires gobelins ou chez les horlogers qui tiennent leur art des kasmen, et leurs poches débordent de ressorts, d'engrenages et de charges de poudre. Leurs gadgets ouvrent les serrures, aveuglent les gardes et font sauter les portes de leurs gonds, et chaque combat devient une vitrine d'ingéniosité.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Lodge of the Masked Hero",
      "Rogues of the Lodge of the Masked Hero live two lives. By day, they are nobles, merchants, scholars, or humble workers; by night, they put on a mask and wage a secret war against crime and corruption. To criminals, their masked persona is a nightmare; to the oppressed, a legend whispered with hope.",
      "Loge du Héros masqué",
-     "Les roublards de la loge du Héros masqué mènent deux vies. Le jour, ils sont nobles, marchands, érudits ou humbles travailleurs ; la nuit, ils mettent un masque et livrent une guerre secrète au crime et à la corruption. Pour les criminels, leur double masqué est un cauchemar ; pour les opprimés, une légende que l'on murmure avec espoir."
+     "Les roublards de la loge du Héros masqué mènent deux vies. Le jour, ils sont nobles, marchands, érudits ou humbles travailleurs ; la nuit, ils mettent un masque et livrent une guerre secrète au crime et à la corruption. Pour les criminels, leur double masqué est un cauchemar ; pour les opprimés, une légende que l'on murmure avec espoir.",
+     [
+      653,
+      860
+     ]
     ],
     [
      "Lodge of the Shadow Dancer",
-     "Rogues of the Lodge of the Shadow Dancer have learned to step into the darkness and come out somewhere else. Some say their lodge struck a pact with the Shadow Plane long ago; others claim they learned from the dark elves who fled into the shadows after the Purge. Whatever the truth, these rogues move unseen through dim light and strike from the darkness like phantoms.",
+     "Rogues of the Lodge of the Shadow Dancer step into the darkness and strike from it like phantoms. Some say their lodge struck a pact with natives of the Shadow Plane long ago; others claim they learned from the dark elves who fled into the shadows after the Purge.",
      "Loge du Danseur d'ombre",
-     "Les roublards de la loge du Danseur d'ombre ont appris à entrer dans l'obscurité et à en ressortir ailleurs. Certains disent que leur loge a jadis conclu un pacte avec le Plan de l'Ombre ; d'autres, qu'ils ont appris auprès des elfes noirs qui fuirent dans l'ombre après la Purge. Quoi qu'il en soit, ils se déplacent sans être vus dans la pénombre et frappent depuis les ténèbres comme des fantômes."
+     "Les roublards de la loge du Danseur d'ombre entrent dans l'obscurité et en frappent comme des fantômes. Certains disent que leur loge a jadis conclu un pacte avec des habitants du Plan de l'Ombre ; d'autres, qu'ils ont appris auprès des elfes noirs qui fuirent dans l'ombre après la Purge.",
+     [
+      760,
+      463
+     ]
     ],
     [
      "Lodge of the Skirmisher",
      "Rogues of the Lodge of the Skirmisher are scouts and outriders. They range ahead of armies and caravans, spot weaknesses in an enemy line at a glance, and share what they see with their allies through signals and whistles. In battle, they strike and withdraw, always making sure their companions land the decisive blow.",
      "Loge du Tirailleur",
-     "Les roublards de la loge du Tirailleur sont des éclaireurs et des avant-coureurs. Ils devancent les armées et les caravanes, repèrent d'un coup d'œil les faiblesses d'une ligne ennemie et partagent ce qu'ils voient avec leurs alliés par signaux et sifflements. Au combat, ils frappent et se retirent, en veillant toujours à ce que leurs compagnons portent le coup décisif."
+     "Les roublards de la loge du Tirailleur sont des éclaireurs et des avant-coureurs. Ils devancent les armées et les caravanes, repèrent d'un coup d'œil les faiblesses d'une ligne ennemie et partagent ce qu'ils voient avec leurs alliés par signaux et sifflements. Au combat, ils frappent et se retirent, en veillant toujours à ce que leurs compagnons portent le coup décisif.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Lodge of the Soulblade",
      "Rogues of the Lodge of the Soulblade are feared hunters who feed their blades with the souls of the fallen. Through forbidden rites, often whispered to come from the worshippers of Nemokh, they bind fragments of their victims' spirits to their weapons and their own bodies. The more they kill, the stronger and more ghostly they become.",
      "Loge de la Lame d'âme",
-     "Les roublards de la loge de la Lame d'âme sont des chasseurs redoutés qui nourrissent leurs lames des âmes de leurs victimes. Par des rites interdits, que l'on dit souvent venus des adorateurs de Nemokh, ils lient des fragments d'esprit à leurs armes et à leur propre corps. Plus ils tuent, plus ils deviennent forts et spectraux."
+     "Les roublards de la loge de la Lame d'âme sont des chasseurs redoutés qui nourrissent leurs lames des âmes de leurs victimes. Par des rites interdits, que l'on dit souvent venus des adorateurs de Nemokh, ils lient des fragments d'esprit à leurs armes et à leur propre corps. Plus ils tuent, plus ils deviennent forts et spectraux.",
+     [
+      760,
+      638
+     ]
     ],
     [
      "Lodge of the Spy",
      "Rogues of the Lodge of the Spy work in the shadows of society. They slip into palaces and guild halls, collect secrets like coins, and steer events from behind a smile. Courtiers, informants, and double agents, they rarely draw a blade, because the right word in the right ear is far more dangerous.",
      "Loge de l'Espion",
-     "Les roublards de la loge de l'Espion œuvrent dans les ombres de la société. Ils se glissent dans les palais et les halles des guildes, collectionnent les secrets comme des pièces et dirigent les événements derrière un sourire. Courtisans, informateurs et agents doubles, ils tirent rarement une lame, car le bon mot dans la bonne oreille est bien plus dangereux."
+     "Les roublards de la loge de l'Espion œuvrent dans les ombres de la société. Ils se glissent dans les palais et les halles des guildes, collectionnent les secrets comme des pièces et dirigent les événements derrière un sourire. Courtisans, informateurs et agents doubles, ils tirent rarement une lame, car le bon mot dans la bonne oreille est bien plus dangereux.",
+     [
+      760,
+      737
+     ]
     ],
     [
      "Lodge of the Thief",
      "You hone your skills in the larcenous arts. Burglars, bandits, cutpurses, and other criminals typically follow this archetype, but so do rogues who prefer to think of themselves as professional treasure seekers, explorers, delvers, and investigators. In addition to improving your agility and stealth, you learn skills useful for delving into ancient ruins, reading unfamiliar languages, and using magic items you normally couldn't employ.",
      "Loge du Voleur",
-     "Vous affûtez vos talents dans l'art du larcin. Cambrioleurs, bandits, coupe-bourses et autres criminels suivent souvent cette voie, mais aussi des roublards qui se voient plutôt comme des chasseurs de trésors, des explorateurs et des enquêteurs. En plus de gagner en agilité et en discrétion, vous apprenez à explorer d'anciennes ruines, à lire des langues inconnues et à utiliser des objets magiques qui vous seraient normalement interdits."
+     "Vous affûtez vos talents dans l'art du larcin. Cambrioleurs, bandits, coupe-bourses et autres criminels suivent souvent cette voie, mais aussi des roublards qui se voient plutôt comme des chasseurs de trésors, des explorateurs et des enquêteurs. En plus de gagner en agilité et en discrétion, vous apprenez à explorer d'anciennes ruines, à lire des langues inconnues et à utiliser des objets magiques qui vous seraient normalement interdits.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Lodge of the Thug",
      "Rogues of the Lodge of the Thug are the muscle of the underworld: enforcers, debt collectors, and bouncers who solve problems with fists and threats. They aren't refined tricksters or silent killers. They overwhelm their enemies with brute force, dirty tactics, and a reputation that makes grown men tremble.",
      "Loge de la Brute",
-     "Les roublards de la loge de la Brute sont les muscles de la pègre : hommes de main, collecteurs de dettes et videurs, qui règlent les problèmes par les poings et les menaces. Ce ne sont ni des fripons raffinés ni des tueurs silencieux. Ils submergent leurs ennemis par la force brute, les coups bas et une réputation qui fait trembler les plus endurcis."
+     "Les roublards de la loge de la Brute sont les muscles de la pègre : hommes de main, collecteurs de dettes et videurs, qui règlent les problèmes par les poings et les menaces. Ce ne sont ni des fripons raffinés ni des tueurs silencieux. Ils submergent leurs ennemis par la force brute, les coups bas et une réputation qui fait trembler les plus endurcis.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Lodge of the Toxicologist",
      "Rogues of the Lodge of the Toxicologist are masters of venom. They harvest it from snakes and spiders, distill it from rare plants, and blend it into poisons that cripple, blind, or kill. Years of handling these deadly substances have made their bodies resistant to the very toxins they brew.",
      "Loge du Toxicologue",
-     "Les roublards de la loge du Toxicologue sont maîtres du venin. Ils le récoltent sur les serpents et les araignées, le distillent à partir de plantes rares et le mélangent en poisons qui paralysent, aveuglent ou tuent. Des années à manier ces substances mortelles ont rendu leur corps résistant aux toxines mêmes qu'ils préparent."
+     "Les roublards de la loge du Toxicologue sont maîtres du venin. Ils le récoltent sur les serpents et les araignées, le distillent à partir de plantes rares et le mélangent en poisons qui paralysent, aveuglent ou tuent. Des années à manier ces substances mortelles ont rendu leur corps résistant aux toxines mêmes qu'ils préparent.",
+     [
+      528,
+      860
+     ]
     ],
     [
      "Lodge of the Trickster",
      "Rogues of the Lodge of the Trickster blend cunning with arcane magic. They learned a few spells from a careless wizard, a stolen grimoire, or a fey bargain, and they use them as tools of the trade: illusions to distract, enchantments to confuse, and small charms to open what should stay closed. When they strike, their enemies rarely know what is real.",
      "Loge du Fripon",
-     "Les roublards de la loge du Fripon mêlent la ruse à la magie arcanique. Ils ont appris quelques sorts d'un magicien négligent, d'un grimoire volé ou d'un marché avec les fées, et s'en servent comme d'outils du métier : des illusions pour distraire, des enchantements pour troubler et de petits charmes pour ouvrir ce qui devrait rester fermé. Quand ils frappent, leurs ennemis savent rarement ce qui est réel."
+     "Les roublards de la loge du Fripon mêlent la ruse à la magie arcanique. Ils ont appris quelques sorts d'un magicien négligent, d'un grimoire volé ou d'un marché avec les fées, et s'en servent comme d'outils du métier : des illusions pour distraire, des enchantements pour troubler et de petits charmes pour ouvrir ce qui devrait rester fermé. Quand ils frappent, leurs ennemis savent rarement ce qui est réel.",
+     [
+      760,
+      760
+     ]
     ]
    ],
    "rest": []
@@ -3095,73 +3527,121 @@ window.TERRAE_PLAYERS = {
      "Aberrant Bloodline",
      "Sorcerers of the Aberrant Bloodline carry a spark of Limbo in their soul. Perhaps an ancestor glimpsed the shifting chaos of that plane, or a creature from beyond the stars touched their family line. Their magic is strange and unpredictable, bending reality in ways the mind struggles to accept, and it often leaves a mark on their body or their sanity.",
      "Lignée aberrante",
-     "Les ensorceleurs de la Lignée aberrante portent dans l'âme une étincelle de Limbo. Peut-être un ancêtre a-t-il entrevu le chaos mouvant de ce plan, ou une créature venue d'au-delà des étoiles a-t-elle touché leur famille. Leur magie est étrange et imprévisible, elle plie la réalité d'une façon que l'esprit peine à accepter, et laisse souvent une marque sur leur corps ou leur raison."
+     "Les ensorceleurs de la Lignée aberrante portent dans l'âme une étincelle de Limbo. Peut-être un ancêtre a-t-il entrevu le chaos mouvant de ce plan, ou une créature venue d'au-delà des étoiles a-t-elle touché leur famille. Leur magie est étrange et imprévisible, elle plie la réalité d'une façon que l'esprit peine à accepter, et laisse souvent une marque sur leur corps ou leur raison.",
+     [
+      760,
+      568
+     ]
     ],
     [
      "Celestial Bloodline",
      "Sorcerers of the Celestial Bloodline carry the light of the Outer Planes in their veins. An angel of Arcadia, a guardian of Nirvana, or the blessing of a god of light touched their family long ago, and the gift still shines through them. Their magic heals, protects, and burns away darkness, and many feel called to serve as beacons of hope.",
      "Lignée céleste",
-     "Les ensorceleurs de la Lignée céleste portent dans leurs veines la lumière des Plans Supérieurs. Un ange d'Arcadia, un gardien de Nirvana ou la bénédiction d'un dieu de la lumière a touché leur famille il y a longtemps, et ce don brille encore en eux. Leur magie soigne, protège et dissipe les ténèbres, et beaucoup se sentent appelés à être des phares d'espoir."
+     "Les ensorceleurs de la Lignée céleste portent dans leurs veines la lumière des Plans Supérieurs. Un ange d'Arcadia, un gardien de Nirvana ou la bénédiction d'un dieu de la lumière a touché leur famille il y a longtemps, et ce don brille encore en eux. Leur magie soigne, protège et dissipe les ténèbres, et beaucoup se sentent appelés à être des phares d'espoir.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Clockwork Bloodline",
      "Sorcerers of the Clockwork Bloodline carry the perfect order of Nirvana in their soul. Some descend from constructs or the servants of The Sphere, others were exposed to its planar energies or shaped by ancient chronomancers. Their magic sounds like ticking gears and shines with sigils of pure logic. To them, chaos is a flaw in the great design, and it must be corrected.",
      "Lignée mécanique",
-     "Les ensorceleurs de la Lignée mécanique portent dans l'âme l'ordre parfait de Nirvana. Certains descendent de créatures artificielles ou des serviteurs de la Sphère, d'autres ont été exposés à ses énergies planaires ou façonnés par d'anciens chronomanciens. Leur magie a le bruit d'un engrenage et brille de sceaux de pure logique. Pour eux, le chaos est un défaut du grand dessein, et il faut le corriger."
+     "Les ensorceleurs de la Lignée mécanique portent dans l'âme l'ordre parfait de Nirvana. Certains descendent de créatures artificielles ou des serviteurs de la Sphère, d'autres ont été exposés à ses énergies planaires ou façonnés par d'anciens chronomanciens. Leur magie a le bruit d'un engrenage et brille de sceaux de pure logique. Pour eux, le chaos est un défaut du grand dessein, et il faut le corriger.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Demonic Bloodline",
      "Sorcerers of the Demonic Bloodline descend from the demons of the Abyss. Their blood boils with destructive fury, and their magic bursts out in violent, chaotic waves. Many spend their lives fighting the hunger and rage of their ancestors; others embrace it and become the terror their bloodline promised.",
      "Lignée démoniaque",
-     "Les ensorceleurs de la Lignée démoniaque descendent des démons des Abysses. Leur sang bout d'une fureur destructrice, et leur magie jaillit en vagues violentes et chaotiques. Beaucoup passent leur vie à combattre la faim et la rage de leurs ancêtres ; d'autres les embrassent et deviennent la terreur que leur lignée promettait."
+     "Les ensorceleurs de la Lignée démoniaque descendent des démons des Abysses. Leur sang bout d'une fureur destructrice, et leur magie jaillit en vagues violentes et chaotiques. Beaucoup passent leur vie à combattre la faim et la rage de leurs ancêtres ; d'autres les embrassent et deviennent la terreur que leur lignée promettait.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Draconic Bloodline",
      "Draconic Bloodline sorcerers carry the legacy of ancient dragons within them. Their magic is infused with draconic power, often reflecting the elemental affinity of their dragon ancestor. As they grow in strength, their physical traits and magical prowess begin to resemble those of a dragon.",
      "Lignée draconique",
-     "Les ensorceleurs de la Lignée draconique portent en eux l'héritage des anciens dragons. Leur magie est imprégnée d'un pouvoir draconique qui reflète souvent l'affinité élémentaire de leur ancêtre. À mesure qu'ils gagnent en puissance, leur apparence et leur magie se rapprochent de celles d'un dragon."
+     "Les ensorceleurs de la Lignée draconique portent en eux l'héritage des anciens dragons. Leur magie est imprégnée d'un pouvoir draconique qui reflète souvent l'affinité élémentaire de leur ancêtre. À mesure qu'ils gagnent en puissance, leur apparence et leur magie se rapprochent de celles d'un dragon.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Elemental Bloodline",
      "Sorcerers of the Elemental Bloodline carry the raw forces of the Elemental Planes in their blood, a gift from the Primordials Gwenna, Nero, Pyros, and Vayuu. Their magic crackles, burns, freezes, or roars like the wind, and as they grow in power, their bodies take on the nature of the element that chose them.",
      "Lignée élémentaire",
-     "Les ensorceleurs de la Lignée élémentaire portent dans leur sang les forces brutes des Plans Élémentaires, un don des Primordiaux Gwenna, Nero, Pyros et Vayuu. Leur magie crépite, brûle, gèle ou rugit comme le vent, et à mesure que leur pouvoir grandit, leur corps prend la nature de l'élément qui les a choisis."
+     "Les ensorceleurs de la Lignée élémentaire portent dans leur sang les forces brutes des Plans Élémentaires, un don des Primordiaux Gwenna, Nero, Pyros et Vayuu. Leur magie crépite, brûle, gèle ou rugit comme le vent, et à mesure que leur pouvoir grandit, leur corps prend la nature de l'élément qui les a choisis.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Ethereal Bloodline",
      "Sorcerers of the Ethereal Bloodline are bound to the Ethereal Plane, the misty border where Nepthys judges the souls of the dead. Spirits linger around them, whispering advice or warnings, and their bodies sometimes flicker as if they belonged to both worlds at once.",
      "Lignée éthérée",
-     "Les ensorceleurs de la Lignée éthérée sont liés au Plan Éthéré, la frontière brumeuse où Nepthys juge les âmes des morts. Des esprits s'attardent autour d'eux et leur murmurent conseils ou avertissements, et leur corps vacille parfois, comme s'il appartenait aux deux mondes à la fois."
+     "Les ensorceleurs de la Lignée éthérée sont liés au Plan Éthéré, la frontière brumeuse où Nepthys juge les âmes des morts. Des esprits s'attardent autour d'eux et leur murmurent conseils ou avertissements, et leur corps vacille parfois, comme s'il appartenait aux deux mondes à la fois.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Fey Bloodline",
      "Sorcerers of the Fey Bloodline owe their magic to the Faerie Plane, the realm of Kernunnos where beauty and danger dance together. Perhaps a fey creature joined their family long ago, or they were born on a night when the veil between worlds was thin. Flowers bloom in their footsteps, their eyes shimmer, and their laughter carries a strange, otherworldly charm.",
      "Lignée féerique",
-     "Les ensorceleurs de la Lignée féerique doivent leur magie au Plan Féerique, le royaume de Kernunnos où la beauté et le danger dansent ensemble. Peut-être une créature féerique est-elle entrée dans leur famille il y a longtemps, ou sont-ils nés une nuit où le voile entre les mondes était mince. Des fleurs éclosent sous leurs pas, leurs yeux scintillent, et leur rire porte un charme étrange, venu d'ailleurs."
+     "Les ensorceleurs de la Lignée féerique doivent leur magie au Plan Féerique, le royaume de Kernunnos où la beauté et le danger dansent ensemble. Peut-être une créature féerique est-elle entrée dans leur famille il y a longtemps, ou sont-ils nés une nuit où le voile entre les mondes était mince. Des fleurs éclosent sous leurs pas, leurs yeux scintillent, et leur rire porte un charme étrange, venu d'ailleurs.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Giant Bloodline",
      "Sorcerers of the Giant Bloodline descend from the children of Teclos, the Father of Giants. Storm, frost, fire, and hill giants have all left their mark on mortal families, and the descendants of these unions inherit fragments of their ancestors' strength and elemental power. When their magic awakens, they can grow to tower over their enemies.",
      "Lignée des Géants",
-     "Les ensorceleurs de la Lignée des Géants descendent des enfants de Teclos, le Père des Géants. Géants des tempêtes, du givre, du feu et des collines ont tous laissé leur marque sur des familles mortelles, et les descendants de ces unions héritent de fragments de la force et du pouvoir élémentaire de leurs ancêtres. Quand leur magie s'éveille, ils peuvent grandir jusqu'à dominer leurs ennemis."
+     "Les ensorceleurs de la Lignée des Géants descendent des enfants de Teclos, le Père des Géants. Géants des tempêtes, du givre, du feu et des collines ont tous laissé leur marque sur des familles mortelles, et les descendants de ces unions héritent de fragments de la force et du pouvoir élémentaire de leurs ancêtres. Quand leur magie s'éveille, ils peuvent grandir jusqu'à dominer leurs ennemis.",
+     [
+      760,
+      602
+     ]
     ],
     [
      "Infernal Bloodline",
      "Sorcerers of the Infernal Bloodline carry the blood of devils. Perhaps an ancestor made a pact with an archdevil of Hell, or a devil walked among mortals in disguise. Their magic is fiery, cold, and cruel, and it gives them a gift for commanding the weak-willed.",
      "Lignée infernale",
-     "Les ensorceleurs de la Lignée infernale portent le sang des diables. Peut-être un ancêtre a-t-il conclu un pacte avec un archidiable de l'Enfer, ou un diable a-t-il marché, déguisé, parmi les mortels. Leur magie est ardente, froide et cruelle, et leur donne le don de commander aux volontés faibles."
+     "Les ensorceleurs de la Lignée infernale portent le sang des diables. Peut-être un ancêtre a-t-il conclu un pacte avec un archidiable de l'Enfer, ou un diable a-t-il marché, déguisé, parmi les mortels. Leur magie est ardente, froide et cruelle, et leur donne le don de commander aux volontés faibles.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Shadow Bloodline",
      "Sorcerers of the Shadow Bloodline carry the darkness of the Shadow Plane within them. Perhaps an ancestor was born in that grim realm among the kravs, or a shadow creature claimed their family long ago. Their magic draws on darkness and fear, and the shadows seem to bend toward them wherever they go.",
      "Lignée de l'Ombre",
-     "Les ensorceleurs de la Lignée de l'Ombre portent en eux les ténèbres du Plan de l'Ombre. Peut-être un ancêtre est-il né dans ce sombre royaume, parmi les kravs, ou une créature d'ombre a-t-elle marqué leur famille il y a longtemps. Leur magie puise dans l'obscurité et la peur, et les ombres semblent s'incliner vers eux partout où ils vont."
+     "Les ensorceleurs de la Lignée de l'Ombre portent en eux les ténèbres du Plan de l'Ombre. Peut-être un ancêtre est-il né dans ce sombre royaume, parmi les kravs, ou une créature d'ombre a-t-elle marqué leur famille il y a longtemps. Leur magie puise dans l'obscurité et la peur, et les ombres semblent s'incliner vers eux partout où ils vont.",
+     [
+      648,
+      860
+     ]
     ],
     [
      "Undead Bloodline",
      "Sorcerers of the Undead Bloodline carry the touch of death. A lich, a vampire lord, or the dark essence of Sareth, the plane of undeath, stained their family line, and now necrotic power runs through their veins. They sap the life of their enemies, cheat death, and wield the cold magic of the grave.",
      "Lignée de la Non-mort",
-     "Les ensorceleurs de la Lignée de la Non-mort portent la marque de la mort. Une liche, un seigneur vampire ou la sombre essence de Sareth, le plan de la non-mort, a souillé leur famille, et un pouvoir nécrotique coule désormais dans leurs veines. Ils sapent la vie de leurs ennemis, trompent la mort et manient la froide magie de la tombe."
+     "Les ensorceleurs de la Lignée de la Non-mort portent la marque de la mort. Une liche, un seigneur vampire ou la sombre essence de Sareth, le plan de la non-mort, a souillé leur famille, et un pouvoir nécrotique coule désormais dans leurs veines. Ils sapent la vie de leurs ennemis, trompent la mort et manient la froide magie de la tombe.",
+     [
+      760,
+      831
+     ]
     ]
    ],
    "rest": []
@@ -3186,73 +3666,121 @@ window.TERRAE_PLAYERS = {
      "Archdevil Patron",
      "Your patron is an archdevil, one of the tyrants who rule the layers of Hell. These ancient schemers govern their domains through contracts, cunning, and absolute authority. By signing a pact with one of them, you have accepted a sliver of hellish power in exchange for service, loyalty, or a debt that will one day be collected. Your soul is now tangled in the web of infernal politics, and your magic burns with hellfire.",
      "Patron : l'Archidiable",
-     "Votre patron est un archidiable, l'un des tyrans qui règnent sur les cercles de l'Enfer. Ces anciens intrigants gouvernent leurs domaines par les contrats, la ruse et une autorité absolue. En signant un pacte avec l'un d'eux, vous avez accepté un éclat de pouvoir infernal en échange de vos services, de votre loyauté ou d'une dette qui sera un jour réclamée. Votre âme est désormais prise dans la toile de la politique infernale, et votre magie brûle du feu de l'enfer."
+     "Votre patron est un archidiable, l'un des tyrans qui règnent sur les cercles de l'Enfer. Ces anciens intrigants gouvernent leurs domaines par les contrats, la ruse et une autorité absolue. En signant un pacte avec l'un d'eux, vous avez accepté un éclat de pouvoir infernal en échange de vos services, de votre loyauté ou d'une dette qui sera un jour réclamée. Votre âme est désormais prise dans la toile de la politique infernale, et votre magie brûle du feu de l'enfer.",
+     [
+      760,
+      676
+     ]
     ],
     [
      "Archfey Patron",
      "Your patron is an archfey, an ancient and unpredictable lord of the Faerie Plane. The archfey embody powerful emotions and shifting moods: some appear as radiant guardians of the wild, others as cruel tricksters of the winter courts. Their gifts let you charm and deceive, call on the forest, and strike your enemies with the cold fury of the fey.",
      "Patron : l'Archifée",
-     "Votre patron est une archifée, seigneur ancien et imprévisible du Plan Féerique. Les archifées incarnent des émotions puissantes et des humeurs changeantes : certaines apparaissent comme de radieuses gardiennes de la nature, d'autres comme de cruels farceurs des cours d'hiver. Leurs dons vous permettent de charmer et de tromper, d'en appeler à la forêt et de frapper vos ennemis avec la froide fureur des fées."
+     "Votre patron est une archifée, seigneur ancien et imprévisible du Plan Féerique. Les archifées incarnent des émotions puissantes et des humeurs changeantes : certaines apparaissent comme de radieuses gardiennes de la nature, d'autres comme de cruels farceurs des cours d'hiver. Leurs dons vous permettent de charmer et de tromper, d'en appeler à la forêt et de frapper vos ennemis avec la froide fureur des fées.",
+     [
+      760,
+      568
+     ]
     ],
     [
      "Chronomancer Patron",
      "Your patron is a Chronomancer, a master of time from Nirvana, the plane of perfect order. These beings guard the balance of the multiverse by keeping the flow of time in its proper course, and they created the mankaras, the constructs that keep order across the planes. By binding yourself to a Chronomancer, you learn to nudge time itself, rewriting fate in brief but decisive moments.",
      "Patron : le Chronomancien",
-     "Votre patron est un Chronomancien, un maître du temps venu de Nirvana, le plan de l'ordre parfait. Ces êtres gardent l'équilibre du multivers en maintenant le cours du temps, et ils ont créé les mankaras, créatures mécaniques qui veillent à l'ordre des plans. En vous liant à lui, vous apprenez à infléchir le temps lui-même et à réécrire le destin en de brefs instants décisifs."
+     "Votre patron est un Chronomancien, un maître du temps venu de Nirvana, le plan de l'ordre parfait. Ces êtres gardent l'équilibre du multivers en maintenant le cours du temps, et ils ont créé les mankaras, créatures mécaniques qui veillent à l'ordre des plans. En vous liant à lui, vous apprenez à infléchir le temps lui-même et à réécrire le destin en de brefs instants décisifs.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "Demonlord Patron",
      "Your patron is a demonlord, one of the monstrous rulers of the Abyss. These beings embody pure chaos, violence, and hunger, commanding endless hordes of demons and twisting whole layers of the Abyss to their whims. A pact with a demonlord fills you with destructive fury, and its hunger slowly becomes your own.",
      "Patron : le Seigneur démon",
-     "Votre patron est un seigneur démon, l'un des monstrueux souverains des Abysses. Ces êtres incarnent le chaos, la violence et la faim à l'état pur, commandent des hordes de démons sans fin et tordent des strates entières des Abysses au gré de leurs caprices. Un pacte avec un seigneur démon vous emplit d'une fureur destructrice, et sa faim devient lentement la vôtre."
+     "Votre patron est un seigneur démon, l'un des monstrueux souverains des Abysses. Ces êtres incarnent le chaos, la violence et la faim à l'état pur, commandent des hordes de démons sans fin et tordent des strates entières des Abysses au gré de leurs caprices. Un pacte avec un seigneur démon vous emplit d'une fureur destructrice, et sa faim devient lentement la vôtre.",
+     [
+      760,
+      608
+     ]
     ],
     [
      "Dragon Patron",
      "Your patron is a dragon: an ancient wyrm, or even one of the Draconic Guardians born of Akura. Some warlocks were spared by a dragon in exchange for service; others sought out a great wyrm and pledged themselves to it for power beyond mortal limits. Either way, the dragon's majesty now burns in your soul.",
      "Patron : le Dragon",
-     "Votre patron est un dragon : un ver ancien, ou même l'un des Gardiens Draconiques nés d'Akura. Certains occultistes furent épargnés par un dragon en échange de leurs services ; d'autres cherchèrent un grand ver et se vouèrent à lui pour un pouvoir au-delà des limites mortelles. Dans tous les cas, la majesté du dragon brûle désormais dans votre âme."
+     "Votre patron est un dragon : un ver ancien, ou même l'un des Gardiens Draconiques nés d'Akura. Certains occultistes furent épargnés par un dragon en échange de leurs services ; d'autres cherchèrent un grand ver et se vouèrent à lui pour un pouvoir au-delà des limites mortelles. Dans tous les cas, la majesté du dragon brûle désormais dans votre âme.",
+     [
+      760,
+      507
+     ]
     ],
     [
      "Empyrean Patron",
      "Your patron is an empyrean, a mighty celestial warrior who has sworn that Good will triumph, whatever the cost. This fierce champion of the Outer Planes has given you a fragment of its strength and charged you with a mission: fight evil wherever it hides in the mortal world. As its emissary, you fight with celestial strength and an unbending will.",
      "Patron : l'Empyréen",
-     "Votre patron est un empyréen, un puissant guerrier céleste qui a juré que le Bien triompherait, quel qu'en soit le prix. Ce farouche champion des Plans Supérieurs vous a donné un fragment de sa force et chargé d'une mission : combattre le mal partout où il se cache dans le monde mortel. Émissaire de sa volonté, vous vous battez avec une force céleste et une détermination inflexible."
+     "Votre patron est un empyréen, un puissant guerrier céleste qui a juré que le Bien triompherait, quel qu'en soit le prix. Ce farouche champion des Plans Supérieurs vous a donné un fragment de sa force et chargé d'une mission : combattre le mal partout où il se cache dans le monde mortel. Émissaire de sa volonté, vous vous battez avec une force céleste et une détermination inflexible.",
+     [
+      760,
+      608
+     ]
     ],
     [
      "Protean Patron",
      "Your patron is a protean, a chaotic entity born in the ever-shifting reality of Limbo. Proteans begin as strange astral cephalopods spawned from raw chaos, then drift through the Astral Sea, feeding on other creatures and mutating with every meal, until they become powerful horrors with no fixed form. By forging a pact with one, you inherit a fragment of its mutability, and your body slowly becomes less stable and less mortal.",
      "Patron : le Protéen",
-     "Votre patron est un protéen, une entité chaotique née dans la réalité toujours mouvante de Limbo. Les protéens commencent leur existence comme d'étranges céphalopodes astraux nés du chaos brut, puis dérivent dans la Mer Astrale, se nourrissent d'autres créatures et mutent à chaque repas, jusqu'à devenir de puissantes horreurs sans forme fixe. En scellant un pacte avec l'un d'eux, vous héritez d'un fragment de cette mutabilité, et votre corps devient peu à peu moins stable et moins mortel."
+     "Votre patron est un protéen, une entité chaotique née dans la réalité toujours mouvante de Limbo. Les protéens commencent leur existence comme d'étranges céphalopodes astraux nés du chaos brut, puis dérivent dans la Mer Astrale, se nourrissent d'autres créatures et mutent à chaque repas, jusqu'à devenir de puissantes horreurs sans forme fixe. En scellant un pacte avec l'un d'eux, vous héritez d'un fragment de cette mutabilité, et votre corps devient peu à peu moins stable et moins mortel.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Rashari Patron",
      "Your patron is a Rashari, a being of pure darkness from the Shadow Plane. When Rasha, the God of Shadows, was destroyed, his divine essence bled into that grim realm, and shards of his power took shape as entities of living shadow. The cults of Rasha whisper of a night when all the Rashari will merge and their god will rise again as the eternal master of the Shadow Plane. Until then, the Rashari lend their strength to warlocks who serve that purpose in the mortal world.",
      "Patron : le Rashari",
-     "Votre patron est un Rashari, un être de pures ténèbres venu du Plan de l'Ombre. Quand Rasha, dieu des Ombres, fut détruit, son essence divine s'écoula dans ce sombre royaume, et des éclats de son pouvoir prirent la forme d'entités d'ombre vivante. Les cultes de Rasha parlent à voix basse d'une nuit où tous les Rashari fusionneront et où leur dieu se relèvera, maître éternel du Plan de l'Ombre. D'ici là, les Rashari prêtent leur force aux occultistes qui servent ce dessein dans le monde mortel."
+     "Votre patron est un Rashari, un être de pures ténèbres venu du Plan de l'Ombre. Quand Rasha, dieu des Ombres, fut détruit, son essence divine s'écoula dans ce sombre royaume, et des éclats de son pouvoir prirent la forme d'entités d'ombre vivante. Les cultes de Rasha parlent à voix basse d'une nuit où tous les Rashari fusionneront et où leur dieu se relèvera, maître éternel du Plan de l'Ombre. D'ici là, les Rashari prêtent leur force aux occultistes qui servent ce dessein dans le monde mortel.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Solarian Patron",
      "Your patron is a Solarian, a crystalline being of living light filled with divine power. Shards of these radiant entities are scattered across the multiverse, but most dwell on Mount Solaar, high in the Outer Planes. In exchange for your soul, the Solarian has filled your body with its luminous essence, and holy fire now flows through your veins.",
      "Patron : le Solarien",
-     "Votre patron est un Solarien, un être cristallin de lumière vivante, empli de pouvoir divin. Des éclats de ces entités radieuses sont dispersés à travers le multivers, mais la plupart demeurent sur le mont Solaar, haut dans les Plans Supérieurs. En échange de votre âme, le Solarien a empli votre corps de son essence lumineuse, et un feu sacré coule désormais dans vos veines."
+     "Votre patron est un Solarien, un être cristallin de lumière vivante, empli de pouvoir divin. Des éclats de ces entités radieuses sont dispersés à travers le multivers, mais la plupart demeurent sur le mont Solaar, haut dans les Plans Supérieurs. En échange de votre âme, le Solarien a empli votre corps de son essence lumineuse, et un feu sacré coule désormais dans vos veines.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "Soulweaver Patron",
      "Your patron is a Soulweaver, a celestial arbiter of the Ethereal Plane who serves Nepthys, Goddess of the Deceased. These enigmatic beings weave the threads of mortal fate, weigh the sins and virtues of the dead, and guide each soul toward its rightful afterlife. Mortals who bind themselves to a Soulweaver become agents of its judgment, marking the guilty and gathering the souls that wander where they should not.",
      "Patron : le Tisseur d'âmes",
-     "Votre patron est un Tisseur d'âmes, un arbitre céleste du Plan Éthéré au service de Nepthys, déesse des Défunts. Ces êtres énigmatiques tissent les fils du destin des mortels, pèsent les péchés et les vertus des morts et guident chaque âme vers son juste au-delà. Les mortels qui se lient à un Tisseur d'âmes deviennent les agents de son jugement, marquent les coupables et rassemblent les âmes qui errent là où elles ne devraient pas."
+     "Votre patron est un Tisseur d'âmes, un arbitre céleste du Plan Éthéré au service de Nepthys, déesse des Défunts. Ces êtres énigmatiques tissent les fils du destin des mortels, pèsent les péchés et les vertus des morts et guident chaque âme vers son juste au-delà. Les mortels qui se lient à un Tisseur d'âmes deviennent les agents de son jugement, marquent les coupables et rassemblent les âmes qui errent là où elles ne devraient pas.",
+     [
+      760,
+      602
+     ]
     ],
     [
      "Vampire Lord Patron",
      "Your patron is a vampire lord, an ancient undead who has ruled from the shadows for centuries, feeding on the blood of mortals. By sealing a pact with this dark master, you gain a taste of its powers: blood magic, mastery over life and death, and command over the lesser creatures of the night. In return, you spread your patron's influence and help feed the hunger that keeps it alive.",
      "Patron : le Seigneur vampire",
-     "Votre patron est un seigneur vampire, un mort-vivant ancien qui règne dans l'ombre depuis des siècles et se nourrit du sang des mortels. En scellant un pacte avec ce sombre maître, vous goûtez à ses pouvoirs : magie du sang, maîtrise de la vie et de la mort, autorité sur les créatures de la nuit. En retour, vous étendez son influence et aidez à nourrir la faim qui le garde en vie."
+     "Votre patron est un seigneur vampire, un mort-vivant ancien qui règne dans l'ombre depuis des siècles et se nourrit du sang des mortels. En scellant un pacte avec ce sombre maître, vous goûtez à ses pouvoirs : magie du sang, maîtrise de la vie et de la mort, autorité sur les créatures de la nuit. En retour, vous étendez son influence et aidez à nourrir la faim qui le garde en vie.",
+     [
+      760,
+      561
+     ]
     ],
     [
      "Voidlord Patron",
      "Your patron is a Voidlord, an unfathomable entity born from the silent emptiness between the stars. Where the gods embody creation and life, the Voidlords represent the cold entropy of the Astral Sea. They are vast, distant, and alien, yet fragments of their power seep into the minds of those reckless enough to call to them. Through your pact, you have become a channel for the hungry darkness between worlds.",
      "Patron : le Seigneur du Vide",
-     "Votre patron est un Seigneur du Vide, une entité insondable née du silence entre les étoiles. Là où les dieux incarnent la création et la vie, les Seigneurs du Vide représentent la froide entropie de la Mer Astrale. Ils sont immenses, lointains et étrangers, mais des fragments de leur pouvoir s'infiltrent dans l'esprit de ceux qui ont l'imprudence de les appeler. Par votre pacte, vous êtes devenu un canal pour les ténèbres affamées entre les mondes."
+     "Votre patron est un Seigneur du Vide, une entité insondable née du silence entre les étoiles. Là où les dieux incarnent la création et la vie, les Seigneurs du Vide représentent la froide entropie de la Mer Astrale. Ils sont immenses, lointains et étrangers, mais des fragments de leur pouvoir s'infiltrent dans l'esprit de ceux qui ont l'imprudence de les appeler. Par votre pacte, vous êtes devenu un canal pour les ténèbres affamées entre les mondes.",
+     [
+      648,
+      860
+     ]
     ]
    ],
    "rest": []
@@ -3277,73 +3805,121 @@ window.TERRAE_PLAYERS = {
      "School of Abjuration",
      "Abjurers are the guardians of the arcane world. They study the magic that blocks, banishes, and protects: wards against fiends, seals on forbidden vaults, and shields that turn aside both blades and spells. For them, magic is not a weapon but a wall between order and chaos, and they stand on that wall to protect others.",
      "École d'Abjuration",
-     "Les abjurateurs sont les gardiens du monde arcanique. Ils étudient la magie qui bloque, bannit et protège : protections contre les fiélons, sceaux sur les caveaux interdits et boucliers qui détournent lames et sorts. Pour eux, la magie n'est pas une arme, mais un mur entre l'ordre et le chaos, et ils se tiennent sur ce mur pour protéger les autres."
+     "Les abjurateurs sont les gardiens du monde arcanique. Ils étudient la magie qui bloque, bannit et protège : protections contre les fiélons, sceaux sur les caveaux interdits et boucliers qui détournent lames et sorts. Pour eux, la magie n'est pas une arme, mais un mur entre l'ordre et le chaos, et ils se tiennent sur ce mur pour protéger les autres.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "School of Cerebromancy",
      "Cerebromancers master the power of the mind. Through rigorous mental discipline, they learn to speak without words, move objects with a thought, and close their minds to any intrusion. To these wizards, thought itself is the sharpest weapon and the strongest shield, and the body is only the first of many tools.",
      "École de Cérébromancie",
-     "Les cérébromanciens maîtrisent le pouvoir de l'esprit. Par une discipline mentale rigoureuse, ils apprennent à parler sans mots, à déplacer des objets par la pensée et à fermer leur esprit à toute intrusion. Pour ces magiciens, la pensée elle-même est l'arme la plus tranchante et le bouclier le plus solide, et le corps n'est que le premier de nombreux outils."
+     "Les cérébromanciens maîtrisent le pouvoir de l'esprit. Par une discipline mentale rigoureuse, ils apprennent à parler sans mots, à déplacer des objets par la pensée et à fermer leur esprit à toute intrusion. Pour ces magiciens, la pensée elle-même est l'arme la plus tranchante et le bouclier le plus solide, et le corps n'est que le premier de nombreux outils.",
+     [
+      404,
+      860
+     ]
     ],
     [
      "School of Conjuration",
      "Conjurers call creatures from distant realms and bind them to their service. Through precise formulas and unshakable focus, they summon elementals, spirits, and beasts, and they treat these allies as extensions of their own will. A conjurer's true strength lies in the army that answers their call.",
      "École d'Invocation",
-     "Les invocateurs appellent des créatures de royaumes lointains et les lient à leur service. Par des formules précises et une concentration inébranlable, ils convoquent élémentaires, esprits et bêtes, et traitent ces alliés comme des prolongements de leur propre volonté. La vraie force d'un invocateur est l'armée qui répond à son appel."
+     "Les invocateurs appellent des créatures de royaumes lointains et les lient à leur service. Par des formules précises et une concentration inébranlable, ils convoquent élémentaires, esprits et bêtes, et traitent ces alliés comme des prolongements de leur propre volonté. La vraie force d'un invocateur est l'armée qui répond à son appel.",
+     [
+      760,
+      737
+     ]
     ],
     [
      "School of Divination",
      "Diviners read the threads of destiny. Through omens, dreams, and the study of the stars, they glimpse fragments of possible futures and learn to nudge fate in their favor. Where other wizards rely on raw power, diviners rely on foresight, and they are rarely caught by surprise.",
      "École de Divination",
-     "Les devins lisent les fils du destin. Par les présages, les rêves et l'étude des étoiles, ils entrevoient des fragments de futurs possibles et apprennent à pousser le sort en leur faveur. Là où d'autres magiciens comptent sur la puissance brute, les devins comptent sur la prévoyance, et on les surprend rarement."
+     "Les devins lisent les fils du destin. Par les présages, les rêves et l'étude des étoiles, ils entrevoient des fragments de futurs possibles et apprennent à pousser le sort en leur faveur. Là où d'autres magiciens comptent sur la puissance brute, les devins comptent sur la prévoyance, et on les surprend rarement.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "School of Enchantment",
      "Enchanters weave magic that touches minds and hearts. Some use it to charm, deceive, and control; others to calm, inspire, and lead. To these wizards, the greatest victories are won not by force of arms but by mastery of the will, and a whispered word can topple a throne.",
      "École d'Enchantement",
-     "Les enchanteurs tissent une magie qui touche les esprits et les cœurs. Certains s'en servent pour charmer, tromper et dominer ; d'autres pour apaiser, inspirer et guider. Pour ces magiciens, les plus grandes victoires se gagnent non par les armes, mais par la maîtrise des volontés, et un mot murmuré peut renverser un trône."
+     "Les enchanteurs tissent une magie qui touche les esprits et les cœurs. Certains s'en servent pour charmer, tromper et dominer ; d'autres pour apaiser, inspirer et guider. Pour ces magiciens, les plus grandes victoires se gagnent non par les armes, mais par la maîtrise des volontés, et un mot murmuré peut renverser un trône.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "School of Evocation",
      "Wizards of the School of Evocation master elemental fury and destructive energy. They can call down fire, ice, lightning, and raw arcane force, sculpting blasts of devastation with refined precision.",
      "École d'Évocation",
-     "Les magiciens de l'École d'Évocation maîtrisent la fureur des éléments et l'énergie destructrice. Ils font tomber le feu, la glace, la foudre et la force arcanique brute, et sculptent avec une précision raffinée des explosions dévastatrices."
+     "Les magiciens de l'École d'Évocation maîtrisent la fureur des éléments et l'énergie destructrice. Ils font tomber le feu, la glace, la foudre et la force arcanique brute, et sculptent avec une précision raffinée des explosions dévastatrices.",
+     [
+      760,
+      760
+     ]
     ],
     [
      "School of Geomancy",
      "Geomancers draw their power from stone and soil. Many learned their art from the dwarven runesmiths of the deep halls, others from the old earth-shamans who honor Gwenna, the Primordial Land. By attuning themselves to the bones of the world, they reshape terrain, raise walls of rock, and stand as unmovable as the mountains.",
      "École de Géomancie",
-     "Les géomanciens tirent leur pouvoir de la pierre et du sol. Beaucoup ont appris leur art des maîtres des runes nains, dans les salles profondes, d'autres des vieux chamans de la terre qui honorent Gwenna, la Terre Primordiale. En s'accordant aux os du monde, ils remodèlent le terrain, dressent des murs de roche et se tiennent aussi inébranlables que les montagnes."
+     "Les géomanciens tirent leur pouvoir de la pierre et du sol. Beaucoup ont appris leur art des maîtres des runes nains, dans les salles profondes, d'autres des vieux chamans de la terre qui honorent Gwenna, la Terre Primordiale. En s'accordant aux os du monde, ils remodèlent le terrain, dressent des murs de roche et se tiennent aussi inébranlables que les montagnes.",
+     [
+      760,
+      561
+     ]
     ],
     [
      "School of Hemomancy",
      "Hemomancers practice blood magic, a rare and widely feared art. They study the hidden bond between blood, life, and arcane power, and they willingly pay for their spells with their own vitality. They can amplify their magic, lock an enemy's blood in their veins, or release their life force in a devastating tide. To most, hemomancy is a dark and dangerous path; to its followers, it is the purest form of magic.",
      "École d'Hémomancie",
-     "Les hémomanciens pratiquent la magie du sang, un art rare et très redouté. Ils étudient le lien caché entre le sang, la vie et le pouvoir arcanique, et paient volontiers leurs sorts de leur propre vitalité. Ils peuvent amplifier leur magie, figer le sang d'un ennemi dans ses veines ou libérer leur force vitale en une marée dévastatrice. Pour la plupart, l'hémomancie est une voie sombre et dangereuse ; pour ses adeptes, c'est la forme la plus pure de la magie."
+     "Les hémomanciens pratiquent la magie du sang, un art rare et très redouté. Ils étudient le lien caché entre le sang, la vie et le pouvoir arcanique, et paient volontiers leurs sorts de leur propre vitalité. Ils peuvent amplifier leur magie, figer le sang d'un ennemi dans ses veines ou libérer leur force vitale en une marée dévastatrice. Pour la plupart, l'hémomancie est une voie sombre et dangereuse ; pour ses adeptes, c'est la forme la plus pure de la magie.",
+     [
+      430,
+      860
+     ]
     ],
     [
      "School of Illusion",
      "Illusionists are masters of perception. Their illusions don't stop at sight: they carry scents, sounds, and even the feeling of solid matter, until they become nearly impossible to tell from reality. For an illusionist, the battlefield is a stage, and every enemy is an audience waiting to be fooled.",
      "École d'Illusion",
-     "Les illusionnistes sont maîtres de la perception. Leurs illusions ne s'arrêtent pas à la vue : elles portent odeurs, sons et même la sensation de la matière, jusqu'à devenir presque impossibles à distinguer du réel. Pour un illusionniste, le champ de bataille est une scène, et chaque ennemi un public qui attend d'être dupé."
+     "Les illusionnistes sont maîtres de la perception. Leurs illusions ne s'arrêtent pas à la vue : elles portent odeurs, sons et même la sensation de la matière, jusqu'à devenir presque impossibles à distinguer du réel. Pour un illusionniste, le champ de bataille est une scène, et chaque ennemi un public qui attend d'être dupé.",
+     [
+      760,
+      657
+     ]
     ],
     [
      "School of Medicine",
      "Wizards of the School of Medicine heal through knowledge rather than faith. They combine arcane study with anatomy, surgery, and alchemy, weaving the threads of life back together where clerics would pray. In the great cities of Terrae, their academies train physicians whose skill rivals that of any temple.",
      "École de Médecine",
-     "Les magiciens de l'École de Médecine soignent par le savoir plutôt que par la foi. Ils allient l'étude des arcanes à l'anatomie, à la chirurgie et à l'alchimie, et retissent les fils de la vie là où les clercs prieraient. Dans les grandes cités de Terrae, leurs académies forment des médecins dont le talent rivalise avec celui de n'importe quel temple."
+     "Les magiciens de l'École de Médecine soignent par le savoir plutôt que par la foi. Ils allient l'étude des arcanes à l'anatomie, à la chirurgie et à l'alchimie, et retissent les fils de la vie là où les clercs prieraient. Dans les grandes cités de Terrae, leurs académies forment des médecins dont le talent rivalise avec celui de n'importe quel temple.",
+     [
+      760,
+      492
+     ]
     ],
     [
      "School of Necromancy",
      "Necromancers study the border between life and death, and they dare to cross it. Feared and shunned, they draw on forbidden knowledge to drain life, command the dead, and in the end, escape death itself. Some serve Nemokh, the God of Undeath; others simply refuse to accept that any knowledge should be forbidden.",
      "École de Nécromancie",
-     "Les nécromanciens étudient la frontière entre la vie et la mort, et ils osent la franchir. Craints et rejetés, ils puisent dans un savoir interdit pour drainer la vie, commander aux morts et, à la fin, échapper eux-mêmes à la mort. Certains servent Nemokh, dieu de la Non-mort ; d'autres refusent simplement d'admettre qu'un savoir puisse être interdit."
+     "Les nécromanciens étudient la frontière entre la vie et la mort, et ils osent la franchir. Craints et rejetés, ils puisent dans un savoir interdit pour drainer la vie, commander aux morts et, à la fin, échapper eux-mêmes à la mort. Certains servent Nemokh, dieu de la Non-mort ; d'autres refusent simplement d'admettre qu'un savoir puisse être interdit.",
+     [
+      760,
+      572
+     ]
     ],
     [
      "School of Transmutation",
      "Transmuters master the art of change. They reshape matter, alter bodies, and twist energy from one form into another. Versatile and endlessly curious, they bend the rules of the physical world, and the most daring among them practice their art first on themselves.",
      "École de Transmutation",
-     "Les transmutateurs maîtrisent l'art du changement. Ils refaçonnent la matière, altèrent les corps et changent une forme d'énergie en une autre. Polyvalents et d'une curiosité sans fin, ils tordent les règles du monde physique, et les plus audacieux d'entre eux exercent d'abord leur art sur eux-mêmes."
+     "Les transmutateurs maîtrisent l'art du changement. Ils refaçonnent la matière, altèrent les corps et changent une forme d'énergie en une autre. Polyvalents et d'une curiosité sans fin, ils tordent les règles du monde physique, et les plus audacieux d'entre eux exercent d'abord leur art sur eux-mêmes.",
+     [
+      760,
+      568
+     ]
     ]
    ],
    "rest": []

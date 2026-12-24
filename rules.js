@@ -3292,7 +3292,7 @@ window.TERRAE_RULES = {
 "id": "mass-cure-wounds",
 "n": "Mass Cure Wounds",
 "l": 5,
-"s": "Conjuration",
+"s": "Evocation",
 "c": [
 "bard",
 "cleric",
@@ -3309,7 +3309,7 @@ window.TERRAE_RULES = {
 "id": "mass-heal",
 "n": "Mass Heal",
 "l": 9,
-"s": "Conjuration",
+"s": "Evocation",
 "c": [
 "cleric"
 ],
@@ -4165,7 +4165,7 @@ window.TERRAE_RULES = {
 "id": "revivify",
 "n": "Revivify",
 "l": 3,
-"s": "Conjuration",
+"s": "Necromancy",
 "c": [
 "cleric",
 "paladin"

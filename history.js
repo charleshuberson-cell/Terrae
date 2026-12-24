@@ -255,7 +255,7 @@ window.TERRAE_HISTORY = {
       "A great age of cold descends upon Terrae following the slumber of Kernunnos, God of Nature, within the Faerie Plane. Glaciers advance across the continents, and many civilizations disappear beneath ice and snow."
      ],
      "fr": [
-      "Vers l'an 15 000 to Vers l'an 43 000",
+      "D'environ l'an 15 000 à environ l'an 43 000",
       "La Grande Glaciation",
       "Un grand âge de froid s'abat sur Terrae après l'endormissement de Kernunnos, dieu de la Nature, au sein du Plan Féerique. Les glaciers avancent sur les continents, et de nombreuses civilisations disparaissent sous la glace et la neige."
      ]
