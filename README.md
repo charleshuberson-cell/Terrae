@@ -23,7 +23,7 @@ Published with GitHub Pages.
 - `fr-places.js`: French meaning of the place names. The maps are printed in English, so the English name stays first.
 
 ## Rules section
-- `rules.js`: spells, conditions, combat and spellcasting from the SRD 5.1 (CC BY 4.0), adapted to Terrae: plane names, dark elves, the Utilize action. French texts are in `fr-rules.js`: the official French SRD 5.1 (CC BY 4.0), with the same adaptations.
+- `rules.js`: spells, conditions, combat and spellcasting from the SRD 5.1 (CC BY 4.0), adapted to Terrae: plane names, dark elves, the Utilize action, the races in the Reincarnate table. French texts are in `fr-rules.js`: the official French SRD 5.1 (CC BY 4.0), with the same adaptations.
 - `book` in `rules.js` lists the spells printed only in the Player Handbook (name, page).
 - Links: `#rules`, `#spells`, `#spells~wizard`, `#spell-fireball`, `#conditions`, `#cond-prone`, `#combat`, `#spellcasting`.
 - The SRD notice at the bottom of these pages must stay.
