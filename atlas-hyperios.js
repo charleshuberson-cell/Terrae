@@ -748,7 +748,7 @@ window.TERRAE_ATLAS = Object.assign(window.TERRAE_ATLAS || {}, {
    ],
    [
     "Major Settlements (Population)",
-    "Muir (5,800), Ardanash (5,100), Ardanash (4,300), Yorwick (3,900), Gallym (2,700), Keldrinn (2,200)"
+    "Muir (5,800), Ardanash (5,100), Yorwick (3,900), Gallym (2,700), Keldrinn (2,200)"
    ],
    [
     "Races",

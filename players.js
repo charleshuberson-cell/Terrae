@@ -2274,7 +2274,7 @@ window.TERRAE_PLAYERS = {
    "subs": [
     [
      "Path of the Berserker",
-     "For some barbarians, rage is a means to an end, that end being violence. The Path of the Berserker is a path of untrammeled fury, with blood. As you enter the berserker’s rage, you thrill in the chaos of battle, heedless of your own health or well-being.",
+     "For some barbarians, rage is a means to an end, that end being violence. The Path of the Berserker is a path of untrammeled fury, slick with blood. As you enter the berserker's rage, you thrill in the chaos of battle, heedless of your own health or well-being.",
      "Voie du Berserker",
      "Pour certains barbares, la rage est un moyen, et la fin est la violence. La Voie du Berserker est une voie de fureur sans entraves, baignée de sang. Quand la rage du berserker vous prend, vous exultez dans le chaos de la bataille, sans souci de votre santé ni de votre vie.",
      [
@@ -3297,9 +3297,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "Gunslinger Conclave",
-     "Gunpowder is rare and feared in Terrae, the secret of a few workshops and military academies. Rangers of the Gunslinger Conclave have mastered these thundering weapons. Scouts, duelists, and marksmen, they combine a ranger's patience with the brutal power of black powder, and their shots echo across the battlefield like thunder.",
+     "Gunpowder is rare and feared in Terrae, but the Rangers of the Gunslinger Conclave have mastered it. Scouts, duelists, and marksmen, they combine a ranger's patience with the power of black powder, and their shots echo across the battlefield like thunder.",
      "Conclave du Pistolier",
-     "La poudre à canon est rare et crainte sur Terrae, secret de quelques ateliers et académies militaires. Les rôdeurs de ce conclave ont maîtrisé ces armes tonnantes. Éclaireurs, duellistes et tireurs d'élite, ils allient la patience du rôdeur à la puissance brutale de la poudre noire, et leurs tirs résonnent sur le champ de bataille comme le tonnerre.",
+     "La poudre à canon est rare et crainte sur Terrae, mais les rôdeurs du Conclave du Pistolier l'ont maîtrisée. Éclaireurs, duellistes et tireurs d'élite, ils allient la patience du rôdeur à la puissance de la poudre noire, et leurs tirs résonnent sur le champ de bataille comme le tonnerre.",
      [
       760,
       760
@@ -3803,9 +3803,9 @@ window.TERRAE_PLAYERS = {
    "subs": [
     [
      "School of Abjuration",
-     "Abjurers are the guardians of the arcane world. They study the magic that blocks, banishes, and protects: wards against fiends, seals on forbidden vaults, and shields that turn aside both blades and spells. For them, magic is not a weapon but a wall between order and chaos, and they stand on that wall to protect others.",
+     "Abjurers study the magic that blocks, banishes, and protects: seals on forbidden vaults, and shields that turn aside both blades and spells. For them, magic is not a weapon but a wall between order and chaos, and they stand on that wall to protect others.",
      "École d'Abjuration",
-     "Les abjurateurs sont les gardiens du monde arcanique. Ils étudient la magie qui bloque, bannit et protège : protections contre les fiélons, sceaux sur les caveaux interdits et boucliers qui détournent lames et sorts. Pour eux, la magie n'est pas une arme, mais un mur entre l'ordre et le chaos, et ils se tiennent sur ce mur pour protéger les autres.",
+     "Les abjurateurs étudient la magie qui bloque, bannit et protège : sceaux sur les caveaux interdits et boucliers qui détournent lames et sorts. Pour eux, la magie n'est pas une arme, mais un mur entre l'ordre et le chaos, et ils se tiennent sur ce mur pour protéger les autres.",
      [
       430,
       860
@@ -3863,9 +3863,9 @@ window.TERRAE_PLAYERS = {
     ],
     [
      "School of Geomancy",
-     "Geomancers draw their power from stone and soil. Many learned their art from the dwarven runesmiths of the deep halls, others from the old earth-shamans who honor Gwenna, the Primordial Land. By attuning themselves to the bones of the world, they reshape terrain, raise walls of rock, and stand as unmovable as the mountains.",
+     "Some geomancers learned their art from the dwarven runesmiths of the deep halls, others from the old earth-shamans who honor Gwenna, the Primordial Land. By attuning themselves to the bones of the world, they reshape terrain, raise walls of rock, and stand as unmovable as the mountains.",
      "École de Géomancie",
-     "Les géomanciens tirent leur pouvoir de la pierre et du sol. Beaucoup ont appris leur art des maîtres des runes nains, dans les salles profondes, d'autres des vieux chamans de la terre qui honorent Gwenna, la Terre Primordiale. En s'accordant aux os du monde, ils remodèlent le terrain, dressent des murs de roche et se tiennent aussi inébranlables que les montagnes.",
+     "Certains géomanciens ont appris leur art des maîtres des runes nains, dans les salles profondes, d'autres des vieux chamans de la terre qui honorent Gwenna, la Terre Primordiale. En s'accordant aux os du monde, ils remodèlent le terrain, dressent des murs de roche et se tiennent aussi inébranlables que les montagnes.",
      [
       760,
       561
